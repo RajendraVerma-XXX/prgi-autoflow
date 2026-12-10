@@ -12,470 +12,416 @@
 # Error details
 
 ```
-Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.
+Error: expect(locator).toBeVisible() failed
+
+Locator: locator('button').filter({ hasText: /^Acknowledge$/ }).last()
+Expected: visible
+Timeout: 30000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 30000ms
+  - waiting for locator('button').filter({ hasText: /^Acknowledge$/ }).last()
+
 ```
 
-# Page snapshot
-
 ```yaml
-- generic [active] [ref=e1]:
-  - generic:
-    - generic:
-      - region "Important notice" [ref=e2]:
-        - generic [ref=e3]:
-          - img [ref=e5]: volume_up
-          - generic [ref=e6]: Important Notice
-        - generic [ref=e8]:
-          - generic [ref=e9]: The Bharatkosh portal may experience intermittent service fluctuations.If your payment has been processed but you have not received a confirmation, please do not make the payment again. Kindly wait for 4–6 hours for the payment status to be updated.We sincerely apologize for any inconvenience caused and appreciate your patience and cooperation.
-          - generic [ref=e11]: The Bharatkosh portal may experience intermittent service fluctuations.If your payment has been processed but you have not received a confirmation, please do not make the payment again. Kindly wait for 4–6 hours for the payment status to be updated.We sincerely apologize for any inconvenience caused and appreciate your patience and cooperation.
-        - button "Pause announcements" [ref=e13] [cursor=pointer]:
-          - img [ref=e14]: pause
-      - generic [ref=e16]:
-        - button [ref=e17] [cursor=pointer]:
-          - img [ref=e19]
-        - navigation [ref=e24]:
-          - generic [ref=e26]:
-            - link "logo" [ref=e29] [cursor=pointer]:
-              - /url: "#"
-              - img "logo" [ref=e30]
-            - generic [ref=e32]:
-              - paragraph [ref=e33]:
-                - text: Hindustan Media Ventures Limited
-                - generic "Owner/Applicant" [ref=e34]
-                - generic "puran.bist@hindustantimes.com" [ref=e35]
-              - button "Example icon-button with a menu" [ref=e36] [cursor=pointer]:
-                - img [ref=e37]
-      - generic [ref=e40]:
-        - complementary [ref=e45]:
-          - list [ref=e47]:
-            - listitem [ref=e48]:
-              - link "Dashboard" [ref=e49] [cursor=pointer]:
-                - /url: javascript:void(0);
-                - img [ref=e51]: home
-                - generic [ref=e52]: Dashboard
-            - listitem [ref=e53]:
-              - link "New Registration PART – A (To be filled by Owner)" [ref=e54] [cursor=pointer]:
-                - /url: javascript:void(0);
-                - img [ref=e56]: format_list_numbered
-                - generic [ref=e57]: New Registration PART – A (To be filled by Owner)
-            - listitem [ref=e58]:
-              - link "New Registration PART – B (To be filled by Publisher)" [ref=e59] [cursor=pointer]:
-                - /url: javascript:void(0);
-                - img [ref=e61]: format_list_numbered
-                - generic [ref=e62]: New Registration PART – B (To be filled by Publisher)
-            - listitem [ref=e63]:
-              - link "Invite Publisher" [ref=e64] [cursor=pointer]:
-                - /url: javascript:void(0);
-                - img [ref=e66]: person_add
-                - generic [ref=e67]: Invite Publisher
-            - listitem [ref=e68]:
-              - link "Change Password" [ref=e69] [cursor=pointer]:
-                - /url: javascript:void(0);
-                - img [ref=e71]: vpn_key
-                - generic [ref=e72]: Change Password
-            - listitem [ref=e73]:
-              - link "User Manual" [ref=e74] [cursor=pointer]:
-                - /url: javascript:void(0);
-                - img [ref=e76]: menu_book
-                - generic [ref=e77]: User Manual
-            - listitem [ref=e78]:
-              - link "Updates For Publishers" [ref=e79] [cursor=pointer]:
-                - /url: https://prgi.gov.in/updates/updates-for-publishers
-                - img [ref=e81]: notifications
-                - generic [ref=e82]: Updates For Publishers
-            - listitem [ref=e83]:
-              - link "Press & Registration of Periodicals Act, 2023" [ref=e84] [cursor=pointer]:
-                - /url: https://prgi.gov.in/about-us/prp-act-2023
-                - img [ref=e86]: policy
-                - generic [ref=e87]: Press & Registration of Periodicals Act, 2023
-            - listitem [ref=e88]:
-              - link "Press & Registration of Periodicals Rules, 2024" [ref=e89] [cursor=pointer]:
-                - /url: https://prgi.gov.in/about-us/newspaper-central
-                - img [ref=e91]: policy
-                - generic [ref=e92]: Press & Registration of Periodicals Rules, 2024
-        - generic [ref=e94]:
-          - generic [ref=e97]:
-            - generic [ref=e99]:
-              - heading "Registration Part A" [level=4] [ref=e100]
-              - list [ref=e101]:
-                - listitem [ref=e102]:
-                  - link "Dashboard" [ref=e103] [cursor=pointer]:
-                    - /url: "#/auth/dashboard"
-                - listitem [ref=e104]:
-                  - text: ">"
-                  - link "Registration Part A List" [ref=e105] [cursor=pointer]:
-                    - /url: "#/auth/publisher/title-verification/title-verification-list"
-                - listitem [ref=e106]: "> Registration Part A"
-            - generic [ref=e109]:
-              - generic [ref=e115]:
-                - button "Download" [ref=e117] [cursor=pointer]:
-                  - img [ref=e118]: vertical_align_bottom
-                  - text: Download
-                - radiogroup "Select an option" [ref=e121]:
-                  - generic:
-                    - generic:
-                      - generic:
-                        - radio [checked] [disabled]
-                  - generic [ref=e122]: New Registration
-                  - generic:
-                    - generic:
-                      - generic:
-                        - radio [disabled]
-                  - generic [ref=e123]: Already Verified Title
-                - generic [ref=e128]: Owner Details
-                - generic [ref=e129]:
-                  - generic [ref=e130]:
-                    - generic [ref=e131]: Name of Owner (In English)
-                    - generic [ref=e133]: HINDUSTAN MEDIA VENTURES LIMITED
-                  - generic [ref=e134]:
-                    - generic [ref=e135]: Name of Owner (In Hindi)
-                    - generic [ref=e137]: HINDUSTAN MEDIA VENTURES LIMITED
-                  - generic [ref=e139]: Mobile No.
-                  - generic [ref=e142]: Email ID
-                  - generic [ref=e145]: Pincode
-                  - generic [ref=e147]:
-                    - generic [ref=e148]: State
-                    - generic [ref=e150]: Jharkhand
-                  - generic [ref=e151]:
-                    - generic [ref=e152]: District
-                    - generic [ref=e154]: Deoghar
-                  - generic [ref=e155]:
-                    - generic [ref=e156]: City
-                    - generic [ref=e158]: Deoghar
-                  - generic [ref=e159]:
-                    - generic [ref=e160]: Address (Building No./Shop No./Street No.)
-                    - generic [ref=e162]: HINDUSTAN MEDIA VENTURES LIMITED,KALYAN BHAVAN,KUTCHEY ROAD, NEAR GANGA HOTEL,DEOGHAR - 814 112.JHARKHAND
-                  - generic [ref=e164]: Photo ID Proof
-                  - generic [ref=e167]: ID Proof Details
-                  - generic [ref=e170]: ID Proof Document
-                  - generic [ref=e172]:
-                    - generic [ref=e173]: Nature of Ownership of Title (Individual / Non Individual)
-                    - generic [ref=e175]: Non-Individual
-                  - generic [ref=e176]:
-                    - generic [ref=e177]: Category of Title
-                    - generic [ref=e179]: Newspaper
-                  - generic [ref=e181]: Non Individual Owner (Society/Trust/Institute etc.)
-                  - generic [ref=e184]: Registration No. of Non-Individual Owner
-                  - generic [ref=e187]: Applicant Name
-                  - generic [ref=e190]: Address
-                  - generic [ref=e193]: Pincode
-                  - generic [ref=e196]: State
-                  - generic [ref=e199]: District
-                  - generic [ref=e202]: City
-                  - generic [ref=e204]:
-                    - generic [ref=e205]: Whether Owner has any Foreign Direct Investment in the Business?
-                    - generic [ref=e207]: "No"
-                  - generic [ref=e208]:
-                    - generic [ref=e209]: Percentage of Foreign Direct Investment
-                    - generic [ref=e211]: N/A
-                  - generic [ref=e212]:
-                    - generic [ref=e213]: Foreign direct investment document
-                    - generic [ref=e217]: N/A
-                  - generic [ref=e218]:
-                    - generic [ref=e219]: Whether the Proposed Title are same Titles of Foreign Periodical
-                    - generic [ref=e221]: "No"
-                  - generic [ref=e222]:
-                    - generic [ref=e223]: Address Proof Document
-                    - generic [ref=e225]: N/A
-                  - generic [ref=e226]:
-                    - generic [ref=e227]: Uploaded Address Proof Document
-                    - generic [ref=e228]: N/A
-                - generic [ref=e230]: Publisher Details
-                - generic [ref=e231]:
-                  - generic [ref=e232]:
-                    - generic [ref=e233]: Name of Publisher In English (Individual or person authorized by Non-Individual Entity)
-                    - generic [ref=e235]: HINDUSTAN MEDIA VENTURES LIMITED
-                  - generic [ref=e236]:
-                    - generic [ref=e237]: State
-                    - generic [ref=e239]: Jharkhand
-                  - generic [ref=e240]:
-                    - generic [ref=e241]: District
-                    - generic [ref=e243]: Deoghar
-                  - generic [ref=e244]:
-                    - generic [ref=e245]: City
-                    - generic [ref=e247]: Deoghar
-                  - generic [ref=e249]: Pincode
-                  - generic [ref=e251]:
-                    - generic [ref=e252]: Address (Building No./Shop No./Street No.)
-                    - generic [ref=e254]: HINDUSTAN MEDIA VENTURES LIMITED,KALYAN BHAVAN,KUTCHEY ROAD, NEAR GANGA HOTEL,DEOGHAR - 814 112.JHARKHAND
-                  - generic [ref=e256]: Email ID
-                  - generic [ref=e259]: Mobile No.
-                - generic [ref=e261]:
-                  - generic [ref=e264]:
-                    - heading "Share-holding pattern in the ownership (Individual/Non-Individual)" [level=4] [ref=e266]
-                    - table [ref=e268]:
-                      - rowgroup [ref=e277]:
-                        - row "Sr. No. Name Address Position Share Value Relation Uploaded Document" [ref=e278]:
-                          - columnheader "Sr. No." [ref=e279]
-                          - columnheader "Name" [ref=e280]
-                          - columnheader "Address" [ref=e281]
-                          - columnheader "Position" [ref=e282]
-                          - columnheader "Share Value" [ref=e283]
-                          - columnheader "Relation" [ref=e284]
-                          - columnheader "Uploaded Document" [ref=e285]
-                      - rowgroup [ref=e286]:
-                        - row "No record found" [ref=e287]:
-                          - cell "No record found" [ref=e288]
-                  - generic [ref=e290]: Periodical Details
-                  - generic [ref=e292]: Pincode
-                  - generic [ref=e294]:
-                    - generic [ref=e295]: State of Proposed Periodical
-                    - generic [ref=e297]: Jharkhand
-                  - generic [ref=e298]:
-                    - generic [ref=e299]: City/District of Proposed Periodical
-                    - generic [ref=e301]: Deoghar
-                  - generic [ref=e303]: Address
-                  - generic [ref=e305]:
-                    - generic [ref=e306]: Language in which Proposed Periodical is to be printed in each and every issue
-                    - generic [ref=e309]: Hindi
-                  - generic [ref=e310]:
-                    - generic [ref=e311]: Periodicity of Proposed Periodical
-                    - generic [ref=e313]: Weekly
-                - generic [ref=e315]: Details of Proposed Titles
-                - generic [ref=e316]:
-                  - generic [ref=e317]:
-                    - generic [ref=e318]: "The Name of Proposed Title should be written both in English and Hindi and also the meaning of the Title should be given in specified box:"
-                    - table [ref=e322]:
-                      - rowgroup [ref=e328]:
-                        - row "Sr. No. Title in English Title in Hindi Meaning of Title In English" [ref=e329]:
-                          - columnheader "Sr. No." [ref=e330]
-                          - columnheader "Title in English" [ref=e331]
-                          - columnheader "Title in Hindi" [ref=e332]
-                          - columnheader "Meaning of Title In English" [ref=e333]
-                      - rowgroup [ref=e334]:
-                        - row "1 RAVIVASRIYA HINDUSTAN RAVIVASRIYA HINDUSTAN RAVIVASRIYA HINDUSTAN" [ref=e335]:
-                          - cell "1" [ref=e336]
-                          - cell "RAVIVASRIYA HINDUSTAN" [ref=e337]
-                          - cell "RAVIVASRIYA HINDUSTAN" [ref=e338]
-                          - cell "RAVIVASRIYA HINDUSTAN" [ref=e339]
-                  - generic [ref=e340]:
-                    - generic [ref=e341]: Does the Owner have any Title previously verified by PRGI
-                    - generic [ref=e343]: "No"
-                  - generic [ref=e345]: Affidavit Details (For Owner)
-                  - generic [ref=e347]: Notary Registration No.
-                  - generic [ref=e350]: Notary Name
-                  - generic [ref=e353]: Address
-                  - generic [ref=e356]: Pincode
-                  - generic [ref=e359]: State
-                  - generic [ref=e362]: District
-                  - generic [ref=e365]: City
-                  - generic [ref=e368]: Court Case Details
-                  - table [ref=e373]:
-                    - rowgroup [ref=e379]:
-                      - row "Sr. No. Court Name Case No. Case Description" [ref=e380]:
-                        - columnheader "Sr. No." [ref=e381]
-                        - columnheader "Court Name" [ref=e382]
-                        - columnheader "Case No." [ref=e383]
-                        - columnheader "Case Description" [ref=e384]
-                    - rowgroup
-              - button "Close" [ref=e390] [cursor=pointer]:
-                - generic [ref=e391]: Close
-          - img [ref=e396]
+- region "Important notice":
+  - text: Important Notice The Bharatkosh portal may experience intermittent service fluctuations.If your payment has been processed but you have not received a confirmation, please do not make the payment again. Kindly wait for 4–6 hours for the payment status to be updated.We sincerely apologize for any inconvenience caused and appreciate your patience and cooperation. The Bharatkosh portal may experience intermittent service fluctuations.If your payment has been processed but you have not received a confirmation, please do not make the payment again. Kindly wait for 4–6 hours for the payment status to be updated.We sincerely apologize for any inconvenience caused and appreciate your patience and cooperation.
+  - button "Pause announcements"
+- button:
+  - img
+- navigation:
+  - link "logo":
+    - /url: "#"
+    - img "logo"
+  - paragraph: Hindustan Media Ventures Limited Owner/Applicant puran.bist@hindustantimes.com
+  - button "Example icon-button with a menu":
+    - img
+- complementary:
+  - list:
+    - listitem:
+      - link "Dashboard":
+        - /url: javascript:void(0);
+    - listitem:
+      - link "New Registration PART – A (To be filled by Owner)":
+        - /url: javascript:void(0);
+    - listitem:
+      - link "New Registration PART – B (To be filled by Publisher)":
+        - /url: javascript:void(0);
+    - listitem:
+      - link "Invite Publisher":
+        - /url: javascript:void(0);
+    - listitem:
+      - link "Change Password":
+        - /url: javascript:void(0);
+    - listitem:
+      - link "User Manual":
+        - /url: javascript:void(0);
+    - listitem:
+      - link "Updates For Publishers":
+        - /url: https://prgi.gov.in/updates/updates-for-publishers
+    - listitem:
+      - link "Press & Registration of Periodicals Act, 2023":
+        - /url: https://prgi.gov.in/about-us/prp-act-2023
+    - listitem:
+      - link "Press & Registration of Periodicals Rules, 2024":
+        - /url: https://prgi.gov.in/about-us/newspaper-central
+- heading "Registration Part A List" [level=4]
+- list:
+  - listitem:
+    - link "Dashboard":
+      - /url: "#/auth/dashboard"
+  - listitem: "> Registration Part A List"
+- button "Add New"
+- table:
+  - rowgroup:
+    - row "Sr. No. Title Edition Name of the Owner State Publisher Name Place of Publication Status Action":
+      - columnheader "Sr. No."
+      - columnheader "Title":
+        - text: Title
+        - img
+      - columnheader "Edition":
+        - text: Edition
+        - img
+      - columnheader "Name of the Owner":
+        - text: Name of the Owner
+        - img
+      - columnheader "State":
+        - text: State
+        - img
+      - columnheader "Publisher Name":
+        - text: Publisher Name
+        - img
+      - columnheader "Place of Publication":
+        - text: Place of Publication
+        - img
+      - columnheader "Status":
+        - text: Status
+        - img
+      - columnheader "Action"
+  - rowgroup:
+    - row "1 HINDUSTAN Edition 1 Hindustan Media Ventures Limited Delhi Rajeev Beotra Mathura Registered with PRGI ":
+      - cell "1"
+      - cell "HINDUSTAN"
+      - cell "Edition 1"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Delhi"
+      - cell "Rajeev Beotra"
+      - cell "Mathura"
+      - cell "Registered with PRGI"
+      - cell ""
+    - row "2 HINDUSTAN Edition 1 Hindustan Media Ventures Limited Delhi Rajeev Beotra Faizabad Registered with PRGI ":
+      - cell "2"
+      - cell "HINDUSTAN"
+      - cell "Edition 1"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Delhi"
+      - cell "Rajeev Beotra"
+      - cell "Faizabad"
+      - cell "Registered with PRGI"
+      - cell ""
+    - row "3 HINDUSTAN Edition 1 Hindustan Media Ventures Limited Delhi Rajeev Beotra Jhansi Registered with PRGI ":
+      - cell "3"
+      - cell "HINDUSTAN"
+      - cell "Edition 1"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Delhi"
+      - cell "Rajeev Beotra"
+      - cell "Jhansi"
+      - cell "Registered with PRGI"
+      - cell ""
+    - row "4 HINDUSTAN New Title Hindustan Media Ventures Limited Uttar Pradesh Hindustan Media Ventures Limited Kanpur Nagar Registered with PRGI  New Edition":
+      - cell "4"
+      - cell "HINDUSTAN"
+      - cell "New Title"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Uttar Pradesh"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Kanpur Nagar"
+      - cell "Registered with PRGI"
+      - cell " New Edition":
+        - text: 
+        - button "New Edition"
+    - row "5 HINDUSTAN New Title Hindustan Media Ventures Limited Bihar Hindustan Media Ventures Limited Patna Registered with PRGI  New Edition":
+      - cell "5"
+      - cell "HINDUSTAN"
+      - cell "New Title"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Bihar"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Patna"
+      - cell "Registered with PRGI"
+      - cell " New Edition":
+        - text: 
+        - button "New Edition"
+    - row "6 RAVIVASRIYA HINDUSTAN New Title Hindustan Media Ventures Limited Uttar Pradesh Hindustan Media Ventures Limited Moradabad Ceased ":
+      - cell "6"
+      - cell "RAVIVASRIYA HINDUSTAN"
+      - cell "New Title"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Uttar Pradesh"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Moradabad"
+      - cell "Ceased"
+      - cell ""
+    - row "7 KADAMBINI New Title Hindustan Media Ventures Limited Delhi Hindustan Media Ventures Limited New Delhi Cancelled ":
+      - cell "7"
+      - cell "KADAMBINI"
+      - cell "New Title"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Delhi"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "New Delhi"
+      - cell "Cancelled"
+      - cell ""
+    - row "8 HINDUSTAN New Title Hindustan Media Ventures Limited Uttar Pradesh Hindustan Media Ventures Limited Moradabad Saved ":
+      - cell "8"
+      - cell "HINDUSTAN"
+      - cell "New Title"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Uttar Pradesh"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Moradabad"
+      - cell "Saved"
+      - cell ""
+    - row "9 HINDUSTAN New Title Hindustan Media Ventures Limited Jharkhand Hindustan Media Ventures Limited Ranchi Saved ":
+      - cell "9"
+      - cell "HINDUSTAN"
+      - cell "New Title"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Jharkhand"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Ranchi"
+      - cell "Saved"
+      - cell ""
+    - row "10 RAVIVASRIYA HINDUSTAN New Title Hindustan Media Ventures Limited Jharkhand Hindustan Media Ventures Limited Deoghar Cancelled ":
+      - cell "10"
+      - cell "RAVIVASRIYA HINDUSTAN"
+      - cell "New Title"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Jharkhand"
+      - cell "Hindustan Media Ventures Limited"
+      - cell "Deoghar"
+      - cell "Cancelled"
+      - cell ""
+- button "First Page" [disabled]
+- button "Previous Page" [disabled]
+- button "1"
+- button "2"
+- button "3"
+- button "4"
+- button "5"
+- button "Next Page"
+- button "Last Page"
+- combobox "Rows per page": "10"
+- button "dropdown trigger"
+- img
 ```
 
 # Test source
 
 ```ts
-  1757 |         page.locator(
-  1758 |             ModuleSelectors.S0063
-  1759 |         );
-  1760 | 
-  1761 |     const count =
-  1762 |         await viewIcons.count();
-  1763 | 
-  1764 |     console.log(
-  1765 |         `[DASHBOARD] View icons found: ${count}`
-  1766 |     );
-  1767 | 
-  1768 |     if (count === 0) {
-  1769 |         throw new Error(
-  1770 |             "No View icons found in New Registration PART-A list."
-  1771 |         );
-  1772 |     }
-  1773 | 
-  1774 |     const lastViewIcon =
-  1775 |         viewIcons.last();
-  1776 | 
-  1777 |     await expect(lastViewIcon)
-  1778 |         .toBeVisible({
-  1779 |             timeout: 15000
-  1780 |         });
-  1781 | 
-  1782 |     await lastViewIcon.scrollIntoViewIfNeeded();
-  1783 | 
-  1784 |     console.log(
-  1785 |         `[DASHBOARD] Clicking last View icon: ${count}`
-  1786 |     );
-  1787 | 
-  1788 |     const beforeUrl = page.url();
-  1789 |     await safeClickVerified(
-  1790 |         page,
-  1791 |         lastViewIcon,
-  1792 |         "Title Verification View",
-  1793 |         async () => page.url() !== beforeUrl ||
-  1794 |             await page.getByText(/registration details|printing press details/i).first().isVisible().catch(() => false),
-  1795 |         15000
-  1796 |     );
-  1797 | 
-  1798 |     await page.waitForLoadState("domcontentloaded", { timeout: 10000 }).catch(() => { });
-  1799 | 
-  1800 |     console.log(
-  1801 |         `[DASHBOARD] Last View opened: ${page.url()}`
-  1802 |     );
-  1803 | 
-  1804 |     console.log(
-  1805 |         "[VIEW] Scanning opened registration details..."
-  1806 |     );
-  1807 | 
-  1808 |     let state = "";
-  1809 |     let pincode = "";
-  1810 | 
-  1811 |     const pincodeLabel = page.getByText(/^Pincode\s*:?\s*$/i).first();
-  1812 | 
-  1813 |     if (await pincodeLabel.count() > 0) {
-  1814 |         pincode = await pincodeLabel.evaluate((label: HTMLElement) => {
-  1815 |             let current: HTMLElement | null = label;
-  1816 | 
-  1817 |             for (let depth = 0; current && depth < 7; depth++, current = current.parentElement) {
-  1818 |                 const inputs = Array.from(current.querySelectorAll("input, textarea")) as HTMLInputElement[];
-  1819 |                 const inputValue = inputs
-  1820 |                     .map(input => String(input.value || "").trim())
-  1821 |                     .find(value => /^\d{6}$/.test(value));
-  1822 | 
-  1823 |                 if (inputValue) return inputValue;
-  1824 | 
-  1825 |                 const text = String(current.innerText || "").replace(/\s+/g, " ").trim();
-  1826 |                 if (/pincode/i.test(text)) {
-  1827 |                     const match = text.match(/pincode\s*:?\s*(\d{6})/i) ||
-  1828 |                         text.match(/\b(\d{6})\b/);
-  1829 |                     if (match) return match[1];
-  1830 |                 }
-  1831 |             }
-  1832 | 
-  1833 |             return "";
-  1834 |         }).catch(() => "");
-  1835 |     }
-  1836 | 
-  1837 |     if (!pincode) {
-  1838 |         const pageText = await page.locator(ModuleSelectors.S0002).innerText().catch(() => "");
-  1839 |         const lines = pageText.split(/\r?\n/).map(line => line.replace(/\s+/g, " ").trim()).filter(Boolean);
-  1840 |         const labelIndex = lines.findIndex(line => /^Pincode\s*:?$/i.test(line));
-  1841 | 
-  1842 |         if (labelIndex >= 0) {
-  1843 |             const nextLine = lines.slice(labelIndex + 1, labelIndex + 4).find(line => /^\d{6}$/.test(line));
-  1844 |             pincode = nextLine || "";
-  1845 |         }
-  1846 | 
-  1847 |         if (!pincode) {
-  1848 |             const match = pageText.match(/Pincode\s*:?\s*(\d{6})/i);
-  1849 |             pincode = match?.[1] || "";
-  1850 |         }
-  1851 |     }
-  1852 | 
-  1853 |     pincode = pincode.replace(/\D/g, "").slice(0, 6);
-  1854 |     console.log(`[VIEW] Extracted Pincode: ${pincode || "NOT FOUND"}`);
-  1855 | 
-  1856 |     if (!/^\d{6}$/.test(pincode)) {
-> 1857 |         throw new Error("[VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.");
-       |               ^ Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.
-  1858 |     }
-  1859 | 
-  1860 |     const stateField =
-  1861 |         page.locator(ModuleSelectors.S0065)
-  1862 |             .filter({
-  1863 |                 hasText: /^State$/i
-  1864 |             })
-  1865 |             .first();
-  1866 | 
-  1867 |     if (await stateField.count() > 0) {
-  1868 | 
-  1869 |         const stateText =
-  1870 |             (
-  1871 |                 await stateField
-  1872 |                     .innerText()
-  1873 |                     .catch(() => "")
-  1874 |             )
-  1875 |                 .replace(/\s+/g, " ")
-  1876 |                 .trim();
-  1877 | 
-  1878 |         console.log(
-  1879 |             "[VIEW] State field:",
-  1880 |             stateText
-  1881 |         );
-  1882 | 
-  1883 |         const stateInput =
-  1884 |             stateField.locator(
-  1885 |                 ModuleSelectors.S0064
-  1886 |             ).first();
-  1887 | 
-  1888 |         if (await stateInput.count() > 0) {
-  1889 | 
-  1890 |             state =
-  1891 |                 (
-  1892 |                     await stateInput
-  1893 |                         .inputValue()
-  1894 |                         .catch(() => "")
-  1895 |                 )
-  1896 |                     .trim();
-  1897 |         }
-  1898 | 
-  1899 |         if (!state) {
-  1900 | 
-  1901 |             const stateValue =
-  1902 |                 stateField.locator(
-  1903 |                     ".mat-select-value-text, " +
-  1904 |                     ".mat-mdc-select-value-text, " +
-  1905 |                     ".mat-mdc-select-min-line"
-  1906 |                 ).first();
-  1907 | 
-  1908 |             if (await stateValue.count() > 0) {
-  1909 | 
-  1910 |                 state =
-  1911 |                     (
-  1912 |                         await stateValue
-  1913 |                             .innerText()
-  1914 |                             .catch(() => "")
-  1915 |                     )
-  1916 |                         .replace(/\s+/g, " ")
-  1917 |                         .trim();
-  1918 |             }
-  1919 |         }
-  1920 |     }
-  1921 | 
-  1922 |     if (!state) {
-  1923 | 
-  1924 |         const stateLabels =
-  1925 |             page.locator(
-  1926 |                 ModuleSelectors.S0066
-  1927 |             );
-  1928 | 
-  1929 |         const stateCount =
-  1930 |             await stateLabels.count();
-  1931 | 
-  1932 |         for (
-  1933 |             let i = 0;
-  1934 |             i < stateCount;
-  1935 |             i++
-  1936 |         ) {
-  1937 | 
-  1938 |             const element =
-  1939 |                 stateLabels.nth(i);
-  1940 | 
-  1941 |             const text =
-  1942 |                 (
-  1943 |                     await element
-  1944 |                         .innerText()
-  1945 |                         .catch(() => "")
-  1946 |                 )
-  1947 |                     .replace(/\s+/g, " ")
-  1948 |                     .trim();
-  1949 | 
-  1950 |             if (
-  1951 |                 /^State$/i.test(text) ||
-  1952 |                 /^State\s*:/i.test(text)
-  1953 |             ) {
-  1954 | 
-  1955 |                 const parentText =
-  1956 |                     await element
-  1957 |                         .locator(ModuleSelectors.S0055)
+  1552 | 
+  1553 | export async function clickNewEditionConfirm(
+  1554 |     page: Page
+  1555 | ): Promise<Page> {
+  1556 | 
+  1557 |     console.log(
+  1558 |         "[NEW EDITION] Searching Confirm inside PrimeNG popup"
+  1559 |     );
+  1560 | 
+  1561 |     const popup = page.locator(
+  1562 |         ModuleSelectors.S0061
+  1563 |     ).last();
+  1564 | 
+  1565 |     await expect(popup).toBeVisible({
+  1566 |         timeout: 30000
+  1567 |     });
+  1568 | 
+  1569 |     const confirmButton = popup
+  1570 |         .locator(ModuleSelectors.S0020)
+  1571 |         .filter({
+  1572 |             hasText: /^Confirm$/i
+  1573 |         })
+  1574 |         .last();
+  1575 | 
+  1576 |     await expect(confirmButton).toBeVisible({
+  1577 |         timeout: 30000
+  1578 |     });
+  1579 | 
+  1580 |     const enabled =
+  1581 |         await confirmButton.isEnabled();
+  1582 | 
+  1583 |     console.log(
+  1584 |         `[NEW EDITION] Confirm enabled: ${enabled}`
+  1585 |     );
+  1586 | 
+  1587 |     if (!enabled) {
+  1588 | 
+  1589 |         console.log(
+  1590 |             "[NEW EDITION] Confirm is disabled. Popup validation is not complete."
+  1591 |         );
+  1592 | 
+  1593 |         const popupText =
+  1594 |             await popup.innerText()
+  1595 |                 .catch(() => "");
+  1596 | 
+  1597 |         console.log(
+  1598 |             `[NEW EDITION] Popup content:\n${popupText}`
+  1599 |         );
+  1600 | 
+  1601 |         throw new Error(
+  1602 |             "[NEW EDITION] Confirm button is disabled. A mandatory PrimeNG field is probably not selected."
+  1603 |         );
+  1604 |     }
+  1605 | 
+  1606 |     await confirmButton.scrollIntoViewIfNeeded();
+  1607 | 
+  1608 |     try {
+  1609 | 
+  1610 |         await confirmButton.click({
+  1611 |             timeout: 15000
+  1612 |         });
+  1613 | 
+  1614 |         console.log(
+  1615 |             "[NEW EDITION] Confirm clicked normally"
+  1616 |         );
+  1617 | 
+  1618 |     } catch {
+  1619 | 
+  1620 |         console.log(
+  1621 |             "[NEW EDITION] Normal click failed. Trying force click."
+  1622 |         );
+  1623 | 
+  1624 |         await confirmButton.click({
+  1625 |             timeout: 10000,
+  1626 |             force: true
+  1627 |         });
+  1628 | 
+  1629 |         console.log(
+  1630 |             "[NEW EDITION] Confirm force-clicked"
+  1631 |         );
+  1632 |     }
+  1633 | 
+  1634 |     await page.waitForTimeout(1500);
+  1635 | 
+  1636 |     return page;
+  1637 | }
+  1638 | 
+  1639 | export async function clickNewEditionAcknowledge(
+  1640 |     page: Page
+  1641 | ): Promise<void> {
+  1642 | 
+  1643 |     console.log("[NEW EDITION] Searching exact Acknowledge button");
+  1644 | 
+  1645 |     const acknowledgeButton = page
+  1646 |         .locator(ModuleSelectors.S0020)
+  1647 |         .filter({
+  1648 |             hasText: /^Acknowledge$/
+  1649 |         })
+  1650 |         .last();
+  1651 | 
+> 1652 |     await expect(acknowledgeButton).toBeVisible({
+       |                                     ^ Error: expect(locator).toBeVisible() failed
+  1653 |         timeout: 30000
+  1654 |     });
+  1655 | 
+  1656 |     await acknowledgeButton.scrollIntoViewIfNeeded();
+  1657 | 
+  1658 |     console.log(
+  1659 |         `[NEW EDITION] Acknowledge visible: ${await acknowledgeButton.isVisible()}`
+  1660 |     );
+  1661 | 
+  1662 |     console.log(
+  1663 |         `[NEW EDITION] Acknowledge enabled: ${await acknowledgeButton.isEnabled()}`
+  1664 |     );
+  1665 | 
+  1666 |     try {
+  1667 | 
+  1668 |         await acknowledgeButton.click({
+  1669 |             timeout: 15000
+  1670 |         });
+  1671 | 
+  1672 |         console.log(
+  1673 |             "[NEW EDITION] Acknowledge clicked normally"
+  1674 |         );
+  1675 | 
+  1676 |     } catch {
+  1677 | 
+  1678 |         console.log(
+  1679 |             "[NEW EDITION] Normal Acknowledge click failed. Using DOM click."
+  1680 |         );
+  1681 | 
+  1682 |         await acknowledgeButton.evaluate(
+  1683 |             (button: HTMLElement) => {
+  1684 |                 button.scrollIntoView({
+  1685 |                     block: "center",
+  1686 |                     inline: "center"
+  1687 |                 });
+  1688 | 
+  1689 |                 button.click();
+  1690 |             }
+  1691 |         );
+  1692 | 
+  1693 |         console.log(
+  1694 |             "[NEW EDITION] Acknowledge DOM-clicked"
+  1695 |         );
+  1696 |     }
+  1697 | 
+  1698 |     await page.waitForTimeout(1500);
+  1699 | 
+  1700 |     console.log(
+  1701 |         `[NEW EDITION] Acknowledge completed: ${page.url()}`
+  1702 |     );
+  1703 | }
+  1704 | 
+  1705 | export interface RegistrationViewDetails {
+  1706 |     state: string;
+  1707 |     language: string;
+  1708 |     pincode: string;
+  1709 | }
+  1710 | 
+  1711 | export async function clickLastTitleVerificationView(
+  1712 |     page: Page
+  1713 | ): Promise<RegistrationViewDetails> {
+  1714 | 
+  1715 |     console.log(
+  1716 |         "[DASHBOARD] Searching for View icons..."
+  1717 |     );
+  1718 | 
+  1719 |     const viewIcons =
+  1720 |         page.locator(
+  1721 |             ModuleSelectors.S0063
+  1722 |         );
+  1723 | 
+  1724 |     const count =
+  1725 |         await viewIcons.count();
+  1726 | 
+  1727 |     console.log(
+  1728 |         `[DASHBOARD] View icons found: ${count}`
+  1729 |     );
+  1730 | 
+  1731 |     if (count === 0) {
+  1732 |         throw new Error(
+  1733 |             "No View icons found in New Registration PART-A list."
+  1734 |         );
+  1735 |     }
+  1736 | 
+  1737 |     const lastViewIcon =
+  1738 |         viewIcons.last();
+  1739 | 
+  1740 |     await expect(lastViewIcon)
+  1741 |         .toBeVisible({
+  1742 |             timeout: 15000
+  1743 |         });
+  1744 | 
+  1745 |     await lastViewIcon.scrollIntoViewIfNeeded();
+  1746 | 
+  1747 |     console.log(
+  1748 |         `[DASHBOARD] Clicking last View icon: ${count}`
+  1749 |     );
+  1750 | 
+  1751 |     const beforeUrl = page.url();
+  1752 |     await safeClickVerified(
 ```

@@ -123,3 +123,9 @@
 {"prgi_auto":"2026-12-10T07:10:51.407Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"new-edition","status":"failed","exitCode":1}}
 {"prgi_auto":"2026-12-10T07:10:51.411Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"new-edition","exitCode":1}}
 {"prgi_auto":"2026-12-10T07:10:51.420Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"63b61e01-29c3-4a65-a68a-f96c5f47499a","environment":"uat","target":"new-edition","exitCode":1}}
+{"prgi_auto":"2026-12-10T08:49:15.523Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"370e2ad8-3809-4659-914b-fdfd26814367","environment":"uat","command":"run","target":"new-edition","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-10T08:49:15.526Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["new-edition"],"executionOrder":["new-edition"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-10T08:49:15.527Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"new-edition","spec":"src/modules/prgi/new-edition/specs/Prgi.webapplication.new.edition.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-10T08:51:00.447Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"new-edition","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-10T08:51:00.448Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"new-edition","exitCode":1}}
+{"prgi_auto":"2026-12-10T08:51:00.449Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"370e2ad8-3809-4659-914b-fdfd26814367","environment":"uat","target":"new-edition","exitCode":1}}

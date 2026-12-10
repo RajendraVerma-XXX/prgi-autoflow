@@ -1,8 +1,8 @@
 {
-  "runId": "20261210071011111-7292",
+  "runId": "20261210084927728-17936",
   "testCaseId": "PRGI-NE-REG-A-B-001",
   "status": "FAILED",
-  "finishedAt": "2026-12-10T07:10:31.223Z",
-  "error": "[VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.",
+  "finishedAt": "2026-12-10T08:50:25.183Z",
+  "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('button').filter({ hasText: /^Acknowledge$/ }).last()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for locator('button').filter({ hasText: /^Acknowledge$/ }).last()\u001b[22m\n",
   "auditFile": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\qms\\system-audit.jsonl"
 }

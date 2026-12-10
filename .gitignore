@@ -1,22 +1,16 @@
+@"
 
 node_modules/
 .env
 .env.*
 !.env.example
-
+playwright-report/
 artifacts/
 test-results/
-playwright-report/
-coverage/
-dist/
-build/
-
+test/artifacts/
+*.zip
+*.dwg
 *.log
 *.trace
-*.zip
-
-.idea/
-.vscode/
-.DS_Store
-Thumbs.db
-CAM_2026-12-07_FloorPlan_v2.dwg
+src_backup-*/
+"@ | Add-Content .gitignore

@@ -45,3 +45,30 @@ Call log:
 "2026-12-10T07:10:30.948Z","20261210071011111-7292","PRGI-NE-REG-A-B-001","ACTION","Title Verification View","PASS","276","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/view-title-verification",""
 "2026-12-10T07:10:31.056Z","20261210071011111-7292","PRGI-NE-REG-A-B-001","PART-A","NEW_EDITION_AND_PART_A","FAIL","18853","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/view-title-verification","[VIEW] A valid six-digit pincode could not be extracted from the Title Verification details."
 "2026-12-10T07:10:31.221Z","20261210071011111-7292","PRGI-NE-REG-A-B-001","TEST","TEST_FAILED","FAIL","","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/view-title-verification","[VIEW] A valid six-digit pincode could not be extracted from the Title Verification details."
+"2026-12-10T08:49:29.535Z","20261210084927728-17936","PRGI-NE-REG-A-B-001","TEST","TEST_START","START","","about:blank",""
+"2026-12-10T08:49:29.643Z","20261210084927728-17936","PRGI-NE-REG-A-B-001","PART-A","NEW_EDITION_AND_PART_A","START","","about:blank",""
+"2026-12-10T08:49:46.090Z","20261210084927728-17936","PRGI-NE-REG-A-B-001","ACTION","Title Verification View","PASS","270","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/view-title-verification",""
+"2026-12-10T08:49:52.377Z","20261210084927728-17936","PRGI-NE-REG-A-B-001","NEW-EDITION","DATA_state","SKIP","","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/title-verification-list","Data supplied but no matching popup control was located."
+"2026-12-10T08:49:52.379Z","20261210084927728-17936","PRGI-NE-REG-A-B-001","NEW-EDITION","DATA_language","SKIP","","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/title-verification-list","Data supplied but no matching popup control was located."
+"2026-12-10T08:50:24.891Z","20261210084927728-17936","PRGI-NE-REG-A-B-001","PART-A","NEW_EDITION_AND_PART_A","FAIL","55247","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/title-verification-list","[2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: locator('button').filter({ hasText: /^Acknowledge$/ }).last()
+Expected: visible
+Timeout: 30000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 30000ms[22m
+[2m  - waiting for locator('button').filter({ hasText: /^Acknowledge$/ }).last()[22m
+"
+"2026-12-10T08:50:25.182Z","20261210084927728-17936","PRGI-NE-REG-A-B-001","TEST","TEST_FAILED","FAIL","","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/title-verification-list","[2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: locator('button').filter({ hasText: /^Acknowledge$/ }).last()
+Expected: visible
+Timeout: 30000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 30000ms[22m
+[2m  - waiting for locator('button').filter({ hasText: /^Acknowledge$/ }).last()[22m
+"
