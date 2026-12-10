@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T12-14-51-732Z",
+  "startedAt": "2026-12-08T12:14:51.732Z",
+  "finishedAt": "2026-12-08T12:15:26.771Z",
+  "durationMs": 35039,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Application Title Registration Automation",
+      "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+      "project": "application-title-registration",
+      "status": "failed",
+      "durationMs": 18529,
+      "errors": [
+        "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n"
+      ]
+    }
+  ]
+}

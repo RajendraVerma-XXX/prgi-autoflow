@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T09-28-21-197Z",
+  "startedAt": "2026-12-08T09:28:21.197Z",
+  "finishedAt": "2026-12-08T09:29:06.809Z",
+  "durationMs": 45612,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Complete Publisher Profile",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+      "project": "publisher-profile",
+      "status": "failed",
+      "durationMs": 27332,
+      "errors": [
+        "TypeError: Cannot read properties of null (reading 'replace')"
+      ]
+    }
+  ]
+}

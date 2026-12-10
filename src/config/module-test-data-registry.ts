@@ -1,0 +1,17 @@
+export const MODULE_DATA_BINDINGS: Readonly<Record<string, readonly string[]>> = {
+  signup: ["signup", "auth"],
+  "publisher-profile": ["publisherProfile", "publisher", "auth"],
+  "registration/part-a": ["invitePublisher", "title", "proposedPublication", "publisher", "publisherProfile", "owner", "notary", "esign", "auth"],
+  "registration/part-b": ["owner", "printingPress", "printingPressName", "printerName", "pricing", "esign", "publisher", "publisherProfile", "editor", "title", "proposedPublication", "notary", "auth"],
+  "registration/revise": ["publisher", "title", "pricing", "auth"],
+  "printer-keeper": ["printerName", "printingPress", "printingPressName", "auth", "esign", "editor", "owner", "title", "pricing", "proposedPublication", "publisher", "publisherProfile"],
+  "printer-keeper/submit-sa": ["printingPress", "printingPressName", "printerName", "auth", "esign", "editor", "owner", "title", "pricing", "proposedPublication", "publisher", "publisherProfile"],
+  "new-edition": ["proposedPublication", "publisher", "publisherProfile", "owner", "editor", "title", "notary", "pricing", "auth", "esign"],
+  "new-edition/printer": ["printingPress", "printingPressName", "printerName", "auth", "esign", "editor", "owner", "title", "pricing", "proposedPublication", "publisher", "publisherProfile"],
+  "new-edition/owner-esign": ["esign", "auth"],
+  "ownership-transfer": ["ownershipTransfer", "owner", "esign", "auth"],
+  ceasing: ["periodicalCeasing", "publisher", "auth"],
+  regularity: ["publisher", "proposedPublication", "auth"],
+  "help-desk": ["helpDeskAppointment", "helpDeskGrievance", "auth"],
+  scanner: ["auth"],
+};

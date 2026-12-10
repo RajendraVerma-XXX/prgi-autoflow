@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T08-38-42-418Z",
+  "startedAt": "2026-12-08T08:38:42.418Z",
+  "finishedAt": "2026-12-08T08:40:36.746Z",
+  "durationMs": 114328,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Complete Publisher Profile",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+      "project": "publisher-profile",
+      "status": "failed",
+      "durationMs": 79390,
+      "errors": [
+        "Error: [ESIGN] Neither CDAC nor Confirm & E-sign was detected within 25000ms.\nOpen pages:\nhttp://35.244.3.22/rni-uat/#/auth/profile/owner-profile"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1119 @@
+{
+  "metadata": {
+    "runId": "2026-12-10T06-38-22-152Z-16612",
+    "projectName": "PRGI Automation",
+    "application": "RNI Portal",
+    "applicationVersion": "Not supplied",
+    "environment": "uat",
+    "branch": "Not supplied",
+    "commit": "Not supplied",
+    "pipeline": "Local / unspecified",
+    "runUrl": "Not supplied",
+    "build": "Local Execution",
+    "host": "UTL-LPT-4189",
+    "platform": "win32 10.0.19045",
+    "nodeVersion": "v18.20.8",
+    "playwrightVersion": "1.61.1",
+    "workers": 1,
+    "startedAt": "2026-12-10T06:38:30.140Z",
+    "endedAt": "2026-12-10T06:38:51.941Z",
+    "runnerStatus": "failed",
+    "discoveredTests": 1,
+    "projects": [
+      "new-edition-printer"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "flaky": 0,
+    "timedOut": 0,
+    "passRate": 0,
+    "failureRate": 100,
+    "durationMs": 7773,
+    "averageDurationMs": 7773,
+    "medianDurationMs": 7773,
+    "slowestDurationMs": 7773,
+    "discovered": 1,
+    "notRun": 0
+  },
+  "qualityGate": {
+    "status": "REVIEW REQUIRED",
+    "failedOrTimedOut": 1,
+    "rule": "Review required when failed or timed-out tests exist"
+  },
+  "projectSummary": [
+    {
+      "name": "new-edition-printer",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 7773,
+      "averageDurationMs": 7773,
+      "medianDurationMs": 7773,
+      "slowestDurationMs": 7773
+    }
+  ],
+  "moduleSummary": [
+    {
+      "module": "New Edition",
+      "projects": [
+        "new-edition-printer"
+      ],
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "durationMs": 7773,
+      "passRate": 0,
+      "failureRate": 100
+    }
+  ],
+  "achievements": {
+    "uniqueAutomatedTestsInThisRun": 1,
+    "workflowsRepresentedInThisRun": 1,
+    "projectsExecutedInThisRun": 1,
+    "testsWithStepData": 1,
+    "note": "Execution-derived indicators only. Total application coverage and reusable-component counts require an independently maintained inventory."
+  },
+  "failureCategories": {
+    "Authentication / Authorization": 1
+  },
+  "failures": [
+    {
+      "id": "8b479fa9fc4047671138-23a11a087300c1df37dc",
+      "title": "Login → Keeper List → First View → Accepted → Comment → E-Sign → Submit",
+      "titlePath": [
+        "",
+        "new-edition-printer",
+        "modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts",
+        "Printer Keeper - Direct Keeper Approval",
+        "Login → Keeper List → First View → Accepted → Comment → E-Sign → Submit"
+      ],
+      "suite": "new-edition-printer / modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts / Printer Keeper - Direct Keeper Approval",
+      "project": "new-edition-printer",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 7773,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts",
+        "line": 5,
+        "column": 9
+      },
+      "error": "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat).\nError: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes\nError: End of central directory record signature not found. Either not a zip file, or file is truncated.",
+      "stack": "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat).\n    at Object.get (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\core\\security\\credential-manager.ts:131:24)\n    at loginPrinterKeeper (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts:320:29)\n    at completeKeeperApprovalFlow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts:1476:3)\n    at run_Prgi_webapplication_printerkeeper_submit_new_edition_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\workflows\\Prgi_webapplication_printerkeeper_submit_new_edition.workflow.ts:12:3)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts:8:5\nError: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes\nError: End of central directory record signature not found. Either not a zip file, or file is truncated.",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-p-37b21-→-Comment-→-E-Sign-→-Submit-new-edition-printer\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-p-37b21-→-Comment-→-E-Sign-→-Submit-new-edition-printer\\error-context.md",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-10T06:38:32.116Z",
+      "endedAt": "2026-12-10T06:38:43.882Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 7773,
+          "error": "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat).\nError: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes\nError: End of central directory record signature not found. Either not a zip file, or file is truncated.",
+          "stack": "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat).\n    at Object.get (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\core\\security\\credential-manager.ts:131:24)\n    at loginPrinterKeeper (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts:320:29)\n    at completeKeeperApprovalFlow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts:1476:3)\n    at run_Prgi_webapplication_printerkeeper_submit_new_edition_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\workflows\\Prgi_webapplication_printerkeeper_submit_new_edition.workflow.ts:12:3)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts:8:5\nError: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes\nError: End of central directory record signature not found. Either not a zip file, or file is truncated.",
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-p-37b21-→-Comment-→-E-Sign-→-Submit-new-edition-printer\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-p-37b21-→-Comment-→-E-Sign-→-Submit-new-edition-printer\\error-context.md",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-10T06:38:32.116Z",
+          "endedAt": "2026-12-10T06:38:43.882Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 2267,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 1536,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 1527,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 111,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 90,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 578,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 574,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 3,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 4159,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 277,
+            "column": 14,
+            "function": "loginPrinterKeeper"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 1097,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 281,
+            "column": 14,
+            "function": "loginPrinterKeeper"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])')",
+          "category": "pw:api",
+          "durationMs": 121,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 88,
+            "column": 31,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('button.p-dialog-header-close').first()",
+          "category": "pw:api",
+          "durationMs": 13,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('button[aria-label=\\'Close\\']').first()",
+          "category": "pw:api",
+          "durationMs": 16,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('button[aria-label*=\\'close\\' i]').first()",
+          "category": "pw:api",
+          "durationMs": 15,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('[title=\\'Close\\']').first()",
+          "category": "pw:api",
+          "durationMs": 14,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('[title*=\\'close\\' i]').first()",
+          "category": "pw:api",
+          "durationMs": 12,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().getByRole('button', { name: /^OK$/i }).first()",
+          "category": "pw:api",
+          "durationMs": 19,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 150,
+            "column": 23,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().getByRole('button', { name: /^Close$/i }).first()",
+          "category": "pw:api",
+          "durationMs": 47,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 150,
+            "column": 23,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Click locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().getByRole('button', { name: /^Close$/i }).first()",
+          "category": "pw:api",
+          "durationMs": 53,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 155,
+            "column": 12,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 311,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 165,
+            "column": 18,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Wait for selector locator('input[formcontrolname=\"username\"],input[formcontrolname=\"email\"],input[type=\"email\"],input[name=\"username\"],input[name=\"email\"]').first()",
+          "category": "pw:api",
+          "durationMs": 25,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 312,
+            "column": 18,
+            "function": "loginPrinterKeeper"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 930,
+          "error": "Error: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 558,
+          "error": "Error: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 2219,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 2208,
+          "error": "",
+          "location": null
+        }
+      ],
+      "category": "Authentication / Authorization"
+    }
+  ],
+  "flakyTests": [],
+  "slowestTests": [
+    {
+      "id": "8b479fa9fc4047671138-23a11a087300c1df37dc",
+      "title": "Login → Keeper List → First View → Accepted → Comment → E-Sign → Submit",
+      "titlePath": [
+        "",
+        "new-edition-printer",
+        "modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts",
+        "Printer Keeper - Direct Keeper Approval",
+        "Login → Keeper List → First View → Accepted → Comment → E-Sign → Submit"
+      ],
+      "suite": "new-edition-printer / modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts / Printer Keeper - Direct Keeper Approval",
+      "project": "new-edition-printer",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 7773,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts",
+        "line": 5,
+        "column": 9
+      },
+      "error": "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat).\nError: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes\nError: End of central directory record signature not found. Either not a zip file, or file is truncated.",
+      "stack": "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat).\n    at Object.get (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\core\\security\\credential-manager.ts:131:24)\n    at loginPrinterKeeper (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts:320:29)\n    at completeKeeperApprovalFlow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts:1476:3)\n    at run_Prgi_webapplication_printerkeeper_submit_new_edition_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\workflows\\Prgi_webapplication_printerkeeper_submit_new_edition.workflow.ts:12:3)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts:8:5\nError: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes\nError: End of central directory record signature not found. Either not a zip file, or file is truncated.",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-p-37b21-→-Comment-→-E-Sign-→-Submit-new-edition-printer\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-p-37b21-→-Comment-→-E-Sign-→-Submit-new-edition-printer\\error-context.md",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-10T06:38:32.116Z",
+      "endedAt": "2026-12-10T06:38:43.882Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 7773,
+          "error": "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat).\nError: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes\nError: End of central directory record signature not found. Either not a zip file, or file is truncated.",
+          "stack": "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat).\n    at Object.get (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\core\\security\\credential-manager.ts:131:24)\n    at loginPrinterKeeper (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts:320:29)\n    at completeKeeperApprovalFlow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts:1476:3)\n    at run_Prgi_webapplication_printerkeeper_submit_new_edition_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\workflows\\Prgi_webapplication_printerkeeper_submit_new_edition.workflow.ts:12:3)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts:8:5\nError: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes\nError: End of central directory record signature not found. Either not a zip file, or file is truncated.",
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-p-37b21-→-Comment-→-E-Sign-→-Submit-new-edition-printer\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-p-37b21-→-Comment-→-E-Sign-→-Submit-new-edition-printer\\error-context.md",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-10T06:38:32.116Z",
+          "endedAt": "2026-12-10T06:38:43.882Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 2267,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 1536,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 1527,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 111,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 90,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 578,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 574,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 3,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 4159,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 277,
+            "column": 14,
+            "function": "loginPrinterKeeper"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 1097,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 281,
+            "column": 14,
+            "function": "loginPrinterKeeper"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])')",
+          "category": "pw:api",
+          "durationMs": 121,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 88,
+            "column": 31,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('button.p-dialog-header-close').first()",
+          "category": "pw:api",
+          "durationMs": 13,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('button[aria-label=\\'Close\\']').first()",
+          "category": "pw:api",
+          "durationMs": 16,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('button[aria-label*=\\'close\\' i]').first()",
+          "category": "pw:api",
+          "durationMs": 15,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('[title=\\'Close\\']').first()",
+          "category": "pw:api",
+          "durationMs": 14,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('[title*=\\'close\\' i]').first()",
+          "category": "pw:api",
+          "durationMs": 12,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().getByRole('button', { name: /^OK$/i }).first()",
+          "category": "pw:api",
+          "durationMs": 19,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 150,
+            "column": 23,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().getByRole('button', { name: /^Close$/i }).first()",
+          "category": "pw:api",
+          "durationMs": 47,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 150,
+            "column": 23,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Click locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().getByRole('button', { name: /^Close$/i }).first()",
+          "category": "pw:api",
+          "durationMs": 53,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 155,
+            "column": 12,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 311,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 165,
+            "column": 18,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Wait for selector locator('input[formcontrolname=\"username\"],input[formcontrolname=\"email\"],input[type=\"email\"],input[name=\"username\"],input[name=\"email\"]').first()",
+          "category": "pw:api",
+          "durationMs": 25,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 312,
+            "column": 18,
+            "function": "loginPrinterKeeper"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 930,
+          "error": "Error: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 558,
+          "error": "Error: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 2219,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 2208,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ],
+  "retryCount": 0,
+  "previousRun": {
+    "runId": "2026-12-10T06-27-40-918Z-8668",
+    "endedAt": "2026-12-10T06:28:04.157Z",
+    "summary": {
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 5384,
+      "averageDurationMs": 5384,
+      "medianDurationMs": 5384,
+      "slowestDurationMs": 5384,
+      "discovered": 1,
+      "notRun": 0
+    }
+  },
+  "tests": [
+    {
+      "id": "8b479fa9fc4047671138-23a11a087300c1df37dc",
+      "title": "Login → Keeper List → First View → Accepted → Comment → E-Sign → Submit",
+      "titlePath": [
+        "",
+        "new-edition-printer",
+        "modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts",
+        "Printer Keeper - Direct Keeper Approval",
+        "Login → Keeper List → First View → Accepted → Comment → E-Sign → Submit"
+      ],
+      "suite": "new-edition-printer / modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts / Printer Keeper - Direct Keeper Approval",
+      "project": "new-edition-printer",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 7773,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts",
+        "line": 5,
+        "column": 9
+      },
+      "error": "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat).\nError: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes\nError: End of central directory record signature not found. Either not a zip file, or file is truncated.",
+      "stack": "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat).\n    at Object.get (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\core\\security\\credential-manager.ts:131:24)\n    at loginPrinterKeeper (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts:320:29)\n    at completeKeeperApprovalFlow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts:1476:3)\n    at run_Prgi_webapplication_printerkeeper_submit_new_edition_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\workflows\\Prgi_webapplication_printerkeeper_submit_new_edition.workflow.ts:12:3)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts:8:5\nError: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes\nError: End of central directory record signature not found. Either not a zip file, or file is truncated.",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-p-37b21-→-Comment-→-E-Sign-→-Submit-new-edition-printer\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-p-37b21-→-Comment-→-E-Sign-→-Submit-new-edition-printer\\error-context.md",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-10T06:38:32.116Z",
+      "endedAt": "2026-12-10T06:38:43.882Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 7773,
+          "error": "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat).\nError: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes\nError: End of central directory record signature not found. Either not a zip file, or file is truncated.",
+          "stack": "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat).\n    at Object.get (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\core\\security\\credential-manager.ts:131:24)\n    at loginPrinterKeeper (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts:320:29)\n    at completeKeeperApprovalFlow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts:1476:3)\n    at run_Prgi_webapplication_printerkeeper_submit_new_edition_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\workflows\\Prgi_webapplication_printerkeeper_submit_new_edition.workflow.ts:12:3)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts:8:5\nError: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes\nError: End of central directory record signature not found. Either not a zip file, or file is truncated.",
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-p-37b21-→-Comment-→-E-Sign-→-Submit-new-edition-printer\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-p-37b21-→-Comment-→-E-Sign-→-Submit-new-edition-printer\\error-context.md",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-10T06:38:32.116Z",
+          "endedAt": "2026-12-10T06:38:43.882Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 2267,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 1536,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 1527,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 111,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 90,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 578,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 574,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 3,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 4159,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 277,
+            "column": 14,
+            "function": "loginPrinterKeeper"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 1097,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 281,
+            "column": 14,
+            "function": "loginPrinterKeeper"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])')",
+          "category": "pw:api",
+          "durationMs": 121,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 88,
+            "column": 31,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('button.p-dialog-header-close').first()",
+          "category": "pw:api",
+          "durationMs": 13,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('button[aria-label=\\'Close\\']').first()",
+          "category": "pw:api",
+          "durationMs": 16,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('button[aria-label*=\\'close\\' i]').first()",
+          "category": "pw:api",
+          "durationMs": 15,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('[title=\\'Close\\']').first()",
+          "category": "pw:api",
+          "durationMs": 14,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().locator('[title*=\\'close\\' i]').first()",
+          "category": "pw:api",
+          "durationMs": 12,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 111,
+            "column": 28,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().getByRole('button', { name: /^OK$/i }).first()",
+          "category": "pw:api",
+          "durationMs": 19,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 150,
+            "column": 23,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().getByRole('button', { name: /^Close$/i }).first()",
+          "category": "pw:api",
+          "durationMs": 47,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 150,
+            "column": 23,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Click locator('p-dialog.p-dialog-open,.p-dialog:visible,.mat-mdc-dialog-container:visible,.mat-dialog-container:visible,[role=\\'dialog\\']:visible,.cdk-overlay-pane:has([role=\\'dialog\\'])').first().getByRole('button', { name: /^Close$/i }).first()",
+          "category": "pw:api",
+          "durationMs": 53,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 155,
+            "column": 12,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 311,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 165,
+            "column": 18,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Wait for selector locator('input[formcontrolname=\"username\"],input[formcontrolname=\"email\"],input[type=\"email\"],input[name=\"username\"],input[name=\"email\"]').first()",
+          "category": "pw:api",
+          "durationMs": 25,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\processes\\Prgi.webapplication.printerkeeper.submit.new.edition.process.ts",
+            "line": 312,
+            "column": 18,
+            "function": "loginPrinterKeeper"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 930,
+          "error": "Error: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 558,
+          "error": "Error: apiRequestContext._wrapApiCall: file data stream has unexpected number of bytes",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 2219,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 2208,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "workflow": "signup",
+  "status": "passed",
+  "startedAt": "2026-12-08T08:59:30.142Z",
+  "finishedAt": "2026-12-08T09:00:32.395Z",
+  "durationMs": 62253,
+  "exitCode": 0,
+  "environment": "uat"
+}

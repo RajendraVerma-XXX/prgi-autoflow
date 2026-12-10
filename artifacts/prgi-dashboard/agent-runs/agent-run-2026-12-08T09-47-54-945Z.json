@@ -1,0 +1,24 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T09-47-54-945Z",
+  "startedAt": "2026-12-08T09:47:54.945Z",
+  "finishedAt": "2026-12-08T09:49:02.690Z",
+  "durationMs": 67745,
+  "status": "passed",
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Complete Publisher Profile",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+      "project": "publisher-profile",
+      "status": "passed",
+      "durationMs": 41761,
+      "errors": []
+    }
+  ]
+}

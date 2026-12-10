@@ -1,0 +1,3015 @@
+{
+  "metadata": {
+    "runId": "2026-12-08T12-15-54-770Z-2640",
+    "projectName": "PRGI Automation",
+    "application": "RNI Portal",
+    "applicationVersion": "Not supplied",
+    "environment": "mou",
+    "branch": "Not supplied",
+    "commit": "Not supplied",
+    "pipeline": "Local / unspecified",
+    "runUrl": "Not supplied",
+    "build": "Local Execution",
+    "host": "UTL-LPT-4189",
+    "platform": "win32 10.0.19045",
+    "nodeVersion": "v18.20.8",
+    "playwrightVersion": "1.61.1",
+    "workers": 1,
+    "startedAt": "2026-12-08T12:16:01.108Z",
+    "endedAt": "2026-12-08T12:16:19.964Z",
+    "runnerStatus": "failed",
+    "discoveredTests": 1,
+    "projects": [
+      "signup"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "flaky": 0,
+    "timedOut": 0,
+    "passRate": 0,
+    "failureRate": 100,
+    "durationMs": 9971,
+    "averageDurationMs": 9971,
+    "medianDurationMs": 9971,
+    "slowestDurationMs": 9971,
+    "discovered": 1,
+    "notRun": 0
+  },
+  "qualityGate": {
+    "status": "REVIEW REQUIRED",
+    "failedOrTimedOut": 1,
+    "rule": "Review required when failed or timed-out tests exist"
+  },
+  "projectSummary": [
+    {
+      "name": "signup",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 9971,
+      "averageDurationMs": 9971,
+      "medianDurationMs": 9971,
+      "slowestDurationMs": 9971
+    }
+  ],
+  "moduleSummary": [
+    {
+      "module": "Signup & Authentication",
+      "projects": [
+        "signup"
+      ],
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "durationMs": 9971,
+      "passRate": 0,
+      "failureRate": 100
+    }
+  ],
+  "achievements": {
+    "uniqueAutomatedTestsInThisRun": 1,
+    "workflowsRepresentedInThisRun": 1,
+    "projectsExecutedInThisRun": 1,
+    "testsWithStepData": 1,
+    "note": "Execution-derived indicators only. Total application coverage and reusable-component counts require an independently maintained inventory."
+  },
+  "failureCategories": {
+    "Authentication / Authorization": 1
+  },
+  "failures": [
+    {
+      "id": "beb2d1213540009ad0ae-d4197bd8663be949ba81",
+      "title": "Account Creation and Login Verification",
+      "titlePath": [
+        "",
+        "signup",
+        "modules\\prgi\\signup\\specs\\signup.spec.ts",
+        "PRGI Signup",
+        "Account Creation and Login Verification"
+      ],
+      "suite": "signup / modules\\prgi\\signup\\specs\\signup.spec.ts / PRGI Signup",
+      "project": "signup",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 9971,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+        "line": 53,
+        "column": 7
+      },
+      "error": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --",
+      "stack": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --\n    at executeSignupWorkflow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\signup-orchestrator.process.ts:33:11)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts:192:11\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts:191:9",
+      "attachments": [
+        {
+          "name": "signup-execution-context",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 272
+        },
+        {
+          "name": "workflow-0001-signup-started",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 180
+        },
+        {
+          "name": "workflow-0002-signup-and-login-started",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 190
+        },
+        {
+          "name": "workflow-0003-signup-and-login-failed",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 3513
+        },
+        {
+          "name": "signup-execution-summary",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 386
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\video-1.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "PRGI Signup",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Account Creation and Login Verification",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-engine",
+          "description": "Recursive Workflow Engine",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "type": "automation-architecture",
+          "description": "Playwright POM",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-id",
+          "description": "beb2d1213540009ad0ae-d4197bd8663be949ba81"
+        },
+        {
+          "type": "workflow-timeout",
+          "description": "40 minutes"
+        },
+        {
+          "type": "workflow-status",
+          "description": "FAILED"
+        },
+        {
+          "type": "workflow-error",
+          "description": "[SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --"
+        }
+      ],
+      "startedAt": "2026-12-08T12:16:02.814Z",
+      "endedAt": "2026-12-08T12:16:13.953Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 9971,
+          "error": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --",
+          "stack": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --\n    at executeSignupWorkflow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\signup-orchestrator.process.ts:33:11)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts:192:11\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts:191:9",
+          "attachments": [
+            {
+              "name": "signup-execution-context",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 272
+            },
+            {
+              "name": "workflow-0001-signup-started",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 180
+            },
+            {
+              "name": "workflow-0002-signup-and-login-started",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 190
+            },
+            {
+              "name": "workflow-0003-signup-and-login-failed",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 3513
+            },
+            {
+              "name": "signup-execution-summary",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 386
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\video-1.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T12:16:02.814Z",
+          "endedAt": "2026-12-08T12:16:13.953Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 832,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 376,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 365,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 98,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 79,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 311,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 308,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Initialize PRGI Signup execution",
+          "category": "test.step",
+          "durationMs": 4,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 168,
+            "column": 9
+          }
+        },
+        {
+          "title": "Initialize PRGI Signup execution / Attach \"signup-execution-context\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 172,
+            "column": 26
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow",
+          "category": "test.step",
+          "durationMs": 8069,
+          "error": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 191,
+            "column": 9
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Attach \"workflow-0001-signup-started\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 104,
+            "column": 24,
+            "function": "attachEvent"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Attach \"workflow-0002-signup-and-login-started\"",
+          "category": "test.attach",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 104,
+            "column": 24,
+            "function": "attachEvent"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Create page",
+          "category": "pw:api",
+          "durationMs": 166,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\workflows\\Prgi_webapplication_signup.workflow.ts",
+            "line": 60,
+            "column": 51,
+            "function": "run_Prgi_webapplication_signup_1"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Navigate to \"/rni-uat-mou/\"",
+          "category": "pw:api",
+          "durationMs": 1843,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1639,
+            "column": 16,
+            "function": "registerUser"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for load state \"domcontentloaded\"",
+          "category": "pw:api",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 472,
+            "column": 16,
+            "function": "waitForStableUI"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 543,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 473,
+            "column": 16,
+            "function": "waitForStableUI"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Expect \"toHaveTitle\"",
+          "category": "expect",
+          "durationMs": 104,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1644,
+            "column": 24,
+            "function": "registerUser"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for selector locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 35,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 587,
+            "column": 18,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Expect \"toBeEnabled\" locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "expect",
+          "durationMs": 18,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 588,
+            "column": 26,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 17,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 596,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 268,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 597,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Scroll into view locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 57,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 492,
+            "column": 18,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 315,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 493,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Click locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 49,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 496,
+            "column": 22,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 419,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 500,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 16,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 503,
+            "column": 24,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for selector locator('.cdk-overlay-pane mat-option, mat-option, [role=\\'option\\']').first()",
+          "category": "pw:api",
+          "durationMs": 14,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 515,
+            "column": 14,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 525,
+            "column": 33,
+            "function": "collectAvailableRoles"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 610,
+            "column": 37,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 625,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 411,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 626,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 596,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 259,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 597,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Scroll into view locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 30,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 492,
+            "column": 18,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 308,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 493,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Click locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 31,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 496,
+            "column": 22,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 415,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 500,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 503,
+            "column": 24,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for selector locator('.cdk-overlay-pane mat-option, mat-option, [role=\\'option\\']').first()",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 515,
+            "column": 14,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 525,
+            "column": 33,
+            "function": "collectAvailableRoles"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 610,
+            "column": 37,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 625,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 421,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 626,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 596,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 262,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 597,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Scroll into view locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 33,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 492,
+            "column": 18,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 309,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 493,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Click locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 24,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 496,
+            "column": 22,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 419,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 500,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 503,
+            "column": 24,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for selector locator('.cdk-overlay-pane mat-option, mat-option, [role=\\'option\\']').first()",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 515,
+            "column": 14,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 525,
+            "column": 33,
+            "function": "collectAvailableRoles"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 610,
+            "column": 37,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 625,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 411,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 626,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 630,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Screenshot",
+          "category": "pw:api",
+          "durationMs": 258,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1607,
+            "column": 16,
+            "function": "saveFailureArtifact"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Close page",
+          "category": "pw:api",
+          "durationMs": 172,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\workflows\\Prgi_webapplication_signup.workflow.ts",
+            "line": 92,
+            "column": 32,
+            "function": "run_Prgi_webapplication_signup_1"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Attach \"workflow-0003-signup-and-login-failed\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 104,
+            "column": 24,
+            "function": "attachEvent"
+          }
+        },
+        {
+          "title": "Attach \"signup-execution-summary\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 241,
+            "column": 24
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 1521,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 1383,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 657,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 185,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 179,
+          "error": "",
+          "location": null
+        }
+      ],
+      "category": "Authentication / Authorization"
+    }
+  ],
+  "flakyTests": [],
+  "slowestTests": [
+    {
+      "id": "beb2d1213540009ad0ae-d4197bd8663be949ba81",
+      "title": "Account Creation and Login Verification",
+      "titlePath": [
+        "",
+        "signup",
+        "modules\\prgi\\signup\\specs\\signup.spec.ts",
+        "PRGI Signup",
+        "Account Creation and Login Verification"
+      ],
+      "suite": "signup / modules\\prgi\\signup\\specs\\signup.spec.ts / PRGI Signup",
+      "project": "signup",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 9971,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+        "line": 53,
+        "column": 7
+      },
+      "error": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --",
+      "stack": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --\n    at executeSignupWorkflow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\signup-orchestrator.process.ts:33:11)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts:192:11\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts:191:9",
+      "attachments": [
+        {
+          "name": "signup-execution-context",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 272
+        },
+        {
+          "name": "workflow-0001-signup-started",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 180
+        },
+        {
+          "name": "workflow-0002-signup-and-login-started",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 190
+        },
+        {
+          "name": "workflow-0003-signup-and-login-failed",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 3513
+        },
+        {
+          "name": "signup-execution-summary",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 386
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\video-1.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "PRGI Signup",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Account Creation and Login Verification",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-engine",
+          "description": "Recursive Workflow Engine",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "type": "automation-architecture",
+          "description": "Playwright POM",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-id",
+          "description": "beb2d1213540009ad0ae-d4197bd8663be949ba81"
+        },
+        {
+          "type": "workflow-timeout",
+          "description": "40 minutes"
+        },
+        {
+          "type": "workflow-status",
+          "description": "FAILED"
+        },
+        {
+          "type": "workflow-error",
+          "description": "[SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --"
+        }
+      ],
+      "startedAt": "2026-12-08T12:16:02.814Z",
+      "endedAt": "2026-12-08T12:16:13.953Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 9971,
+          "error": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --",
+          "stack": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --\n    at executeSignupWorkflow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\signup-orchestrator.process.ts:33:11)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts:192:11\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts:191:9",
+          "attachments": [
+            {
+              "name": "signup-execution-context",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 272
+            },
+            {
+              "name": "workflow-0001-signup-started",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 180
+            },
+            {
+              "name": "workflow-0002-signup-and-login-started",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 190
+            },
+            {
+              "name": "workflow-0003-signup-and-login-failed",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 3513
+            },
+            {
+              "name": "signup-execution-summary",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 386
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\video-1.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T12:16:02.814Z",
+          "endedAt": "2026-12-08T12:16:13.953Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 832,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 376,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 365,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 98,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 79,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 311,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 308,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Initialize PRGI Signup execution",
+          "category": "test.step",
+          "durationMs": 4,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 168,
+            "column": 9
+          }
+        },
+        {
+          "title": "Initialize PRGI Signup execution / Attach \"signup-execution-context\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 172,
+            "column": 26
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow",
+          "category": "test.step",
+          "durationMs": 8069,
+          "error": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 191,
+            "column": 9
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Attach \"workflow-0001-signup-started\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 104,
+            "column": 24,
+            "function": "attachEvent"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Attach \"workflow-0002-signup-and-login-started\"",
+          "category": "test.attach",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 104,
+            "column": 24,
+            "function": "attachEvent"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Create page",
+          "category": "pw:api",
+          "durationMs": 166,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\workflows\\Prgi_webapplication_signup.workflow.ts",
+            "line": 60,
+            "column": 51,
+            "function": "run_Prgi_webapplication_signup_1"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Navigate to \"/rni-uat-mou/\"",
+          "category": "pw:api",
+          "durationMs": 1843,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1639,
+            "column": 16,
+            "function": "registerUser"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for load state \"domcontentloaded\"",
+          "category": "pw:api",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 472,
+            "column": 16,
+            "function": "waitForStableUI"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 543,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 473,
+            "column": 16,
+            "function": "waitForStableUI"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Expect \"toHaveTitle\"",
+          "category": "expect",
+          "durationMs": 104,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1644,
+            "column": 24,
+            "function": "registerUser"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for selector locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 35,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 587,
+            "column": 18,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Expect \"toBeEnabled\" locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "expect",
+          "durationMs": 18,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 588,
+            "column": 26,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 17,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 596,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 268,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 597,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Scroll into view locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 57,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 492,
+            "column": 18,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 315,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 493,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Click locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 49,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 496,
+            "column": 22,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 419,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 500,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 16,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 503,
+            "column": 24,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for selector locator('.cdk-overlay-pane mat-option, mat-option, [role=\\'option\\']').first()",
+          "category": "pw:api",
+          "durationMs": 14,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 515,
+            "column": 14,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 525,
+            "column": 33,
+            "function": "collectAvailableRoles"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 610,
+            "column": 37,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 625,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 411,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 626,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 596,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 259,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 597,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Scroll into view locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 30,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 492,
+            "column": 18,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 308,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 493,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Click locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 31,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 496,
+            "column": 22,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 415,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 500,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 503,
+            "column": 24,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for selector locator('.cdk-overlay-pane mat-option, mat-option, [role=\\'option\\']').first()",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 515,
+            "column": 14,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 525,
+            "column": 33,
+            "function": "collectAvailableRoles"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 610,
+            "column": 37,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 625,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 421,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 626,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 596,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 262,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 597,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Scroll into view locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 33,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 492,
+            "column": 18,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 309,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 493,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Click locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 24,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 496,
+            "column": 22,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 419,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 500,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 503,
+            "column": 24,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for selector locator('.cdk-overlay-pane mat-option, mat-option, [role=\\'option\\']').first()",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 515,
+            "column": 14,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 525,
+            "column": 33,
+            "function": "collectAvailableRoles"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 610,
+            "column": 37,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 625,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 411,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 626,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 630,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Screenshot",
+          "category": "pw:api",
+          "durationMs": 258,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1607,
+            "column": 16,
+            "function": "saveFailureArtifact"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Close page",
+          "category": "pw:api",
+          "durationMs": 172,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\workflows\\Prgi_webapplication_signup.workflow.ts",
+            "line": 92,
+            "column": 32,
+            "function": "run_Prgi_webapplication_signup_1"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Attach \"workflow-0003-signup-and-login-failed\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 104,
+            "column": 24,
+            "function": "attachEvent"
+          }
+        },
+        {
+          "title": "Attach \"signup-execution-summary\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 241,
+            "column": 24
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 1521,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 1383,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 657,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 185,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 179,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ],
+  "retryCount": 0,
+  "previousRun": {
+    "runId": "2026-12-08T12-14-51-741Z-7064",
+    "endedAt": "2026-12-08T12:15:26.773Z",
+    "summary": {
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 18529,
+      "averageDurationMs": 18529,
+      "medianDurationMs": 18529,
+      "slowestDurationMs": 18529,
+      "discovered": 1,
+      "notRun": 0
+    }
+  },
+  "tests": [
+    {
+      "id": "beb2d1213540009ad0ae-d4197bd8663be949ba81",
+      "title": "Account Creation and Login Verification",
+      "titlePath": [
+        "",
+        "signup",
+        "modules\\prgi\\signup\\specs\\signup.spec.ts",
+        "PRGI Signup",
+        "Account Creation and Login Verification"
+      ],
+      "suite": "signup / modules\\prgi\\signup\\specs\\signup.spec.ts / PRGI Signup",
+      "project": "signup",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 9971,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+        "line": 53,
+        "column": 7
+      },
+      "error": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --",
+      "stack": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --\n    at executeSignupWorkflow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\signup-orchestrator.process.ts:33:11)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts:192:11\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts:191:9",
+      "attachments": [
+        {
+          "name": "signup-execution-context",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 272
+        },
+        {
+          "name": "workflow-0001-signup-started",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 180
+        },
+        {
+          "name": "workflow-0002-signup-and-login-started",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 190
+        },
+        {
+          "name": "workflow-0003-signup-and-login-failed",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 3513
+        },
+        {
+          "name": "signup-execution-summary",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 386
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\video-1.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "PRGI Signup",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Account Creation and Login Verification",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-engine",
+          "description": "Recursive Workflow Engine",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "type": "automation-architecture",
+          "description": "Playwright POM",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-id",
+          "description": "beb2d1213540009ad0ae-d4197bd8663be949ba81"
+        },
+        {
+          "type": "workflow-timeout",
+          "description": "40 minutes"
+        },
+        {
+          "type": "workflow-status",
+          "description": "FAILED"
+        },
+        {
+          "type": "workflow-error",
+          "description": "[SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --"
+        }
+      ],
+      "startedAt": "2026-12-08T12:16:02.814Z",
+      "endedAt": "2026-12-08T12:16:13.953Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 9971,
+          "error": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --",
+          "stack": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --\n    at executeSignupWorkflow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\signup-orchestrator.process.ts:33:11)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts:192:11\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts:191:9",
+          "attachments": [
+            {
+              "name": "signup-execution-context",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 272
+            },
+            {
+              "name": "workflow-0001-signup-started",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 180
+            },
+            {
+              "name": "workflow-0002-signup-and-login-started",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 190
+            },
+            {
+              "name": "workflow-0003-signup-and-login-failed",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 3513
+            },
+            {
+              "name": "signup-execution-summary",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 386
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\video-1.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-signup-specs--5bbca-tion-and-Login-Verification-signup\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T12:16:02.814Z",
+          "endedAt": "2026-12-08T12:16:13.953Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 832,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 376,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 365,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 98,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 79,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 311,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 308,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Initialize PRGI Signup execution",
+          "category": "test.step",
+          "durationMs": 4,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 168,
+            "column": 9
+          }
+        },
+        {
+          "title": "Initialize PRGI Signup execution / Attach \"signup-execution-context\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 172,
+            "column": 26
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow",
+          "category": "test.step",
+          "durationMs": 8069,
+          "error": "Error: [SIGNUP] Recursive workflow failed at 'signup-and-login': [ROLE] Could not find role \"Owner/Applicant - Owner of Newspapers and Periodicals\" after 3 attempts. Available: -- Select --",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 191,
+            "column": 9
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Attach \"workflow-0001-signup-started\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 104,
+            "column": 24,
+            "function": "attachEvent"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Attach \"workflow-0002-signup-and-login-started\"",
+          "category": "test.attach",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 104,
+            "column": 24,
+            "function": "attachEvent"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Create page",
+          "category": "pw:api",
+          "durationMs": 166,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\workflows\\Prgi_webapplication_signup.workflow.ts",
+            "line": 60,
+            "column": 51,
+            "function": "run_Prgi_webapplication_signup_1"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Navigate to \"/rni-uat-mou/\"",
+          "category": "pw:api",
+          "durationMs": 1843,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1639,
+            "column": 16,
+            "function": "registerUser"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for load state \"domcontentloaded\"",
+          "category": "pw:api",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 472,
+            "column": 16,
+            "function": "waitForStableUI"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 543,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 473,
+            "column": 16,
+            "function": "waitForStableUI"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Expect \"toHaveTitle\"",
+          "category": "expect",
+          "durationMs": 104,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1644,
+            "column": 24,
+            "function": "registerUser"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for selector locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 35,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 587,
+            "column": 18,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Expect \"toBeEnabled\" locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "expect",
+          "durationMs": 18,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 588,
+            "column": 26,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 17,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 596,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 268,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 597,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Scroll into view locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 57,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 492,
+            "column": 18,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 315,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 493,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Click locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 49,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 496,
+            "column": 22,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 419,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 500,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 16,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 503,
+            "column": 24,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for selector locator('.cdk-overlay-pane mat-option, mat-option, [role=\\'option\\']').first()",
+          "category": "pw:api",
+          "durationMs": 14,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 515,
+            "column": 14,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 525,
+            "column": 33,
+            "function": "collectAvailableRoles"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 610,
+            "column": 37,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 625,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 411,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 626,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 596,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 259,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 597,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Scroll into view locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 30,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 492,
+            "column": 18,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 308,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 493,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Click locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 31,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 496,
+            "column": 22,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 415,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 500,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 503,
+            "column": 24,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for selector locator('.cdk-overlay-pane mat-option, mat-option, [role=\\'option\\']').first()",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 515,
+            "column": 14,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 525,
+            "column": 33,
+            "function": "collectAvailableRoles"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 610,
+            "column": 37,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 625,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 421,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 626,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 596,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 262,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 597,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Scroll into view locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 33,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 492,
+            "column": 18,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 309,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 493,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Click locator('mat-select[formcontrolname=\"userType\"],mat-select[formcontrolname*=\"userType\" i],mat-select[formcontrolname*=\"role\" i],mat-select[aria-label*=\"user\" i],mat-select[aria-label*=\"type\" i],mat-select').first()",
+          "category": "pw:api",
+          "durationMs": 24,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 496,
+            "column": 22,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 419,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 500,
+            "column": 16,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 503,
+            "column": 24,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for selector locator('.cdk-overlay-pane mat-option, mat-option, [role=\\'option\\']').first()",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 515,
+            "column": 14,
+            "function": "openRoleDropdown"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 525,
+            "column": 33,
+            "function": "collectAvailableRoles"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Query count locator('.cdk-overlay-pane mat-option, .cdk-overlay-container mat-option, mat-option, [role=\\'option\\']')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 610,
+            "column": 37,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 625,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 411,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 626,
+            "column": 20,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Press \"Escape\"",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 630,
+            "column": 29,
+            "function": "selectSignupRole"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Screenshot",
+          "category": "pw:api",
+          "durationMs": 258,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1607,
+            "column": 16,
+            "function": "saveFailureArtifact"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Close page",
+          "category": "pw:api",
+          "durationMs": 172,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\workflows\\Prgi_webapplication_signup.workflow.ts",
+            "line": 92,
+            "column": 32,
+            "function": "run_Prgi_webapplication_signup_1"
+          }
+        },
+        {
+          "title": "Execute recursive Signup workflow / Attach \"workflow-0003-signup-and-login-failed\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 104,
+            "column": 24,
+            "function": "attachEvent"
+          }
+        },
+        {
+          "title": "Attach \"signup-execution-summary\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+            "line": 241,
+            "column": 24
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 1521,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 1383,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 657,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 185,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 179,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ]
+}

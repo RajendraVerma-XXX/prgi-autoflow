@@ -1,0 +1,1059 @@
+{
+  "metadata": {
+    "runId": "2026-12-08T10-04-53-131Z-13256",
+    "projectName": "PRGI Automation",
+    "application": "RNI Portal",
+    "applicationVersion": "Not supplied",
+    "environment": "uat",
+    "branch": "Not supplied",
+    "commit": "Not supplied",
+    "pipeline": "Local / unspecified",
+    "runUrl": "Not supplied",
+    "build": "Local Execution",
+    "host": "UTL-LPT-4189",
+    "platform": "win32 10.0.19045",
+    "nodeVersion": "v18.20.8",
+    "playwrightVersion": "1.61.1",
+    "workers": 1,
+    "startedAt": "2026-12-08T10:04:59.306Z",
+    "endedAt": "2026-12-08T10:05:08.650Z",
+    "runnerStatus": "failed",
+    "discoveredTests": 1,
+    "projects": [
+      "registration-part-b"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "flaky": 0,
+    "timedOut": 0,
+    "passRate": 0,
+    "failureRate": 100,
+    "durationMs": 1127,
+    "averageDurationMs": 1127,
+    "medianDurationMs": 1127,
+    "slowestDurationMs": 1127,
+    "discovered": 1,
+    "notRun": 0
+  },
+  "qualityGate": {
+    "status": "REVIEW REQUIRED",
+    "failedOrTimedOut": 1,
+    "rule": "Review required when failed or timed-out tests exist"
+  },
+  "projectSummary": [
+    {
+      "name": "registration-part-b",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 1127,
+      "averageDurationMs": 1127,
+      "medianDurationMs": 1127,
+      "slowestDurationMs": 1127
+    }
+  ],
+  "moduleSummary": [
+    {
+      "module": "Registration Part B",
+      "projects": [
+        "registration-part-b"
+      ],
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "durationMs": 1127,
+      "passRate": 0,
+      "failureRate": 100
+    }
+  ],
+  "achievements": {
+    "uniqueAutomatedTestsInThisRun": 1,
+    "workflowsRepresentedInThisRun": 1,
+    "projectsExecutedInThisRun": 1,
+    "testsWithStepData": 1,
+    "note": "Execution-derived indicators only. Total application coverage and reusable-component counts require an independently maintained inventory."
+  },
+  "failureCategories": {
+    "Unclassified — review required": 1
+  },
+  "failures": [
+    {
+      "id": "83b61f37358ae8af2b7b-c1c380e04576bfff9677",
+      "title": "Registration Part-B Auto-Fill",
+      "titlePath": [
+        "",
+        "registration-part-b",
+        "modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+        "Registration Part-B",
+        "Registration Part-B Auto-Fill"
+      ],
+      "suite": "registration-part-b / modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts / Registration Part-B",
+      "project": "registration-part-b",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 1127,
+      "retry": 0,
+      "location": {
+        "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+        "line": 14,
+        "column": 7
+      },
+      "error": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).",
+      "stack": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).\n    at RegistrationPartBWorkflow.createWorkflowError (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:883:12)\n    at RegistrationPartBWorkflow.execute (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:132:18)\n    at run_Registration_PartB_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:899:3)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts:45:9\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts:44:7",
+      "attachments": [
+        {
+          "name": "registration-part-b-failure",
+          "contentType": "image/png",
+          "path": null,
+          "bodyBytes": 4027
+        },
+        {
+          "name": "registration-part-b-error",
+          "contentType": "text/plain",
+          "path": null,
+          "bodyBytes": 501
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "Registration Part-B",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Registration Part-B form automation",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution",
+          "description": "83b61f37358ae8af2b7b-c1c380e04576bfff9677"
+        }
+      ],
+      "startedAt": "2026-12-08T10:05:00.877Z",
+      "endedAt": "2026-12-08T10:05:02.650Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 1127,
+          "error": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).",
+          "stack": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).\n    at RegistrationPartBWorkflow.createWorkflowError (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:883:12)\n    at RegistrationPartBWorkflow.execute (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:132:18)\n    at run_Registration_PartB_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:899:3)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts:45:9\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts:44:7",
+          "attachments": [
+            {
+              "name": "registration-part-b-failure",
+              "contentType": "image/png",
+              "path": null,
+              "bodyBytes": 4027
+            },
+            {
+              "name": "registration-part-b-error",
+              "contentType": "text/plain",
+              "path": null,
+              "bodyBytes": 501
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T10:05:00.877Z",
+          "endedAt": "2026-12-08T10:05:02.650Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 855,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 292,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 286,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 90,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 69,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 432,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 429,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Initialize Registration Part-B execution",
+          "category": "test.step",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+            "line": 37,
+            "column": 7
+          }
+        },
+        {
+          "title": "Execute Registration Part-B form automation",
+          "category": "test.step",
+          "durationMs": 223,
+          "error": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+            "line": 44,
+            "column": 7
+          }
+        },
+        {
+          "title": "Execute Registration Part-B form automation / Screenshot",
+          "category": "pw:api",
+          "durationMs": 164,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts",
+            "line": 834,
+            "column": 8,
+            "function": "RegistrationPartBWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "Execute Registration Part-B form automation / Attach \"registration-part-b-failure\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts",
+            "line": 840,
+            "column": 12,
+            "function": "RegistrationPartBWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "Execute Registration Part-B form automation / Attach \"registration-part-b-error\"",
+          "category": "test.attach",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts",
+            "line": 848,
+            "column": 10,
+            "function": "RegistrationPartBWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 399,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 255,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 179,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 185,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 170,
+          "error": "",
+          "location": null
+        }
+      ],
+      "category": "Unclassified — review required"
+    }
+  ],
+  "flakyTests": [],
+  "slowestTests": [
+    {
+      "id": "83b61f37358ae8af2b7b-c1c380e04576bfff9677",
+      "title": "Registration Part-B Auto-Fill",
+      "titlePath": [
+        "",
+        "registration-part-b",
+        "modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+        "Registration Part-B",
+        "Registration Part-B Auto-Fill"
+      ],
+      "suite": "registration-part-b / modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts / Registration Part-B",
+      "project": "registration-part-b",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 1127,
+      "retry": 0,
+      "location": {
+        "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+        "line": 14,
+        "column": 7
+      },
+      "error": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).",
+      "stack": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).\n    at RegistrationPartBWorkflow.createWorkflowError (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:883:12)\n    at RegistrationPartBWorkflow.execute (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:132:18)\n    at run_Registration_PartB_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:899:3)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts:45:9\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts:44:7",
+      "attachments": [
+        {
+          "name": "registration-part-b-failure",
+          "contentType": "image/png",
+          "path": null,
+          "bodyBytes": 4027
+        },
+        {
+          "name": "registration-part-b-error",
+          "contentType": "text/plain",
+          "path": null,
+          "bodyBytes": 501
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "Registration Part-B",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Registration Part-B form automation",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution",
+          "description": "83b61f37358ae8af2b7b-c1c380e04576bfff9677"
+        }
+      ],
+      "startedAt": "2026-12-08T10:05:00.877Z",
+      "endedAt": "2026-12-08T10:05:02.650Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 1127,
+          "error": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).",
+          "stack": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).\n    at RegistrationPartBWorkflow.createWorkflowError (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:883:12)\n    at RegistrationPartBWorkflow.execute (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:132:18)\n    at run_Registration_PartB_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:899:3)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts:45:9\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts:44:7",
+          "attachments": [
+            {
+              "name": "registration-part-b-failure",
+              "contentType": "image/png",
+              "path": null,
+              "bodyBytes": 4027
+            },
+            {
+              "name": "registration-part-b-error",
+              "contentType": "text/plain",
+              "path": null,
+              "bodyBytes": 501
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T10:05:00.877Z",
+          "endedAt": "2026-12-08T10:05:02.650Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 855,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 292,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 286,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 90,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 69,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 432,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 429,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Initialize Registration Part-B execution",
+          "category": "test.step",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+            "line": 37,
+            "column": 7
+          }
+        },
+        {
+          "title": "Execute Registration Part-B form automation",
+          "category": "test.step",
+          "durationMs": 223,
+          "error": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+            "line": 44,
+            "column": 7
+          }
+        },
+        {
+          "title": "Execute Registration Part-B form automation / Screenshot",
+          "category": "pw:api",
+          "durationMs": 164,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts",
+            "line": 834,
+            "column": 8,
+            "function": "RegistrationPartBWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "Execute Registration Part-B form automation / Attach \"registration-part-b-failure\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts",
+            "line": 840,
+            "column": 12,
+            "function": "RegistrationPartBWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "Execute Registration Part-B form automation / Attach \"registration-part-b-error\"",
+          "category": "test.attach",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts",
+            "line": 848,
+            "column": 10,
+            "function": "RegistrationPartBWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 399,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 255,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 179,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 185,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 170,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ],
+  "retryCount": 0,
+  "previousRun": {
+    "runId": "2026-12-08T10-03-20-768Z-21480",
+    "endedAt": "2026-12-08T10:03:39.630Z",
+    "summary": {
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 1655,
+      "averageDurationMs": 1655,
+      "medianDurationMs": 1655,
+      "slowestDurationMs": 1655,
+      "discovered": 1,
+      "notRun": 0
+    }
+  },
+  "tests": [
+    {
+      "id": "83b61f37358ae8af2b7b-c1c380e04576bfff9677",
+      "title": "Registration Part-B Auto-Fill",
+      "titlePath": [
+        "",
+        "registration-part-b",
+        "modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+        "Registration Part-B",
+        "Registration Part-B Auto-Fill"
+      ],
+      "suite": "registration-part-b / modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts / Registration Part-B",
+      "project": "registration-part-b",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 1127,
+      "retry": 0,
+      "location": {
+        "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+        "line": 14,
+        "column": 7
+      },
+      "error": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).",
+      "stack": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).\n    at RegistrationPartBWorkflow.createWorkflowError (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:883:12)\n    at RegistrationPartBWorkflow.execute (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:132:18)\n    at run_Registration_PartB_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:899:3)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts:45:9\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts:44:7",
+      "attachments": [
+        {
+          "name": "registration-part-b-failure",
+          "contentType": "image/png",
+          "path": null,
+          "bodyBytes": 4027
+        },
+        {
+          "name": "registration-part-b-error",
+          "contentType": "text/plain",
+          "path": null,
+          "bodyBytes": 501
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "Registration Part-B",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Registration Part-B form automation",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution",
+          "description": "83b61f37358ae8af2b7b-c1c380e04576bfff9677"
+        }
+      ],
+      "startedAt": "2026-12-08T10:05:00.877Z",
+      "endedAt": "2026-12-08T10:05:02.650Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 1127,
+          "error": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).",
+          "stack": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).\n    at RegistrationPartBWorkflow.createWorkflowError (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:883:12)\n    at RegistrationPartBWorkflow.execute (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:132:18)\n    at run_Registration_PartB_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts:899:3)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts:45:9\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts:44:7",
+          "attachments": [
+            {
+              "name": "registration-part-b-failure",
+              "contentType": "image/png",
+              "path": null,
+              "bodyBytes": 4027
+            },
+            {
+              "name": "registration-part-b-error",
+              "contentType": "text/plain",
+              "path": null,
+              "bodyBytes": 501
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--2149b-gistration-Part-B-Auto-Fill-registration-part-b\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T10:05:00.877Z",
+          "endedAt": "2026-12-08T10:05:02.650Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 855,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 292,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 286,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 90,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 69,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 432,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 429,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Initialize Registration Part-B execution",
+          "category": "test.step",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+            "line": 37,
+            "column": 7
+          }
+        },
+        {
+          "title": "Execute Registration Part-B form automation",
+          "category": "test.step",
+          "durationMs": 223,
+          "error": "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat).",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+            "line": 44,
+            "column": 7
+          }
+        },
+        {
+          "title": "Execute Registration Part-B form automation / Screenshot",
+          "category": "pw:api",
+          "durationMs": 164,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts",
+            "line": 834,
+            "column": 8,
+            "function": "RegistrationPartBWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "Execute Registration Part-B form automation / Attach \"registration-part-b-failure\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts",
+            "line": 840,
+            "column": 12,
+            "function": "RegistrationPartBWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "Execute Registration Part-B form automation / Attach \"registration-part-b-error\"",
+          "category": "test.attach",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\workflows\\Registration_PartB.workflow.ts",
+            "line": 848,
+            "column": 10,
+            "function": "RegistrationPartBWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 399,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 255,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 179,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 185,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 170,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ]
+}

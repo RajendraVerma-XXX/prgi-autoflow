@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T10-25-35-832Z",
+  "startedAt": "2026-12-08T10:25:35.832Z",
+  "finishedAt": "2026-12-08T10:25:50.573Z",
+  "durationMs": 14741,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "End-to-End Publication Title Verification Pipeline",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+      "project": "registration-part-a",
+      "status": "failed",
+      "durationMs": 1057,
+      "errors": [
+        "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first."
+      ]
+    }
+  ]
+}

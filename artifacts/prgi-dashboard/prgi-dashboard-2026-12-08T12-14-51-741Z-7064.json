@@ -1,0 +1,1230 @@
+{
+  "metadata": {
+    "runId": "2026-12-08T12-14-51-741Z-7064",
+    "projectName": "PRGI Automation",
+    "application": "RNI Portal",
+    "applicationVersion": "Not supplied",
+    "environment": "mou",
+    "branch": "Not supplied",
+    "commit": "Not supplied",
+    "pipeline": "Local / unspecified",
+    "runUrl": "Not supplied",
+    "build": "Local Execution",
+    "host": "UTL-LPT-4189",
+    "platform": "win32 10.0.19045",
+    "nodeVersion": "v18.20.8",
+    "playwrightVersion": "1.61.1",
+    "workers": 1,
+    "startedAt": "2026-12-08T12:14:58.350Z",
+    "endedAt": "2026-12-08T12:15:26.773Z",
+    "runnerStatus": "failed",
+    "discoveredTests": 1,
+    "projects": [
+      "application-title-registration"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "flaky": 0,
+    "timedOut": 0,
+    "passRate": 0,
+    "failureRate": 100,
+    "durationMs": 18529,
+    "averageDurationMs": 18529,
+    "medianDurationMs": 18529,
+    "slowestDurationMs": 18529,
+    "discovered": 1,
+    "notRun": 0
+  },
+  "qualityGate": {
+    "status": "REVIEW REQUIRED",
+    "failedOrTimedOut": 1,
+    "rule": "Review required when failed or timed-out tests exist"
+  },
+  "projectSummary": [
+    {
+      "name": "application-title-registration",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 18529,
+      "averageDurationMs": 18529,
+      "medianDurationMs": 18529,
+      "slowestDurationMs": 18529
+    }
+  ],
+  "moduleSummary": [
+    {
+      "module": "Registration Part A",
+      "projects": [
+        "application-title-registration"
+      ],
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "durationMs": 18529,
+      "passRate": 0,
+      "failureRate": 100
+    }
+  ],
+  "achievements": {
+    "uniqueAutomatedTestsInThisRun": 1,
+    "workflowsRepresentedInThisRun": 1,
+    "projectsExecutedInThisRun": 1,
+    "testsWithStepData": 1,
+    "note": "Execution-derived indicators only. Total application coverage and reusable-component counts require an independently maintained inventory."
+  },
+  "failureCategories": {
+    "Timeout / Synchronization": 1
+  },
+  "failures": [
+    {
+      "id": "31ec1f7e33a3db75a9d8-0135001e16c22a4134da",
+      "title": "Application Title Registration Automation",
+      "titlePath": [
+        "",
+        "application-title-registration",
+        "modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+        "Application Title Registration",
+        "Application Title Registration Automation"
+      ],
+      "suite": "application-title-registration / modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts / Application Title Registration",
+      "project": "application-title-registration",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 18529,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+        "line": 14,
+        "column": 7
+      },
+      "error": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n",
+      "stack": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n\n    at ApplicationTitleRegistrationWorkflow.createWorkflowError (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:417:12)\n    at ApplicationTitleRegistrationWorkflow.execute (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:60:18)\n    at run_Application_Title_Registration_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:433:3)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts:54:9\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts:53:7",
+      "attachments": [
+        {
+          "name": "application-title-registration-failure",
+          "contentType": "image/png",
+          "path": null,
+          "bodyBytes": 305039
+        },
+        {
+          "name": "application-title-registration-error",
+          "contentType": "text/plain",
+          "path": null,
+          "bodyBytes": 173
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "Application Title Registration",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Application Title Registration form automation",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-mode",
+          "description": "Standalone workflow execution",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-id",
+          "description": "31ec1f7e33a3db75a9d8-0135001e16c22a4134da"
+        }
+      ],
+      "startedAt": "2026-12-08T12:14:59.814Z",
+      "endedAt": "2026-12-08T12:15:20.165Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 18529,
+          "error": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n",
+          "stack": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n\n    at ApplicationTitleRegistrationWorkflow.createWorkflowError (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:417:12)\n    at ApplicationTitleRegistrationWorkflow.execute (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:60:18)\n    at run_Application_Title_Registration_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:433:3)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts:54:9\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts:53:7",
+          "attachments": [
+            {
+              "name": "application-title-registration-failure",
+              "contentType": "image/png",
+              "path": null,
+              "bodyBytes": 305039
+            },
+            {
+              "name": "application-title-registration-error",
+              "contentType": "text/plain",
+              "path": null,
+              "bodyBytes": 173
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T12:14:59.814Z",
+          "endedAt": "2026-12-08T12:15:20.165Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 1598,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 984,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 977,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 154,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 129,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 419,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 415,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Initialize Application Title Registration",
+          "category": "test.step",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 46,
+            "column": 7
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow",
+          "category": "test.step",
+          "durationMs": 16964,
+          "error": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 1581,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 77,
+            "column": 21,
+            "function": "ApplicationTitleRegistrationWorkflow.initialize"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 234,
+            "column": 21,
+            "function": "ApplicationTitleRegistrationWorkflow.openRegistrationList"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Wait for load state \"domcontentloaded\"",
+          "category": "pw:api",
+          "durationMs": 3,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 239,
+            "column": 21,
+            "function": "ApplicationTitleRegistrationWorkflow.openRegistrationList"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Wait for selector locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first()",
+          "category": "pw:api",
+          "durationMs": 15061,
+          "error": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 257,
+            "column": 8,
+            "function": "ApplicationTitleRegistrationWorkflow.openRegistrationList"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Screenshot",
+          "category": "pw:api",
+          "durationMs": 228,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 372,
+            "column": 8,
+            "function": "ApplicationTitleRegistrationWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Attach \"application-title-registration-failure\"",
+          "category": "test.attach",
+          "durationMs": 6,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 381,
+            "column": 10,
+            "function": "ApplicationTitleRegistrationWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Attach \"application-title-registration-error\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 388,
+            "column": 10,
+            "function": "ApplicationTitleRegistrationWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 1012,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 771,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 178,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 227,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 215,
+          "error": "",
+          "location": null
+        }
+      ],
+      "category": "Timeout / Synchronization"
+    }
+  ],
+  "flakyTests": [],
+  "slowestTests": [
+    {
+      "id": "31ec1f7e33a3db75a9d8-0135001e16c22a4134da",
+      "title": "Application Title Registration Automation",
+      "titlePath": [
+        "",
+        "application-title-registration",
+        "modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+        "Application Title Registration",
+        "Application Title Registration Automation"
+      ],
+      "suite": "application-title-registration / modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts / Application Title Registration",
+      "project": "application-title-registration",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 18529,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+        "line": 14,
+        "column": 7
+      },
+      "error": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n",
+      "stack": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n\n    at ApplicationTitleRegistrationWorkflow.createWorkflowError (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:417:12)\n    at ApplicationTitleRegistrationWorkflow.execute (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:60:18)\n    at run_Application_Title_Registration_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:433:3)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts:54:9\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts:53:7",
+      "attachments": [
+        {
+          "name": "application-title-registration-failure",
+          "contentType": "image/png",
+          "path": null,
+          "bodyBytes": 305039
+        },
+        {
+          "name": "application-title-registration-error",
+          "contentType": "text/plain",
+          "path": null,
+          "bodyBytes": 173
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "Application Title Registration",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Application Title Registration form automation",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-mode",
+          "description": "Standalone workflow execution",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-id",
+          "description": "31ec1f7e33a3db75a9d8-0135001e16c22a4134da"
+        }
+      ],
+      "startedAt": "2026-12-08T12:14:59.814Z",
+      "endedAt": "2026-12-08T12:15:20.165Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 18529,
+          "error": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n",
+          "stack": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n\n    at ApplicationTitleRegistrationWorkflow.createWorkflowError (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:417:12)\n    at ApplicationTitleRegistrationWorkflow.execute (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:60:18)\n    at run_Application_Title_Registration_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:433:3)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts:54:9\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts:53:7",
+          "attachments": [
+            {
+              "name": "application-title-registration-failure",
+              "contentType": "image/png",
+              "path": null,
+              "bodyBytes": 305039
+            },
+            {
+              "name": "application-title-registration-error",
+              "contentType": "text/plain",
+              "path": null,
+              "bodyBytes": 173
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T12:14:59.814Z",
+          "endedAt": "2026-12-08T12:15:20.165Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 1598,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 984,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 977,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 154,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 129,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 419,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 415,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Initialize Application Title Registration",
+          "category": "test.step",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 46,
+            "column": 7
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow",
+          "category": "test.step",
+          "durationMs": 16964,
+          "error": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 1581,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 77,
+            "column": 21,
+            "function": "ApplicationTitleRegistrationWorkflow.initialize"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 234,
+            "column": 21,
+            "function": "ApplicationTitleRegistrationWorkflow.openRegistrationList"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Wait for load state \"domcontentloaded\"",
+          "category": "pw:api",
+          "durationMs": 3,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 239,
+            "column": 21,
+            "function": "ApplicationTitleRegistrationWorkflow.openRegistrationList"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Wait for selector locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first()",
+          "category": "pw:api",
+          "durationMs": 15061,
+          "error": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 257,
+            "column": 8,
+            "function": "ApplicationTitleRegistrationWorkflow.openRegistrationList"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Screenshot",
+          "category": "pw:api",
+          "durationMs": 228,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 372,
+            "column": 8,
+            "function": "ApplicationTitleRegistrationWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Attach \"application-title-registration-failure\"",
+          "category": "test.attach",
+          "durationMs": 6,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 381,
+            "column": 10,
+            "function": "ApplicationTitleRegistrationWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Attach \"application-title-registration-error\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 388,
+            "column": 10,
+            "function": "ApplicationTitleRegistrationWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 1012,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 771,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 178,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 227,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 215,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ],
+  "retryCount": 0,
+  "previousRun": {
+    "runId": "2026-12-08T12-13-14-279Z-7120",
+    "endedAt": "2026-12-08T12:14:03.202Z",
+    "summary": {
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 14705,
+      "averageDurationMs": 14705,
+      "medianDurationMs": 14705,
+      "slowestDurationMs": 14705,
+      "discovered": 1,
+      "notRun": 0
+    }
+  },
+  "tests": [
+    {
+      "id": "31ec1f7e33a3db75a9d8-0135001e16c22a4134da",
+      "title": "Application Title Registration Automation",
+      "titlePath": [
+        "",
+        "application-title-registration",
+        "modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+        "Application Title Registration",
+        "Application Title Registration Automation"
+      ],
+      "suite": "application-title-registration / modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts / Application Title Registration",
+      "project": "application-title-registration",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 18529,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+        "line": 14,
+        "column": 7
+      },
+      "error": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n",
+      "stack": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n\n    at ApplicationTitleRegistrationWorkflow.createWorkflowError (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:417:12)\n    at ApplicationTitleRegistrationWorkflow.execute (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:60:18)\n    at run_Application_Title_Registration_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:433:3)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts:54:9\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts:53:7",
+      "attachments": [
+        {
+          "name": "application-title-registration-failure",
+          "contentType": "image/png",
+          "path": null,
+          "bodyBytes": 305039
+        },
+        {
+          "name": "application-title-registration-error",
+          "contentType": "text/plain",
+          "path": null,
+          "bodyBytes": 173
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "Application Title Registration",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Application Title Registration form automation",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-mode",
+          "description": "Standalone workflow execution",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 14,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-id",
+          "description": "31ec1f7e33a3db75a9d8-0135001e16c22a4134da"
+        }
+      ],
+      "startedAt": "2026-12-08T12:14:59.814Z",
+      "endedAt": "2026-12-08T12:15:20.165Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 18529,
+          "error": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n",
+          "stack": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n\n    at ApplicationTitleRegistrationWorkflow.createWorkflowError (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:417:12)\n    at ApplicationTitleRegistrationWorkflow.execute (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:60:18)\n    at run_Application_Title_Registration_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts:433:3)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts:54:9\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts:53:7",
+          "attachments": [
+            {
+              "name": "application-title-registration-failure",
+              "contentType": "image/png",
+              "path": null,
+              "bodyBytes": 305039
+            },
+            {
+              "name": "application-title-registration-error",
+              "contentType": "text/plain",
+              "path": null,
+              "bodyBytes": 173
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\mou\\test-results\\modules-prgi-registration--350f5-tle-Registration-Automation-application-title-registration\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T12:14:59.814Z",
+          "endedAt": "2026-12-08T12:15:20.165Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 1598,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 984,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 977,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 154,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 129,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 419,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 415,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Initialize Application Title Registration",
+          "category": "test.step",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 46,
+            "column": 7
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow",
+          "category": "test.step",
+          "durationMs": 16964,
+          "error": "Error: [APPLICATION TITLE REGISTRATION] Workflow failed: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Application-Title-Registration.spec.ts",
+            "line": 53,
+            "column": 7
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 1581,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 77,
+            "column": 21,
+            "function": "ApplicationTitleRegistrationWorkflow.initialize"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 234,
+            "column": 21,
+            "function": "ApplicationTitleRegistrationWorkflow.openRegistrationList"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Wait for load state \"domcontentloaded\"",
+          "category": "pw:api",
+          "durationMs": 3,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 239,
+            "column": 21,
+            "function": "ApplicationTitleRegistrationWorkflow.openRegistrationList"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Wait for selector locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first()",
+          "category": "pw:api",
+          "durationMs": 15061,
+          "error": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"], mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 257,
+            "column": 8,
+            "function": "ApplicationTitleRegistrationWorkflow.openRegistrationList"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Screenshot",
+          "category": "pw:api",
+          "durationMs": 228,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 372,
+            "column": 8,
+            "function": "ApplicationTitleRegistrationWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Attach \"application-title-registration-failure\"",
+          "category": "test.attach",
+          "durationMs": 6,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 381,
+            "column": 10,
+            "function": "ApplicationTitleRegistrationWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "Execute Application Title Registration workflow / Attach \"application-title-registration-error\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Application_Title_Registration.workflow.ts",
+            "line": 388,
+            "column": 10,
+            "function": "ApplicationTitleRegistrationWorkflow.captureFailureDiagnostics"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 1012,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 771,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 178,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 227,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 215,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ]
+}

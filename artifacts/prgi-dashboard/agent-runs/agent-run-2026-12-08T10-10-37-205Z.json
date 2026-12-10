@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T10-10-37-205Z",
+  "startedAt": "2026-12-08T10:10:37.205Z",
+  "finishedAt": "2026-12-08T10:13:15.921Z",
+  "durationMs": 158716,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Registration Part-B Auto-Fill",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+      "project": "registration-part-b",
+      "status": "failed",
+      "durationMs": 128877,
+      "errors": [
+        "Error: [REGISTRATION PART-B] Failed during 'publisher-profile': ENOENT: no such file or directory, stat 'C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\sample-doc.png'"
+      ]
+    }
+  ]
+}

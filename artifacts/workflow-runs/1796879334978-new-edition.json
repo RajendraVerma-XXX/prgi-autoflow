@@ -1,0 +1,10 @@
+{
+  "workflow": "new-edition",
+  "status": "failed",
+  "startedAt": "2026-12-10T05:08:05.166Z",
+  "finishedAt": "2026-12-10T05:08:54.978Z",
+  "durationMs": 49812,
+  "message": "Workflow exited with code 1",
+  "exitCode": 1,
+  "environment": "uat"
+}

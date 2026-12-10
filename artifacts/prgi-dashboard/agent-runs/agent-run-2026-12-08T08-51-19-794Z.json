@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T08-51-19-794Z",
+  "startedAt": "2026-12-08T08:51:19.794Z",
+  "finishedAt": "2026-12-08T08:53:58.615Z",
+  "durationMs": 158821,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Complete Publisher Profile",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+      "project": "publisher-profile",
+      "status": "failed",
+      "durationMs": 126936,
+      "errors": [
+        "Error: [LOGIN] Active login form was not found. Current URL: http://35.244.3.22/rni-uat/#/auth/login. Visible inputs: none. Frames: http://35.244.3.22/rni-uat/#/auth/login"
+      ]
+    }
+  ]
+}

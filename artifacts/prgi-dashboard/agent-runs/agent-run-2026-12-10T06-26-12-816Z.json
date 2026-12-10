@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-10T06-26-12-816Z",
+  "startedAt": "2026-12-10T06:26:12.816Z",
+  "finishedAt": "2026-12-10T06:26:45.612Z",
+  "durationMs": 32796,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Login → Keeper List → First View → Accepted → Comment → E-Sign → Submit",
+      "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\printer\\specs\\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts",
+      "project": "new-edition-printer",
+      "status": "failed",
+      "durationMs": 7422,
+      "errors": [
+        "Error: Credentials are not enrolled in Windows Credential Manager for printpedia589@gmail.com (printerKeeper, uat)."
+      ]
+    }
+  ]
+}

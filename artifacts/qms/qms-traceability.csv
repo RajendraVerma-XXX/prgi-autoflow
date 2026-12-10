@@ -1,0 +1,47 @@
+Timestamp,RunId,TestCaseId,Phase,Action,Status,DurationMs,URL,Message
+"2026-12-10T07:01:28.921Z","20261210070126785-2472","PRGI-NE-REG-A-B-001","TEST","TEST_START","START","","about:blank",""
+"2026-12-10T07:01:29.024Z","20261210070126785-2472","PRGI-NE-REG-A-B-001","PART-A","NEW_EDITION_AND_PART_A","START","","about:blank",""
+"2026-12-10T07:01:45.013Z","20261210070126785-2472","PRGI-NE-REG-A-B-001","ACTION","Title Verification View","PASS","255","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/view-title-verification",""
+"2026-12-10T07:01:51.553Z","20261210070126785-2472","PRGI-NE-REG-A-B-001","NEW-EDITION","DATA_state","SKIP","","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/title-verification-list","Data supplied but no matching popup control was located."
+"2026-12-10T07:01:51.555Z","20261210070126785-2472","PRGI-NE-REG-A-B-001","NEW-EDITION","DATA_language","SKIP","","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/title-verification-list","Data supplied but no matching popup control was located."
+"2026-12-10T07:02:38.497Z","20261210070236177-16412","PRGI-NE-REG-A-B-001","TEST","TEST_START","START","","about:blank",""
+"2026-12-10T07:02:38.630Z","20261210070236177-16412","PRGI-NE-REG-A-B-001","PART-A","NEW_EDITION_AND_PART_A","START","","about:blank",""
+"2026-12-10T07:03:44.046Z","20261210070236177-16412","PRGI-NE-REG-A-B-001","PART-A","NEW_EDITION_AND_PART_A","FAIL","65416","http://35.244.3.22/rni-uat/#/","[TIMEOUT] authenticated post-login application state after 60000ms"
+"2026-12-10T07:03:44.608Z","20261210070236177-16412","PRGI-NE-REG-A-B-001","TEST","TEST_FAILED","FAIL","","http://35.244.3.22/rni-uat/#/","[TIMEOUT] authenticated post-login application state after 60000ms"
+"2026-12-10T07:06:53.228Z","20261210070652096-19884","PRGI-NE-REG-A-B-001","TEST","TEST_START","START","","about:blank",""
+"2026-12-10T07:06:53.326Z","20261210070652096-19884","PRGI-NE-REG-A-B-001","PART-A","NEW_EDITION_AND_PART_A","START","","about:blank",""
+"2026-12-10T07:07:12.642Z","20261210070652096-19884","PRGI-NE-REG-A-B-001","ACTION","Title Verification View","PASS","300","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/view-title-verification",""
+"2026-12-10T07:07:19.381Z","20261210070652096-19884","PRGI-NE-REG-A-B-001","NEW-EDITION","DATA_state","SKIP","","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/title-verification-list","Data supplied but no matching popup control was located."
+"2026-12-10T07:07:19.382Z","20261210070652096-19884","PRGI-NE-REG-A-B-001","NEW-EDITION","DATA_language","SKIP","","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/title-verification-list","Data supplied but no matching popup control was located."
+"2026-12-10T07:07:51.928Z","20261210070652096-19884","PRGI-NE-REG-A-B-001","PART-A","NEW_EDITION_AND_PART_A","FAIL","58603","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/title-verification-list","[2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: locator('button').filter({ hasText: /^Acknowledge$/ }).last()
+Expected: visible
+Timeout: 30000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 30000ms[22m
+[2m  - waiting for locator('button').filter({ hasText: /^Acknowledge$/ }).last()[22m
+"
+"2026-12-10T07:07:52.163Z","20261210070652096-19884","PRGI-NE-REG-A-B-001","TEST","TEST_FAILED","FAIL","","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/title-verification-list","[2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: locator('button').filter({ hasText: /^Acknowledge$/ }).last()
+Expected: visible
+Timeout: 30000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 30000ms[22m
+[2m  - waiting for locator('button').filter({ hasText: /^Acknowledge$/ }).last()[22m
+"
+"2026-12-10T07:08:18.551Z","20261210070817655-14960","PRGI-NE-REG-A-B-001","TEST","TEST_START","START","","about:blank",""
+"2026-12-10T07:08:18.679Z","20261210070817655-14960","PRGI-NE-REG-A-B-001","PART-A","NEW_EDITION_AND_PART_A","START","","about:blank",""
+"2026-12-10T07:08:32.452Z","20261210070817655-14960","PRGI-NE-REG-A-B-001","ACTION","Title Verification View","PASS","242","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/view-title-verification",""
+"2026-12-10T07:08:32.507Z","20261210070817655-14960","PRGI-NE-REG-A-B-001","PART-A","NEW_EDITION_AND_PART_A","FAIL","13828","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/view-title-verification","[VIEW] A valid six-digit pincode could not be extracted from the Title Verification details."
+"2026-12-10T07:08:32.817Z","20261210070817655-14960","PRGI-NE-REG-A-B-001","TEST","TEST_FAILED","FAIL","","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/view-title-verification","[VIEW] A valid six-digit pincode could not be extracted from the Title Verification details."
+"2026-12-10T07:10:12.066Z","20261210071011111-7292","PRGI-NE-REG-A-B-001","TEST","TEST_START","START","","about:blank",""
+"2026-12-10T07:10:12.202Z","20261210071011111-7292","PRGI-NE-REG-A-B-001","PART-A","NEW_EDITION_AND_PART_A","START","","about:blank",""
+"2026-12-10T07:10:30.948Z","20261210071011111-7292","PRGI-NE-REG-A-B-001","ACTION","Title Verification View","PASS","276","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/view-title-verification",""
+"2026-12-10T07:10:31.056Z","20261210071011111-7292","PRGI-NE-REG-A-B-001","PART-A","NEW_EDITION_AND_PART_A","FAIL","18853","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/view-title-verification","[VIEW] A valid six-digit pincode could not be extracted from the Title Verification details."
+"2026-12-10T07:10:31.221Z","20261210071011111-7292","PRGI-NE-REG-A-B-001","TEST","TEST_FAILED","FAIL","","http://35.244.3.22/rni-uat/#/auth/publisher/title-verification/view-title-verification","[VIEW] A valid six-digit pincode could not be extracted from the Title Verification details."

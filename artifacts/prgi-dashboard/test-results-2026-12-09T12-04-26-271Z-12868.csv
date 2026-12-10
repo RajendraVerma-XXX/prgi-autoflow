@@ -1,0 +1,2 @@
+"Project","Suite","Test","Status","DurationMs","Attempts","Retry","File","Line","FailureCategory","Error"
+"publisher-profile","publisher-profile / modules\prgi\publisher-profile\specs\publisher-profile.spec.ts / Publisher Profile Automation","Complete Publisher Profile","failed","35613","1","0","D:\Prgi-autoflow-updated\Prgi-autoflow\src\modules\prgi\publisher-profile\specs\publisher-profile.spec.ts","7","Unclassified — review required","Error: [CONSENT] Declaration checkbox is disabled"

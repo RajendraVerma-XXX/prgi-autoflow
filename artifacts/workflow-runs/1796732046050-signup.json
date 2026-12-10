@@ -1,0 +1,10 @@
+{
+  "workflow": "signup",
+  "status": "failed",
+  "startedAt": "2026-12-08T12:13:11.474Z",
+  "finishedAt": "2026-12-08T12:14:06.050Z",
+  "durationMs": 54576,
+  "message": "Workflow exited with code 1",
+  "exitCode": 1,
+  "environment": "mou"
+}

@@ -1,0 +1,2 @@
+"Project","Suite","Test","Status","DurationMs","Attempts","Retry","File","Line","FailureCategory","Error"
+"new-edition-printer","new-edition-printer / modules\prgi\new-edition\printer\specs\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts / Printer Keeper - Direct Keeper Approval","Login → Keeper List → First View → Accepted → Comment → E-Sign → Submit","passed","135216","1","0","D:\Prgi-autoflow-updated\Prgi-autoflow\src\modules\prgi\new-edition\printer\specs\Prgi.webapplication.printerkeeper.submit.new.edition.spec.ts","5","",""

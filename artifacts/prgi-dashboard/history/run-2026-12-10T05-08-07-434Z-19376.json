@@ -1,0 +1,744 @@
+{
+  "metadata": {
+    "runId": "2026-12-10T05-08-07-434Z-19376",
+    "projectName": "PRGI Automation",
+    "application": "RNI Portal",
+    "applicationVersion": "Not supplied",
+    "environment": "uat",
+    "branch": "Not supplied",
+    "commit": "Not supplied",
+    "pipeline": "Local / unspecified",
+    "runUrl": "Not supplied",
+    "build": "Local Execution",
+    "host": "UTL-LPT-4189",
+    "platform": "win32 10.0.19045",
+    "nodeVersion": "v18.20.8",
+    "playwrightVersion": "1.61.1",
+    "workers": 1,
+    "startedAt": "2026-12-10T05:08:32.583Z",
+    "endedAt": "2026-12-10T05:08:50.590Z",
+    "runnerStatus": "failed",
+    "discoveredTests": 1,
+    "projects": [
+      "new-edition"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "flaky": 0,
+    "timedOut": 0,
+    "passRate": 0,
+    "failureRate": 100,
+    "durationMs": 4018,
+    "averageDurationMs": 4018,
+    "medianDurationMs": 4018,
+    "slowestDurationMs": 4018,
+    "discovered": 1,
+    "notRun": 0
+  },
+  "qualityGate": {
+    "status": "REVIEW REQUIRED",
+    "failedOrTimedOut": 1,
+    "rule": "Review required when failed or timed-out tests exist"
+  },
+  "projectSummary": [
+    {
+      "name": "new-edition",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 4018,
+      "averageDurationMs": 4018,
+      "medianDurationMs": 4018,
+      "slowestDurationMs": 4018
+    }
+  ],
+  "moduleSummary": [
+    {
+      "module": "New Edition",
+      "projects": [
+        "new-edition"
+      ],
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "durationMs": 4018,
+      "passRate": 0,
+      "failureRate": 100
+    }
+  ],
+  "achievements": {
+    "uniqueAutomatedTestsInThisRun": 1,
+    "workflowsRepresentedInThisRun": 1,
+    "projectsExecutedInThisRun": 1,
+    "testsWithStepData": 1,
+    "note": "Execution-derived indicators only. Total application coverage and reusable-component counts require an independently maintained inventory."
+  },
+  "failureCategories": {
+    "Authentication / Authorization": 1
+  },
+  "failures": [
+    {
+      "id": "4ced580968f8537f05a4-7815fc0e2327ba72cafb",
+      "title": "Login → New Edition → Part-A → verified completion → Part-B",
+      "titlePath": [
+        "",
+        "new-edition",
+        "modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+        "Owner - New Edition → Registration Part-A → Part-B",
+        "Login → New Edition → Part-A → verified completion → Part-B"
+      ],
+      "suite": "new-edition / modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts / Owner - New Edition → Registration Part-A → Part-B",
+      "project": "new-edition",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 4018,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+        "line": 7,
+        "column": 13
+      },
+      "error": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner",
+      "stack": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner\n    at createPrgiPage (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\page-factory.ts:38:11)\n    at Object.exports.test._test.test.extend.prgiPage.auto (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts:24:40)",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-10T05:08:34.380Z",
+      "endedAt": "2026-12-10T05:08:41.411Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 4018,
+          "error": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner",
+          "stack": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner\n    at createPrgiPage (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\page-factory.ts:38:11)\n    at Object.exports.test._test.test.extend.prgiPage.auto (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts:24:40)",
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-10T05:08:34.380Z",
+          "endedAt": "2026-12-10T05:08:41.411Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 5341,
+          "error": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 2120,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 2112,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 87,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 75,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 3076,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 3072,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 8,
+          "error": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 887,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 701,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 627,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 655,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 645,
+          "error": "",
+          "location": null
+        }
+      ],
+      "category": "Authentication / Authorization"
+    }
+  ],
+  "flakyTests": [],
+  "slowestTests": [
+    {
+      "id": "4ced580968f8537f05a4-7815fc0e2327ba72cafb",
+      "title": "Login → New Edition → Part-A → verified completion → Part-B",
+      "titlePath": [
+        "",
+        "new-edition",
+        "modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+        "Owner - New Edition → Registration Part-A → Part-B",
+        "Login → New Edition → Part-A → verified completion → Part-B"
+      ],
+      "suite": "new-edition / modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts / Owner - New Edition → Registration Part-A → Part-B",
+      "project": "new-edition",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 4018,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+        "line": 7,
+        "column": 13
+      },
+      "error": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner",
+      "stack": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner\n    at createPrgiPage (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\page-factory.ts:38:11)\n    at Object.exports.test._test.test.extend.prgiPage.auto (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts:24:40)",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-10T05:08:34.380Z",
+      "endedAt": "2026-12-10T05:08:41.411Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 4018,
+          "error": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner",
+          "stack": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner\n    at createPrgiPage (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\page-factory.ts:38:11)\n    at Object.exports.test._test.test.extend.prgiPage.auto (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts:24:40)",
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-10T05:08:34.380Z",
+          "endedAt": "2026-12-10T05:08:41.411Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 5341,
+          "error": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 2120,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 2112,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 87,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 75,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 3076,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 3072,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 8,
+          "error": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 887,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 701,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 627,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 655,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 645,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ],
+  "retryCount": 0,
+  "previousRun": {
+    "runId": "2026-12-09T12-38-01-806Z-5496",
+    "endedAt": "2026-12-09T12:38:14.203Z",
+    "summary": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 0,
+      "durationMs": 0,
+      "averageDurationMs": 0,
+      "medianDurationMs": 0,
+      "slowestDurationMs": 0,
+      "discovered": 0,
+      "notRun": 0
+    }
+  },
+  "tests": [
+    {
+      "id": "4ced580968f8537f05a4-7815fc0e2327ba72cafb",
+      "title": "Login → New Edition → Part-A → verified completion → Part-B",
+      "titlePath": [
+        "",
+        "new-edition",
+        "modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+        "Owner - New Edition → Registration Part-A → Part-B",
+        "Login → New Edition → Part-A → verified completion → Part-B"
+      ],
+      "suite": "new-edition / modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts / Owner - New Edition → Registration Part-A → Part-B",
+      "project": "new-edition",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 4018,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+        "line": 7,
+        "column": 13
+      },
+      "error": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner",
+      "stack": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner\n    at createPrgiPage (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\page-factory.ts:38:11)\n    at Object.exports.test._test.test.extend.prgiPage.auto (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts:24:40)",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-10T05:08:34.380Z",
+      "endedAt": "2026-12-10T05:08:41.411Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 4018,
+          "error": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner",
+          "stack": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner\n    at createPrgiPage (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\page-factory.ts:38:11)\n    at Object.exports.test._test.test.extend.prgiPage.auto (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts:24:40)",
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-10T05:08:34.380Z",
+          "endedAt": "2026-12-10T05:08:41.411Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 5341,
+          "error": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 2120,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 2112,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 87,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 75,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 3076,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 3072,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 8,
+          "error": "Error: No PRGI page object is registered for module 'new-edition'. Available: signup, publisher-profile, registration/part-a, registration/part-b, registration/revise, printer-keeper, printer-keeper/submit-sa, new-edition/printer, new-edition/owner-esign, ownership-transfer, ceasing, regularity, help-desk, scanner",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 887,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 701,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 627,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 655,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 645,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ]
+}

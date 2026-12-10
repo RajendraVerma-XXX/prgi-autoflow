@@ -1,0 +1,9 @@
+{
+  "workflow": "publisher-profile",
+  "status": "passed",
+  "startedAt": "2026-12-08T10:26:40.743Z",
+  "finishedAt": "2026-12-08T10:28:44.369Z",
+  "durationMs": 123626,
+  "exitCode": 0,
+  "environment": "uat"
+}

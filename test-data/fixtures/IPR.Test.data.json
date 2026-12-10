@@ -1,0 +1,63 @@
+{
+    "environment": "UAT",
+
+    "urls": {
+        "baseUrl": "http://35.244.3.22/rni-uat",
+        "login": "/#/auth/login",
+        "profile": "/#/auth/profile/owner-profile",
+        "changePassword": "/#/auth/profile/change-password",
+        "pressData": "/#/auth/press-data",
+        "activePublication": "/#/auth/active-publications"
+    },
+
+
+    "users": {
+
+        "validUser": {
+            "username": "ipr_test_user",
+            "password": "ValidPassword123!"
+        },
+
+        "invalidUser": {
+            "username": "wrong_user",
+            "password": "wrong_password"
+        }
+
+    },
+
+
+    "profile": {
+
+        "publisherName": "Test Publisher",
+
+        "mobileNumber": "9999999999",
+
+        "email": "testpublisher@gmail.com",
+
+        "pincode": "201301",
+
+        "address": "Noida Uttar Pradesh",
+
+        "gstNumber": "09ABCDE1234F1Z5"
+
+    },
+
+
+    "documents": {
+
+        "validFile": "artifacts/sample-doc.png",
+
+        "invalidFile": "artifacts/test.exe"
+
+    },
+
+
+    "expectedMessages": {
+
+        "loginError": "Invalid Username or Password",
+
+        "updateSuccess": "Profile Updated Successfully"
+
+    }
+
+}

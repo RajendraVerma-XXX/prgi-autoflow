@@ -1,0 +1,792 @@
+{"prgi_auto":"2026-12-08T08:27:58.144Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"0058f7ed-9a31-4181-9773-1078cf318256","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T08:27:58.147Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T08:27:58.149Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T08:28:13.152Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"about:blank","error":"A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment."}}
+{"prgi_auto":"2026-12-08T08:28:21.608Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:28:21.609Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:28:21.610Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"0058f7ed-9a31-4181-9773-1078cf318256","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:28:47.419Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"1a150d85-585c-4b8c-a272-4f45ff44a9fb","environment":"uat","command":"run","target":"signup","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T08:28:47.422Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T08:28:47.423Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T08:28:58.618Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-08T08:28:58.724Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-08T08:29:12.795Z","level":"INFO","message":"[MANUAL] Waiting for user input","meta":{"inputType":"CAPTCHA"}}
+{"prgi_auto":"2026-12-08T08:29:29.802Z","level":"INFO","message":"[SIGNUP] Registration confirmed","meta":{"testId":"TC_SIGNUP_003","confirmationSource":"api"}}
+{"prgi_auto":"2026-12-08T08:29:29.942Z","level":"INFO","message":"[STORAGE] Signup account metadata and secure credentials saved","meta":{"testId":"TC_SIGNUP_003"}}
+{"prgi_auto":"2026-12-08T08:29:41.440Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T08:29:41.446Z","level":"INFO","message":"[SIGNUP] Registration and login verified","meta":{"testId":"TC_SIGNUP_003"}}
+{"prgi_auto":"2026-12-08T08:29:41.685Z","level":"INFO","message":"[SIGNUP] Automation batch completed","meta":{"registrationsProcessed":1,"credentialsSaved":1}}
+{"prgi_auto":"2026-12-08T08:30:12.388Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"signup","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T08:30:12.389Z","level":"INFO","message":"Execution completed","meta":{"executionId":"1a150d85-585c-4b8c-a272-4f45ff44a9fb","environment":"uat","target":"signup","workflowCount":1}}
+{"prgi_auto":"2026-12-08T08:30:57.229Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"bb413fce-cb38-4e03-9466-194642b7275b","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T08:30:57.233Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T08:30:57.235Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T08:31:19.655Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T08:31:19.775Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796718538724@gmail.com"}}
+{"prgi_auto":"2026-12-08T08:31:19.783Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T08:31:41.660Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile","error":"[ADDRESS] Address proof checkbox could not be enabled."}}
+{"prgi_auto":"2026-12-08T08:32:03.393Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:32:03.394Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:32:03.395Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"bb413fce-cb38-4e03-9466-194642b7275b","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:34:23.606Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"1ee70c70-d700-470e-89c3-6cc03db72ab2","environment":"uat","command":"run","target":"registration-part-a","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T08:34:23.609Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-a"],"executionOrder":["registration-part-a"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T08:34:23.610Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-a","spec":"src/modules/prgi/registration/part-a/specs/Registration-PartA.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T08:34:35.786Z","level":"INFO","message":"Authentication started"}
+{"prgi_auto":"2026-12-08T08:34:44.030Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-a","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:34:44.032Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-a","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:34:44.033Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"1ee70c70-d700-470e-89c3-6cc03db72ab2","environment":"uat","target":"registration-part-a","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:38:41.331Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"3e4e20d2-4645-45d0-be55-467aa1393888","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T08:38:41.334Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T08:38:41.335Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T08:39:04.969Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T08:39:05.074Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796718538724@gmail.com"}}
+{"prgi_auto":"2026-12-08T08:39:05.099Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T08:39:25.060Z","level":"INFO","message":"Address-proof checkbox already enabled"}
+{"prgi_auto":"2026-12-08T08:39:25.535Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T08:39:25.552Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T08:39:55.055Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile","error":"[ESIGN] Neither CDAC nor Confirm & E-sign was detected within 25000ms.\nOpen pages:\nhttp://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T08:40:38.180Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:40:38.181Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:40:38.183Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"3e4e20d2-4645-45d0-be55-467aa1393888","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:41:50.717Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"dfd1f908-0a57-4768-a3b0-edb34466de0e","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T08:41:50.719Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T08:41:50.721Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T08:42:13.860Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T08:42:13.997Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796718538724@gmail.com"}}
+{"prgi_auto":"2026-12-08T08:42:14.005Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T08:42:34.016Z","level":"INFO","message":"Address-proof checkbox already enabled"}
+{"prgi_auto":"2026-12-08T08:42:34.456Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T08:42:34.478Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T08:43:29.227Z","level":"INFO","message":"Starting second Publisher Profile login/update scenario"}
+{"prgi_auto":"2026-12-08T08:43:30.165Z","level":"ERROR","message":"[LOGIN] Authentication failed","meta":{"errorName":"Error","url":"http://35.244.3.22/rni-uat/#/auth/login"}}
+{"prgi_auto":"2026-12-08T08:43:30.168Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/login","error":"[LOGIN] Active login form was not found. Current URL: http://35.244.3.22/rni-uat/#/auth/login"}}
+{"prgi_auto":"2026-12-08T08:44:11.455Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:44:11.456Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:44:11.456Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"dfd1f908-0a57-4768-a3b0-edb34466de0e","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:44:32.931Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"1148f1ec-7fd1-4305-959a-1725d19ee5d2","environment":"uat","command":"run","target":"registration-part-a","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T08:44:32.934Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-a"],"executionOrder":["registration-part-a"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T08:44:32.935Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-a","spec":"src/modules/prgi/registration/part-a/specs/Registration-PartA.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T08:44:43.053Z","level":"INFO","message":"Authentication started"}
+{"prgi_auto":"2026-12-08T08:44:51.742Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-a","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:44:51.750Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-a","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:44:51.758Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"1148f1ec-7fd1-4305-959a-1725d19ee5d2","environment":"uat","target":"registration-part-a","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:49:16.061Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"67876189-5150-4141-8354-7ede2443f517","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T08:49:16.064Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T08:49:16.065Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T08:49:28.674Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"about:blank","error":"A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment."}}
+{"prgi_auto":"2026-12-08T08:49:38.294Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:49:38.295Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:49:38.296Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"67876189-5150-4141-8354-7ede2443f517","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:50:10.514Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"bd22d495-231b-4400-a977-62a6922d8b1d","environment":"uat","command":"run","target":"signup","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T08:50:10.517Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T08:50:10.518Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T08:50:19.705Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-08T08:50:19.813Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-08T08:50:34.988Z","level":"INFO","message":"[MANUAL] Waiting for user input","meta":{"inputType":"CAPTCHA"}}
+{"prgi_auto":"2026-12-08T08:50:41.657Z","level":"INFO","message":"[SIGNUP] Registration confirmed","meta":{"testId":"TC_SIGNUP_003","confirmationSource":"api"}}
+{"prgi_auto":"2026-12-08T08:50:41.778Z","level":"INFO","message":"[STORAGE] Signup account metadata and secure credentials saved","meta":{"testId":"TC_SIGNUP_003"}}
+{"prgi_auto":"2026-12-08T08:50:51.647Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T08:50:51.650Z","level":"INFO","message":"[SIGNUP] Registration and login verified","meta":{"testId":"TC_SIGNUP_003"}}
+{"prgi_auto":"2026-12-08T08:50:51.847Z","level":"INFO","message":"[SIGNUP] Automation batch completed","meta":{"registrationsProcessed":1,"credentialsSaved":2}}
+{"prgi_auto":"2026-12-08T08:51:12.647Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"signup","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T08:51:12.648Z","level":"INFO","message":"Execution completed","meta":{"executionId":"bd22d495-231b-4400-a977-62a6922d8b1d","environment":"uat","target":"signup","workflowCount":1}}
+{"prgi_auto":"2026-12-08T08:51:18.652Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"d3d71890-1334-4294-9931-324ffd862dae","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T08:51:18.657Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T08:51:18.658Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T08:51:43.870Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T08:51:43.946Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796719819812@gmail.com"}}
+{"prgi_auto":"2026-12-08T08:51:43.958Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T08:52:05.835Z","level":"INFO","message":"Address-proof checkbox already enabled"}
+{"prgi_auto":"2026-12-08T08:52:06.289Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T08:52:06.313Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T08:53:02.387Z","level":"INFO","message":"Starting second Publisher Profile login/update scenario"}
+{"prgi_auto":"2026-12-08T08:53:11.218Z","level":"ERROR","message":"[LOGIN] Authentication failed","meta":{"errorName":"Error","url":"http://35.244.3.22/rni-uat/#/auth/login"}}
+{"prgi_auto":"2026-12-08T08:53:11.221Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/login","error":"[LOGIN] Active login form was not found. Current URL: http://35.244.3.22/rni-uat/#/auth/login. Visible inputs: none. Frames: http://35.244.3.22/rni-uat/#/auth/login"}}
+{"prgi_auto":"2026-12-08T08:54:00.241Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:54:00.242Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:54:00.243Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"d3d71890-1334-4294-9931-324ffd862dae","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T08:59:09.019Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"eb1d148a-c677-40de-a2ef-a3b6bbdbb0c0","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T08:59:09.022Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T08:59:09.023Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T08:59:19.001Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"about:blank","error":"A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment."}}
+{"prgi_auto":"2026-12-08T08:59:30.137Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"e0edd31a-6acd-4403-ab0a-3e6a03d68f6d","environment":"uat","command":"run","target":"signup","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T08:59:30.140Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T08:59:30.141Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T08:59:38.901Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-08T08:59:39.017Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-08T08:59:52.574Z","level":"INFO","message":"[MANUAL] Waiting for user input","meta":{"inputType":"CAPTCHA"}}
+{"prgi_auto":"2026-12-08T09:00:00.684Z","level":"INFO","message":"[SIGNUP] Registration confirmed","meta":{"testId":"TC_SIGNUP_003","confirmationSource":"api"}}
+{"prgi_auto":"2026-12-08T09:00:00.779Z","level":"INFO","message":"[STORAGE] Signup account metadata and secure credentials saved","meta":{"testId":"TC_SIGNUP_003"}}
+{"prgi_auto":"2026-12-08T09:00:11.106Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T09:00:11.109Z","level":"INFO","message":"[SIGNUP] Registration and login verified","meta":{"testId":"TC_SIGNUP_003"}}
+{"prgi_auto":"2026-12-08T09:00:11.306Z","level":"INFO","message":"[SIGNUP] Automation batch completed","meta":{"registrationsProcessed":1,"credentialsSaved":3}}
+{"prgi_auto":"2026-12-08T09:00:32.396Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"signup","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T09:00:32.397Z","level":"INFO","message":"Execution completed","meta":{"executionId":"e0edd31a-6acd-4403-ab0a-3e6a03d68f6d","environment":"uat","target":"signup","workflowCount":1}}
+{"prgi_auto":"2026-12-08T09:00:39.410Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"8f2f15a1-d728-46d4-a2cc-9bd4d148431a","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:00:39.413Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:00:39.414Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:01:01.335Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T09:01:01.506Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796720379016@gmail.com"}}
+{"prgi_auto":"2026-12-08T09:01:01.513Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:01:23.886Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile","error":"[ADDRESS] Address proof checkbox could not be enabled."}}
+{"prgi_auto":"2026-12-08T09:01:45.303Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:01:45.304Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:01:45.305Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"8f2f15a1-d728-46d4-a2cc-9bd4d148431a","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:03:57.986Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"524e08b7-2486-428c-a25a-b3c76b130787","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:03:57.990Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:03:57.991Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:04:23.475Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T09:04:23.603Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796720379016@gmail.com"}}
+{"prgi_auto":"2026-12-08T09:04:23.633Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:04:45.730Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile","error":"[ADDRESS] Address proof checkbox could not be enabled."}}
+{"prgi_auto":"2026-12-08T09:05:17.805Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:05:17.806Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:05:17.808Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"524e08b7-2486-428c-a25a-b3c76b130787","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:05:47.811Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"9559fad2-70b2-4ed9-82c9-946ea0405a6c","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:05:47.814Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:05:47.815Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:06:08.901Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T09:06:09.210Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796720379016@gmail.com"}}
+{"prgi_auto":"2026-12-08T09:06:09.219Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:06:30.572Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile","error":"[ADDRESS] Address proof checkbox could not be enabled."}}
+{"prgi_auto":"2026-12-08T09:06:52.143Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:06:52.144Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:06:52.146Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"9559fad2-70b2-4ed9-82c9-946ea0405a6c","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:08:14.267Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"82f65880-e5eb-4fe0-a8aa-7b7b8a10aec1","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:08:14.270Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:08:14.271Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:08:35.698Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T09:08:35.806Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796720379016@gmail.com"}}
+{"prgi_auto":"2026-12-08T09:08:35.817Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:08:57.817Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile","error":"[ADDRESS] Address proof checkbox could not be enabled."}}
+{"prgi_auto":"2026-12-08T09:09:24.599Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:09:24.600Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:09:24.601Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"82f65880-e5eb-4fe0-a8aa-7b7b8a10aec1","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:10:37.465Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"f7e9b253-c816-4d03-8daa-de8142f8bcfd","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:10:37.469Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:10:37.471Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:11:19.372Z","level":"ERROR","message":"[LOGIN] Authentication failed","meta":{"errorName":"Error","url":"http://35.244.3.22/rni-uat/#/"}}
+{"prgi_auto":"2026-12-08T09:11:19.374Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/","error":"[LOGIN] Authentication could not be verified within 25000ms. Login form remained visible or authenticated route was not reached. URL=http://35.244.3.22/rni-uat/#/ Responses=[] Page=volume_up\nIMPORTANT NOTICE\nThe Bharatkosh portal may experience intermittent service fluctuations.If your payment has been processed but you have not received a confirmation, please do not make the payment again. Kindly wait for 4–6 hours for the payment status to be updated.We sincerely apologize for any inconvenience caused and appreciate your patience and cooperation.\nThe Bharatkosh portal may experience intermittent service fluctuations.If your payment has been processed but you have not received a confirmation, please do not make the payment again. Kindly wait for 4–6 hours for the payment status to be updated.We sincerely apologize for any inconvenience caused and appreciate your patience and cooperation.\npause\nLogin\nOwner/ Publisher/ Printer/ Specified Authority / PRGI/ CA\nUser Name (Email-id)\nperson\nPassword\nvisibility\ncachedvolume_up\nEnter Captcha Code\nCaptcha is required\nSign Up\nForgot Password?\nLogin\n\nNote: A publisher account can only be created upon receiving an invitation from an owner account.\n\nWebsite:\nhttps://prgi.gov.in/"}}
+{"prgi_auto":"2026-12-08T09:11:42.981Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"71a1a962-f8fd-4ebe-ad3b-1579d9bf432d","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:11:42.991Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:11:42.992Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:11:55.000Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"about:blank","error":"A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment."}}
+{"prgi_auto":"2026-12-08T09:12:06.850Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"2355e485-50f9-4cdf-bc99-6f7274c4682c","environment":"uat","command":"run","target":"signup","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:12:06.853Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:12:06.854Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:12:16.311Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-08T09:12:16.426Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-08T09:12:31.340Z","level":"INFO","message":"[MANUAL] Waiting for user input","meta":{"inputType":"CAPTCHA"}}
+{"prgi_auto":"2026-12-08T09:12:40.817Z","level":"INFO","message":"[SIGNUP] Registration confirmed","meta":{"testId":"TC_SIGNUP_003","confirmationSource":"api"}}
+{"prgi_auto":"2026-12-08T09:12:41.060Z","level":"INFO","message":"[STORAGE] Signup account metadata and secure credentials saved","meta":{"testId":"TC_SIGNUP_003"}}
+{"prgi_auto":"2026-12-08T09:12:57.457Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T09:12:57.462Z","level":"INFO","message":"[SIGNUP] Registration and login verified","meta":{"testId":"TC_SIGNUP_003"}}
+{"prgi_auto":"2026-12-08T09:12:57.718Z","level":"INFO","message":"[SIGNUP] Automation batch completed","meta":{"registrationsProcessed":1,"credentialsSaved":4}}
+{"prgi_auto":"2026-12-08T09:13:21.947Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"6fc18420-617f-434b-a6ee-78a7212ca591","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:13:21.949Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:13:21.951Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:13:41.922Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T09:13:42.021Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796721136426@gmail.com"}}
+{"prgi_auto":"2026-12-08T09:13:42.032Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:14:02.749Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:14:02.771Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:14:07.746Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile","error":"[CONSENT] Declaration checkbox was clicked but final checked state is false: \"I hereby declare that above entered information is valid and authenticated.\""}}
+{"prgi_auto":"2026-12-08T09:14:34.295Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:14:34.297Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:14:34.298Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"6fc18420-617f-434b-a6ee-78a7212ca591","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:14:51.173Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"8c692e84-915b-4cce-b7b6-ea30f16ba834","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:14:51.177Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:14:51.179Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:15:29.348Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T09:15:29.509Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796721136426@gmail.com"}}
+{"prgi_auto":"2026-12-08T09:15:29.519Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:15:51.329Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:15:51.459Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:15:56.870Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile","error":"[CONSENT] Declaration checkbox was clicked but final checked state is false: \"I hereby declare that above entered information is valid and authenticated.\""}}
+{"prgi_auto":"2026-12-08T09:16:38.251Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:16:38.252Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:16:38.256Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"8c692e84-915b-4cce-b7b6-ea30f16ba834","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:19:21.746Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"5c1a1bb2-df62-4ee1-8e22-030694420b97","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:19:21.749Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:19:21.750Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:19:43.785Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T09:19:43.876Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796721136426@gmail.com"}}
+{"prgi_auto":"2026-12-08T09:19:43.883Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:20:04.445Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:20:04.464Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:20:06.134Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile","error":"[CONSENT] Declaration control could not be resolved from its text: \"I hereby declare that above entered information is valid and authenticated.\""}}
+{"prgi_auto":"2026-12-08T09:20:29.679Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:20:29.681Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:20:29.682Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"5c1a1bb2-df62-4ee1-8e22-030694420b97","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:23:24.649Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"0d87c06c-3e99-4656-9a8f-297a3283c6b6","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:23:24.651Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:23:24.653Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:23:47.229Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T09:23:47.424Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796721136426@gmail.com"}}
+{"prgi_auto":"2026-12-08T09:23:47.438Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:24:10.406Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:24:10.430Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:24:12.120Z","level":"WARN","message":"Declaration control is not selected or its state is not exposed; continuing without blocking Save/eSign"}
+{"prgi_auto":"2026-12-08T09:24:40.433Z","level":"INFO","message":"Starting second Publisher Profile login/update scenario"}
+{"prgi_auto":"2026-12-08T09:24:50.135Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/login","error":"page.waitForTimeout: Target page, context or browser has been closed"}}
+{"prgi_auto":"2026-12-08T09:25:25.983Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"82ef2094-35a1-4c13-8582-ecde4914b159","environment":"uat","command":"run","target":"registration-part-a","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:25:25.987Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-a"],"executionOrder":["registration-part-a"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:25:25.989Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-a","spec":"src/modules/prgi/registration/part-a/specs/Registration-PartA.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:25:37.902Z","level":"INFO","message":"Authentication started"}
+{"prgi_auto":"2026-12-08T09:25:46.338Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-a","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:25:46.339Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-a","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:25:46.340Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"82ef2094-35a1-4c13-8582-ecde4914b159","environment":"uat","target":"registration-part-a","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:28:20.235Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"916ad3e7-c211-4d55-862c-621c6e1811db","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:28:20.238Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:28:20.239Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:28:40.053Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/dashboard"}}
+{"prgi_auto":"2026-12-08T09:28:40.156Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796721136426@gmail.com"}}
+{"prgi_auto":"2026-12-08T09:28:40.166Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:28:44.555Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:28:44.581Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:28:46.442Z","level":"WARN","message":"Declaration control is not selected or its state is not exposed; continuing without blocking Save/eSign"}
+{"prgi_auto":"2026-12-08T09:28:48.071Z","level":"INFO","message":"Resolving Publisher Profile primary action"}
+{"prgi_auto":"2026-12-08T09:28:48.316Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile","error":"Cannot read properties of null (reading 'replace')"}}
+{"prgi_auto":"2026-12-08T09:29:08.267Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:29:08.268Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:29:08.269Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"916ad3e7-c211-4d55-862c-621c6e1811db","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:32:51.517Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"582ea61d-2a7e-415a-be3f-1cf313da5f28","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:32:51.520Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:32:51.521Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:33:11.650Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/dashboard"}}
+{"prgi_auto":"2026-12-08T09:33:11.723Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796721136426@gmail.com"}}
+{"prgi_auto":"2026-12-08T09:33:11.729Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:33:15.924Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:33:15.947Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:33:17.672Z","level":"WARN","message":"Declaration control is not selected or its state is not exposed; continuing without blocking Save/eSign"}
+{"prgi_auto":"2026-12-08T09:33:19.184Z","level":"INFO","message":"Resolving Publisher Profile primary action"}
+{"prgi_auto":"2026-12-08T09:33:22.599Z","level":"INFO","message":"Publisher Profile action clicked","meta":{"action":"update","label":"Update"}}
+{"prgi_auto":"2026-12-08T09:33:34.886Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile","error":"[SAVE] Update was clicked, but no successful update confirmation appeared within the timeout."}}
+{"prgi_auto":"2026-12-08T09:34:08.454Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:34:08.455Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:34:08.457Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"582ea61d-2a7e-415a-be3f-1cf313da5f28","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:47:53.925Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"20d62975-a438-47b4-9983-81ba7f5c38e0","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:47:53.927Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:47:53.928Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:48:21.466Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/dashboard"}}
+{"prgi_auto":"2026-12-08T09:48:21.516Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796721136426@gmail.com"}}
+{"prgi_auto":"2026-12-08T09:48:21.529Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:48:30.860Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:48:30.887Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T09:48:32.734Z","level":"INFO","message":"Declaration checkbox selected and verified"}
+{"prgi_auto":"2026-12-08T09:48:33.993Z","level":"INFO","message":"Resolving Publisher Profile primary action"}
+{"prgi_auto":"2026-12-08T09:48:37.352Z","level":"INFO","message":"Publisher Profile action clicked","meta":{"action":"update","label":"Update"}}
+{"prgi_auto":"2026-12-08T09:48:37.751Z","level":"INFO","message":"Publisher Profile update confirmed by portal"}
+{"prgi_auto":"2026-12-08T09:48:37.752Z","level":"INFO","message":"Publisher Profile Update completed; eSign flow skipped because no eSign action was present"}
+{"prgi_auto":"2026-12-08T09:48:37.902Z","level":"INFO","message":"Owner/Applicant profile completion recorded","meta":{"email":"rni.owner.1796721136426@gmail.com","completedAt":"2026-12-08T09:48:37.900Z"}}
+{"prgi_auto":"2026-12-08T09:49:05.526Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T09:49:05.527Z","level":"INFO","message":"Execution completed","meta":{"executionId":"20d62975-a438-47b4-9983-81ba7f5c38e0","environment":"uat","target":"publisher-profile","workflowCount":1}}
+{"prgi_auto":"2026-12-08T09:49:19.347Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"bb8f4e6d-a232-4c70-b4fd-93a233013534","environment":"uat","command":"run","target":"registration-part-a","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:49:19.350Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-a"],"executionOrder":["registration-part-a"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:49:19.351Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-a","spec":"src/modules/prgi/registration/part-a/specs/Registration-PartA.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:49:30.032Z","level":"INFO","message":"Authentication started"}
+{"prgi_auto":"2026-12-08T09:49:30.062Z","level":"INFO","message":"Owner/Applicant profile prerequisite verified","meta":{"email":"rni.owner.1796721136426@gmail.com","completedAt":"2026-12-08T09:48:37.900Z"}}
+{"prgi_auto":"2026-12-08T09:49:34.512Z","level":"WARN","message":"Manual CAPTCHA input is required before Part-A login"}
+{"prgi_auto":"2026-12-08T09:50:02.900Z","level":"INFO","message":" Authentication verified"}
+{"prgi_auto":"2026-12-08T09:50:12.883Z","level":"INFO","message":"Closing active dialog overlays"}
+{"prgi_auto":"2026-12-08T09:50:15.884Z","level":"INFO","message":" Application form initialized"}
+{"prgi_auto":"2026-12-08T09:50:15.900Z","level":"INFO","message":"Registration Part-A upload assets validated","meta":{"assetCount":4,"testMode":true}}
+{"prgi_auto":"2026-12-08T09:50:17.863Z","level":"WARN","message":" Dropdown matcher not found; fallback option will be used"}
+{"prgi_auto":"2026-12-08T09:51:07.614Z","level":"INFO","message":"Step 3 form initialized"}
+{"prgi_auto":"2026-12-08T09:51:19.717Z","level":"WARN","message":" Dropdown matcher not found; fallback option will be used"}
+{"prgi_auto":"2026-12-08T09:51:24.550Z","level":"WARN","message":" Dropdown matcher not found; fallback option will be used"}
+{"prgi_auto":"2026-12-08T09:51:25.179Z","level":"INFO","message":"REGISTRATION-PART-A Step 3 validation completed"}
+{"prgi_auto":"2026-12-08T09:51:28.462Z","level":"INFO","message":" Waiting for Confirm & E-sign dialog"}
+{"prgi_auto":"2026-12-08T09:51:41.655Z","level":"INFO","message":" eAuth flow started"}
+{"prgi_auto":"2026-12-08T09:51:43.694Z","level":"INFO","message":" eAuth identity verification page detected"}
+{"prgi_auto":"2026-12-08T09:51:43.981Z","level":"INFO","message":" eAuth OTP request submitted"}
+{"prgi_auto":"2026-12-08T09:51:47.016Z","level":"INFO","message":" eAuth OTP input is ready for manual entry"}
+{"prgi_auto":"2026-12-08T09:51:52.094Z","level":"INFO","message":"[PART-A] Confirm & E-sign flow completed"}
+{"prgi_auto":"2026-12-08T09:51:52.095Z","level":"INFO","message":"Registration Waiting for eSign success redirect"}
+{"prgi_auto":"2026-12-08T09:52:00.927Z","level":"INFO","message":" eSign status page reached"}
+{"prgi_auto":"2026-12-08T09:52:00.928Z","level":"INFO","message":" eSign callback confirmed"}
+{"prgi_auto":"2026-12-08T09:52:00.929Z","level":"INFO","message":"REGISTRATION-PART-A eSign completed"}
+{"prgi_auto":"2026-12-08T09:52:00.930Z","level":"INFO","message":"REGISTRATION-PART-A Publisher invitation started"}
+{"prgi_auto":"2026-12-08T09:52:00.931Z","level":"INFO","message":"Publisher invitation started"}
+{"prgi_auto":"2026-12-08T09:52:08.769Z","level":"INFO","message":"Publisher invitation submitted and identity handoff saved","meta":{"handoffCreated":true}}
+{"prgi_auto":"2026-12-08T09:52:08.770Z","level":"INFO","message":"REGISTRATION-PART-A Publisher invitation completed","meta":{"credentialsGenerated":true}}
+{"prgi_auto":"2026-12-08T09:52:08.882Z","level":"INFO","message":"REGISTRATION-PART-A Workflow completed successfully","meta":{"artifactCaptured":true}}
+{"prgi_auto":"2026-12-08T09:53:17.876Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-a","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T09:53:17.877Z","level":"INFO","message":"Execution completed","meta":{"executionId":"bb8f4e6d-a232-4c70-b4fd-93a233013534","environment":"uat","target":"registration-part-a","workflowCount":1}}
+{"prgi_auto":"2026-12-08T09:53:27.255Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"62281fbe-9f06-411e-a894-a3b28e89923d","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T09:53:27.258Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T09:53:27.260Z","level":"INFO","message":"Part-A publisher handoff validated","meta":{"publisherEmailPresent":true,"publisherMobilePresent":true,"filePath":"C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-08T09:53:27.262Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-b","spec":"src/modules/prgi/registration/part-b/specs/Registration-PartB.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T09:53:37.986Z","level":"INFO","message":"Registration Part B workflow started"}
+{"prgi_auto":"2026-12-08T09:53:38.014Z","level":"ERROR","message":"Registration Part B workflow failed","meta":{"step":"dependency-validation","errorName":"Error","currentUrl":"about:blank"}}
+{"prgi_auto":"2026-12-08T09:53:47.324Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-b","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:53:47.325Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T09:53:47.326Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"62281fbe-9f06-411e-a894-a3b28e89923d","environment":"uat","target":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:03:19.355Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"8c5860fc-690b-4cc5-b375-2828ab4cad35","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:03:19.357Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:03:19.359Z","level":"INFO","message":"Part-A publisher handoff validated","meta":{"publisherEmailPresent":true,"publisherMobilePresent":true,"filePath":"C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-08T10:03:19.360Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-b","spec":"src/modules/prgi/registration/part-b/specs/Registration-PartB.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:03:31.622Z","level":"INFO","message":"Registration Part B workflow started"}
+{"prgi_auto":"2026-12-08T10:03:31.634Z","level":"ERROR","message":"Registration Part B workflow failed","meta":{"step":"dependency-validation","errorName":"Error","currentUrl":"about:blank"}}
+{"prgi_auto":"2026-12-08T10:03:41.937Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-b","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:03:41.938Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:03:41.938Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"8c5860fc-690b-4cc5-b375-2828ab4cad35","environment":"uat","target":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:04:51.763Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"c9e5086a-c16c-471c-ac63-fb3135fdaddb","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:04:51.767Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:04:51.769Z","level":"INFO","message":"Part-A publisher handoff validated","meta":{"publisherEmailPresent":true,"publisherMobilePresent":true,"filePath":"C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-08T10:04:51.770Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-b","spec":"src/modules/prgi/registration/part-b/specs/Registration-PartB.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:05:01.787Z","level":"INFO","message":"Registration Part B workflow started"}
+{"prgi_auto":"2026-12-08T10:05:01.807Z","level":"ERROR","message":"Registration Part B workflow failed","meta":{"step":"dependency-validation","errorName":"Error","currentUrl":"about:blank"}}
+{"prgi_auto":"2026-12-08T10:05:10.224Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-b","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:05:10.226Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:05:10.227Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"c9e5086a-c16c-471c-ac63-fb3135fdaddb","environment":"uat","target":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:05:28.134Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"cfdbd2f8-b6ef-43b9-a449-8ffc091e041a","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:05:28.137Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:05:28.139Z","level":"INFO","message":"Part-A publisher handoff validated","meta":{"publisherEmailPresent":true,"publisherMobilePresent":true,"filePath":"C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-08T10:05:28.141Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-b","spec":"src/modules/prgi/registration/part-b/specs/Registration-PartB.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:05:37.160Z","level":"INFO","message":"Registration Part B workflow started"}
+{"prgi_auto":"2026-12-08T10:05:37.168Z","level":"ERROR","message":"Registration Part B workflow failed","meta":{"step":"dependency-validation","errorName":"Error","currentUrl":"about:blank"}}
+{"prgi_auto":"2026-12-08T10:05:45.622Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-b","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:05:45.623Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:05:45.623Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"cfdbd2f8-b6ef-43b9-a449-8ffc091e041a","environment":"uat","target":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:07:35.551Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"dcf22292-2167-4a63-ae95-a640d0d7d3da","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:07:35.555Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:07:35.558Z","level":"INFO","message":"Part-A publisher handoff validated","meta":{"publisherEmailPresent":true,"publisherMobilePresent":true,"filePath":"C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-08T10:07:35.559Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-b","spec":"src/modules/prgi/registration/part-b/specs/Registration-PartB.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:07:46.420Z","level":"INFO","message":"Registration Part B workflow started"}
+{"prgi_auto":"2026-12-08T10:07:46.436Z","level":"ERROR","message":"Registration Part B workflow failed","meta":{"step":"dependency-validation","errorName":"Error","currentUrl":"about:blank"}}
+{"prgi_auto":"2026-12-08T10:07:58.083Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-b","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:07:58.088Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:07:58.089Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"dcf22292-2167-4a63-ae95-a640d0d7d3da","environment":"uat","target":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:10:35.828Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"94cc8262-0577-4d88-8e00-bfcfdedb6a4b","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:10:35.833Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:10:35.836Z","level":"INFO","message":"Part-A publisher handoff validated","meta":{"publisherEmailPresent":true,"publisherMobilePresent":true,"filePath":"C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-08T10:10:35.837Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-b","spec":"src/modules/prgi/registration/part-b/specs/Registration-PartB.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:10:47.160Z","level":"INFO","message":"Registration Part B workflow started"}
+{"prgi_auto":"2026-12-08T10:10:47.175Z","level":"INFO","message":"Invited publisher credentials validated","meta":{"emailValidated":true,"mobileValidated":true,"passwordAvailable":"[REDACTED]"}}
+{"prgi_auto":"2026-12-08T10:10:47.177Z","level":"INFO","message":"Publisher authentication started"}
+{"prgi_auto":"2026-12-08T10:10:52.685Z","level":"WARN","message":"Manual CAPTCHA verification required. Waiting for user input."}
+{"prgi_auto":"2026-12-08T10:11:00.818Z","level":"INFO","message":"CAPTCHA input detected"}
+{"prgi_auto":"2026-12-08T10:11:08.714Z","level":"INFO","message":"Publisher authentication completed"}
+{"prgi_auto":"2026-12-08T10:11:08.717Z","level":"INFO","message":"First-login publisher profile completion started","meta":{"publisherEmail":"rajendra.verma.gg@yopmail.com"}}
+{"prgi_auto":"2026-12-08T10:12:32.574Z","level":"ERROR","message":"Registration Part B workflow failed","meta":{"step":"publisher-profile","errorName":"Error","currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T10:13:18.813Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-b","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:13:18.830Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:13:18.833Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"94cc8262-0577-4d88-8e00-bfcfdedb6a4b","environment":"uat","target":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:15:29.909Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"26721962-bafa-460e-a2e4-8e66d890f351","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:15:29.913Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:15:29.915Z","level":"INFO","message":"Part-A publisher handoff validated","meta":{"publisherEmailPresent":true,"publisherMobilePresent":true,"filePath":"C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-08T10:15:29.916Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-b","spec":"src/modules/prgi/registration/part-b/specs/Registration-PartB.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:15:39.034Z","level":"INFO","message":"Registration Part B workflow started"}
+{"prgi_auto":"2026-12-08T10:15:39.040Z","level":"INFO","message":"Invited publisher credentials validated","meta":{"emailValidated":true,"mobileValidated":true,"passwordAvailable":"[REDACTED]"}}
+{"prgi_auto":"2026-12-08T10:15:39.046Z","level":"INFO","message":"Publisher authentication started"}
+{"prgi_auto":"2026-12-08T10:15:45.840Z","level":"WARN","message":"Manual CAPTCHA verification required. Waiting for user input."}
+{"prgi_auto":"2026-12-08T10:15:47.921Z","level":"INFO","message":"CAPTCHA input detected"}
+{"prgi_auto":"2026-12-08T10:15:56.913Z","level":"INFO","message":"Publisher authentication completed"}
+{"prgi_auto":"2026-12-08T10:15:56.915Z","level":"INFO","message":"First-login publisher profile completion started","meta":{"publisherEmail":"rajendra.verma.gg@yopmail.com"}}
+{"prgi_auto":"2026-12-08T10:17:54.972Z","level":"INFO","message":"Invited publisher profile completion recorded","meta":{"publisherEmail":"rajendra.verma.gg@yopmail.com"}}
+{"prgi_auto":"2026-12-08T10:18:10.050Z","level":"ERROR","message":"Registration Part B workflow failed","meta":{"step":"registration-list","errorName":"TimeoutError","currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T10:19:07.101Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-b","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:19:07.103Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:19:07.105Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"26721962-bafa-460e-a2e4-8e66d890f351","environment":"uat","target":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:19:38.633Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"13393fea-7f85-45bc-b117-f25a6fea9389","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:19:38.636Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:19:38.638Z","level":"INFO","message":"Part-A publisher handoff validated","meta":{"publisherEmailPresent":true,"publisherMobilePresent":true,"filePath":"C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-08T10:19:38.639Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-b","spec":"src/modules/prgi/registration/part-b/specs/Registration-PartB.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:19:48.573Z","level":"INFO","message":"Registration Part B workflow started"}
+{"prgi_auto":"2026-12-08T10:19:48.610Z","level":"INFO","message":"Invited publisher credentials validated","meta":{"emailValidated":true,"mobileValidated":true,"passwordAvailable":"[REDACTED]"}}
+{"prgi_auto":"2026-12-08T10:19:48.618Z","level":"INFO","message":"Publisher authentication started"}
+{"prgi_auto":"2026-12-08T10:19:54.441Z","level":"WARN","message":"Manual CAPTCHA verification required. Waiting for user input."}
+{"prgi_auto":"2026-12-08T10:20:05.620Z","level":"INFO","message":"CAPTCHA input detected"}
+{"prgi_auto":"2026-12-08T10:20:13.429Z","level":"INFO","message":"Publisher authentication completed"}
+{"prgi_auto":"2026-12-08T10:20:13.432Z","level":"INFO","message":"Invited publisher profile already completed for this account","meta":{"publisherEmail":"rajendra.verma.gg@yopmail.com"}}
+{"prgi_auto":"2026-12-08T10:20:28.542Z","level":"ERROR","message":"Registration Part B workflow failed","meta":{"step":"registration-list","errorName":"TimeoutError","currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T10:20:48.275Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-b","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:20:48.276Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:20:48.277Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"13393fea-7f85-45bc-b117-f25a6fea9389","environment":"uat","target":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:21:06.565Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"16aa38e0-d3f0-42de-a48a-e72df60ffac1","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:21:06.568Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:21:06.570Z","level":"INFO","message":"Part-A publisher handoff validated","meta":{"publisherEmailPresent":true,"publisherMobilePresent":true,"filePath":"C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-08T10:21:06.571Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-b","spec":"src/modules/prgi/registration/part-b/specs/Registration-PartB.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:21:15.814Z","level":"INFO","message":"Registration Part B workflow started"}
+{"prgi_auto":"2026-12-08T10:21:15.828Z","level":"INFO","message":"Invited publisher credentials validated","meta":{"emailValidated":true,"mobileValidated":true,"passwordAvailable":"[REDACTED]"}}
+{"prgi_auto":"2026-12-08T10:21:15.831Z","level":"INFO","message":"Publisher authentication started"}
+{"prgi_auto":"2026-12-08T10:21:26.347Z","level":"WARN","message":"Manual CAPTCHA verification required. Waiting for user input."}
+{"prgi_auto":"2026-12-08T10:21:27.925Z","level":"INFO","message":"CAPTCHA input detected"}
+{"prgi_auto":"2026-12-08T10:21:37.399Z","level":"INFO","message":"Publisher authentication completed"}
+{"prgi_auto":"2026-12-08T10:21:37.403Z","level":"INFO","message":"Invited publisher profile already completed for this account","meta":{"publisherEmail":"rajendra.verma.gg@yopmail.com"}}
+{"prgi_auto":"2026-12-08T10:21:52.484Z","level":"ERROR","message":"Registration Part B workflow failed","meta":{"step":"registration-list","errorName":"TimeoutError","currentUrl":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T10:22:10.523Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-b","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:22:10.524Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:22:10.525Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"16aa38e0-d3f0-42de-a48a-e72df60ffac1","environment":"uat","target":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:23:44.361Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"c4b7382c-ff32-429c-8df6-7a1994957008","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:23:44.371Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:23:44.397Z","level":"INFO","message":"Part-A publisher handoff validated","meta":{"publisherEmailPresent":true,"publisherMobilePresent":true,"filePath":"C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-08T10:23:44.420Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-b","spec":"src/modules/prgi/registration/part-b/specs/Registration-PartB.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:23:54.093Z","level":"INFO","message":"Registration Part B workflow started"}
+{"prgi_auto":"2026-12-08T10:23:54.115Z","level":"INFO","message":"Invited publisher credentials validated","meta":{"emailValidated":true,"mobileValidated":true,"passwordAvailable":"[REDACTED]"}}
+{"prgi_auto":"2026-12-08T10:23:54.118Z","level":"INFO","message":"Publisher authentication started"}
+{"prgi_auto":"2026-12-08T10:24:15.794Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"0a6c4034-e20b-4cdb-88b3-06ac6412c39f","environment":"uat","command":"run","target":"signup","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:24:15.797Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:24:15.799Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:24:25.190Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-08T10:24:25.249Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-08T10:24:39.158Z","level":"INFO","message":"[MANUAL] Waiting for user input","meta":{"inputType":"CAPTCHA"}}
+{"prgi_auto":"2026-12-08T10:24:49.105Z","level":"INFO","message":"[SIGNUP] Registration confirmed","meta":{"testId":"TC_SIGNUP_003","confirmationSource":"api"}}
+{"prgi_auto":"2026-12-08T10:24:49.326Z","level":"INFO","message":"[STORAGE] Signup account metadata and secure credentials saved","meta":{"testId":"TC_SIGNUP_003"}}
+{"prgi_auto":"2026-12-08T10:24:57.992Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T10:24:57.994Z","level":"INFO","message":"[SIGNUP] Registration and login verified","meta":{"testId":"TC_SIGNUP_003"}}
+{"prgi_auto":"2026-12-08T10:24:58.273Z","level":"INFO","message":"[SIGNUP] Automation batch completed","meta":{"registrationsProcessed":1,"credentialsSaved":5}}
+{"prgi_auto":"2026-12-08T10:25:18.804Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"signup","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T10:25:18.805Z","level":"INFO","message":"Execution completed","meta":{"executionId":"0a6c4034-e20b-4cdb-88b3-06ac6412c39f","environment":"uat","target":"signup","workflowCount":1}}
+{"prgi_auto":"2026-12-08T10:25:34.712Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"8b9d2477-4ef4-40f7-9f0d-7a3449c5c55a","environment":"uat","command":"run","target":"registration-part-a","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:25:34.714Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-a"],"executionOrder":["registration-part-a"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:25:34.716Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-a","spec":"src/modules/prgi/registration/part-a/specs/Registration-PartA.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:25:44.138Z","level":"INFO","message":"Authentication started"}
+{"prgi_auto":"2026-12-08T10:25:52.214Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-a","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:25:52.215Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-a","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:25:52.215Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"8b9d2477-4ef4-40f7-9f0d-7a3449c5c55a","environment":"uat","target":"registration-part-a","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:26:40.738Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"125234be-de7d-4eb2-a0d7-b8eb5d6cabfc","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:26:40.741Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:26:40.742Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:27:00.660Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T10:27:00.737Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796725465249@gmail.com"}}
+{"prgi_auto":"2026-12-08T10:27:00.748Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T10:27:21.598Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T10:27:21.622Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T10:27:23.064Z","level":"INFO","message":"Declaration checkbox already selected and verified"}
+{"prgi_auto":"2026-12-08T10:27:24.306Z","level":"INFO","message":"Resolving Publisher Profile primary action"}
+{"prgi_auto":"2026-12-08T10:27:26.754Z","level":"INFO","message":"eSign action detected; starting eSign workflow","meta":{"label":"E-sign & Update"}}
+{"prgi_auto":"2026-12-08T10:27:28.921Z","level":"INFO","message":"eSign action detected outside dialog","meta":{"label":"E-sign & Update"}}
+{"prgi_auto":"2026-12-08T10:27:28.922Z","level":"INFO","message":"Confirm & E-sign action is ready"}
+{"prgi_auto":"2026-12-08T10:28:11.444Z","level":"INFO","message":"eSign success confirmed; authentication window closed and workflow stopped"}
+{"prgi_auto":"2026-12-08T10:28:11.451Z","level":"INFO","message":"Owner/Applicant profile completion recorded","meta":{"email":"rni.owner.1796725465249@gmail.com","completedAt":"2026-12-08T10:28:11.448Z"}}
+{"prgi_auto":"2026-12-08T10:28:44.370Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T10:28:44.370Z","level":"INFO","message":"Execution completed","meta":{"executionId":"125234be-de7d-4eb2-a0d7-b8eb5d6cabfc","environment":"uat","target":"publisher-profile","workflowCount":1}}
+{"prgi_auto":"2026-12-08T10:29:01.038Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"b7ba712c-e2cd-45bb-aabb-1c649298ff30","environment":"uat","command":"run","target":"registration-part-a","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:29:01.041Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-a"],"executionOrder":["registration-part-a"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:29:01.042Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-a","spec":"src/modules/prgi/registration/part-a/specs/Registration-PartA.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:29:11.337Z","level":"INFO","message":"Authentication started"}
+{"prgi_auto":"2026-12-08T10:29:11.476Z","level":"INFO","message":"Owner/Applicant profile prerequisite verified","meta":{"email":"rni.owner.1796725465249@gmail.com","completedAt":"2026-12-08T10:28:11.448Z"}}
+{"prgi_auto":"2026-12-08T10:29:14.255Z","level":"INFO","message":"Closing active dialog overlays"}
+{"prgi_auto":"2026-12-08T10:29:15.277Z","level":"WARN","message":"Manual CAPTCHA input is required before Part-A login"}
+{"prgi_auto":"2026-12-08T10:30:19.767Z","level":"INFO","message":" Authentication verified"}
+{"prgi_auto":"2026-12-08T10:30:29.877Z","level":"INFO","message":"Closing active dialog overlays"}
+{"prgi_auto":"2026-12-08T10:30:32.986Z","level":"INFO","message":" Application form initialized"}
+{"prgi_auto":"2026-12-08T10:30:33.015Z","level":"INFO","message":"Registration Part-A upload assets validated","meta":{"assetCount":4,"testMode":true}}
+{"prgi_auto":"2026-12-08T10:30:35.137Z","level":"WARN","message":" Dropdown matcher not found; fallback option will be used"}
+{"prgi_auto":"2026-12-08T10:31:11.576Z","level":"WARN","message":"[PART-A] Dropdown has no available options"}
+{"prgi_auto":"2026-12-08T10:31:45.574Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"bff11505-be54-47c5-b4e8-3dbc1c0747a7","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:31:45.578Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:31:45.580Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:32:05.508Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/dashboard"}}
+{"prgi_auto":"2026-12-08T10:32:05.613Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796725465249@gmail.com"}}
+{"prgi_auto":"2026-12-08T10:32:05.623Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T10:32:09.518Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T10:32:09.549Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T10:32:11.582Z","level":"INFO","message":"Declaration checkbox selected and verified"}
+{"prgi_auto":"2026-12-08T10:32:13.330Z","level":"INFO","message":"Resolving Publisher Profile primary action"}
+{"prgi_auto":"2026-12-08T10:32:16.943Z","level":"INFO","message":"Publisher Profile action clicked","meta":{"action":"update","label":"Update"}}
+{"prgi_auto":"2026-12-08T10:32:17.301Z","level":"INFO","message":"Publisher Profile update confirmed by portal"}
+{"prgi_auto":"2026-12-08T10:32:17.302Z","level":"INFO","message":"Publisher Profile Update completed; eSign flow skipped because no eSign action was present"}
+{"prgi_auto":"2026-12-08T10:32:17.451Z","level":"INFO","message":"Owner/Applicant profile completion recorded","meta":{"email":"rni.owner.1796725465249@gmail.com","completedAt":"2026-12-08T10:32:17.449Z"}}
+{"prgi_auto":"2026-12-08T10:32:41.159Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T10:32:41.161Z","level":"INFO","message":"Execution completed","meta":{"executionId":"bff11505-be54-47c5-b4e8-3dbc1c0747a7","environment":"uat","target":"publisher-profile","workflowCount":1}}
+{"prgi_auto":"2026-12-08T10:33:25.086Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"01c9e769-d1a2-4e24-ac36-b8f96e78c38b","environment":"uat","command":"run","target":"registration-part-a","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:33:25.089Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-a"],"executionOrder":["registration-part-a"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:33:25.090Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-a","spec":"src/modules/prgi/registration/part-a/specs/Registration-PartA.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:33:34.431Z","level":"INFO","message":"Authentication started"}
+{"prgi_auto":"2026-12-08T10:33:34.473Z","level":"INFO","message":"Owner/Applicant profile prerequisite verified","meta":{"email":"rni.owner.1796725465249@gmail.com","completedAt":"2026-12-08T10:32:17.449Z"}}
+{"prgi_auto":"2026-12-08T10:33:37.799Z","level":"INFO","message":"Closing active dialog overlays"}
+{"prgi_auto":"2026-12-08T10:33:38.428Z","level":"WARN","message":"Manual CAPTCHA input is required before Part-A login"}
+{"prgi_auto":"2026-12-08T10:33:58.110Z","level":"INFO","message":" Authentication verified"}
+{"prgi_auto":"2026-12-08T10:34:08.489Z","level":"INFO","message":"Closing active dialog overlays"}
+{"prgi_auto":"2026-12-08T10:34:11.498Z","level":"INFO","message":" Application form initialized"}
+{"prgi_auto":"2026-12-08T10:34:11.503Z","level":"INFO","message":"Registration Part-A upload assets validated","meta":{"assetCount":4,"testMode":true}}
+{"prgi_auto":"2026-12-08T10:34:13.421Z","level":"WARN","message":" Dropdown matcher not found; fallback option will be used"}
+{"prgi_auto":"2026-12-08T10:35:03.787Z","level":"INFO","message":"Step 3 form initialized"}
+{"prgi_auto":"2026-12-08T10:35:17.986Z","level":"WARN","message":" Dropdown matcher not found; fallback option will be used"}
+{"prgi_auto":"2026-12-08T10:35:22.880Z","level":"WARN","message":" Dropdown matcher not found; fallback option will be used"}
+{"prgi_auto":"2026-12-08T10:35:23.621Z","level":"INFO","message":"REGISTRATION-PART-A Step 3 validation completed"}
+{"prgi_auto":"2026-12-08T10:35:26.900Z","level":"INFO","message":" Waiting for Confirm & E-sign dialog"}
+{"prgi_auto":"2026-12-08T10:35:40.085Z","level":"INFO","message":" eAuth flow started"}
+{"prgi_auto":"2026-12-08T10:35:42.126Z","level":"INFO","message":" eAuth identity verification page detected"}
+{"prgi_auto":"2026-12-08T10:35:42.360Z","level":"INFO","message":" eAuth OTP request submitted"}
+{"prgi_auto":"2026-12-08T10:35:45.406Z","level":"INFO","message":" eAuth OTP input is ready for manual entry"}
+{"prgi_auto":"2026-12-08T10:35:50.524Z","level":"INFO","message":"[PART-A] Confirm & E-sign flow completed"}
+{"prgi_auto":"2026-12-08T10:35:50.525Z","level":"INFO","message":"Registration Waiting for eSign success redirect"}
+{"prgi_auto":"2026-12-08T10:36:08.035Z","level":"INFO","message":" eSign status page reached"}
+{"prgi_auto":"2026-12-08T10:36:08.036Z","level":"INFO","message":" eSign callback confirmed"}
+{"prgi_auto":"2026-12-08T10:36:08.038Z","level":"INFO","message":"REGISTRATION-PART-A eSign completed"}
+{"prgi_auto":"2026-12-08T10:36:08.038Z","level":"INFO","message":"REGISTRATION-PART-A Publisher invitation started"}
+{"prgi_auto":"2026-12-08T10:36:08.040Z","level":"INFO","message":"Publisher invitation started"}
+{"prgi_auto":"2026-12-08T10:36:15.792Z","level":"INFO","message":"Publisher invitation submitted and identity handoff saved","meta":{"handoffCreated":true}}
+{"prgi_auto":"2026-12-08T10:36:15.792Z","level":"INFO","message":"REGISTRATION-PART-A Publisher invitation completed","meta":{"credentialsGenerated":true}}
+{"prgi_auto":"2026-12-08T10:36:16.030Z","level":"INFO","message":"REGISTRATION-PART-A Workflow completed successfully","meta":{"artifactCaptured":true}}
+{"prgi_auto":"2026-12-08T10:37:35.304Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-a","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T10:37:35.306Z","level":"INFO","message":"Execution completed","meta":{"executionId":"01c9e769-d1a2-4e24-ac36-b8f96e78c38b","environment":"uat","target":"registration-part-a","workflowCount":1}}
+{"prgi_auto":"2026-12-08T10:39:07.877Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"8e5a99c4-bec4-40c9-a593-5a56dc3b60f6","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:39:07.880Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:39:07.883Z","level":"INFO","message":"Part-A publisher handoff validated","meta":{"publisherEmailPresent":true,"publisherMobilePresent":true,"filePath":"C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-08T10:39:07.884Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-b","spec":"src/modules/prgi/registration/part-b/specs/Registration-PartB.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:39:17.892Z","level":"INFO","message":"Registration Part B workflow started"}
+{"prgi_auto":"2026-12-08T10:39:17.908Z","level":"INFO","message":"Invited publisher credentials validated","meta":{"emailValidated":true,"mobileValidated":true,"passwordAvailable":"[REDACTED]"}}
+{"prgi_auto":"2026-12-08T10:39:17.911Z","level":"INFO","message":"Publisher authentication started"}
+{"prgi_auto":"2026-12-08T10:39:23.223Z","level":"WARN","message":"Manual CAPTCHA verification required. Waiting for user input."}
+{"prgi_auto":"2026-12-08T10:39:24.785Z","level":"INFO","message":"CAPTCHA input detected"}
+{"prgi_auto":"2026-12-08T10:39:32.458Z","level":"INFO","message":"Publisher authentication completed"}
+{"prgi_auto":"2026-12-08T10:39:32.474Z","level":"INFO","message":"First-login publisher profile completion started","meta":{"publisherEmail":"rajendra.verma.bk@yopmail.com"}}
+{"prgi_auto":"2026-12-08T10:41:30.486Z","level":"INFO","message":"Invited publisher profile completion recorded","meta":{"publisherEmail":"rajendra.verma.bk@yopmail.com"}}
+{"prgi_auto":"2026-12-08T10:41:31.491Z","level":"INFO","message":"Registration list loaded","meta":{"registrationButtonCount":1}}
+{"prgi_auto":"2026-12-08T10:41:31.816Z","level":"INFO","message":"Registration form opened"}
+{"prgi_auto":"2026-12-08T10:41:31.819Z","level":"INFO","message":"Registration Part B form population started"}
+{"prgi_auto":"2026-12-08T10:41:31.917Z","level":"INFO","message":"Registration Part B price details started"}
+{"prgi_auto":"2026-12-08T10:41:36.829Z","level":"INFO","message":"Registration Part B publisher details started"}
+{"prgi_auto":"2026-12-08T10:41:47.129Z","level":"INFO","message":"Registration Part B printing press details started"}
+{"prgi_auto":"2026-12-08T10:41:54.468Z","level":"INFO","message":"Registration Part B form population completed"}
+{"prgi_auto":"2026-12-08T10:41:54.510Z","level":"INFO","message":"Registration Part B submitting form"}
+{"prgi_auto":"2026-12-08T10:41:56.744Z","level":"INFO","message":"Registration Part B submission triggered"}
+{"prgi_auto":"2026-12-08T10:41:56.745Z","level":"INFO","message":"Registration form population completed"}
+{"prgi_auto":"2026-12-08T10:41:56.747Z","level":"INFO","message":"Registration submission started"}
+{"prgi_auto":"2026-12-08T10:42:01.030Z","level":"INFO","message":"Registration confirmation action completed"}
+{"prgi_auto":"2026-12-08T10:42:21.051Z","level":"ERROR","message":"Registration Part B workflow failed","meta":{"step":"submission-verification","errorName":"Error","currentUrl":"http://35.244.3.22/rni-uat/#/auth/publisher/registration/registration-list"}}
+{"prgi_auto":"2026-12-08T10:43:23.055Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-b","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:43:23.057Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:43:23.058Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"8e5a99c4-bec4-40c9-a593-5a56dc3b60f6","environment":"uat","target":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T10:49:20.274Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"4106125a-d131-484e-94e2-5077f37008cc","environment":"uat","command":"run","target":"signup","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:49:20.278Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:49:20.282Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:49:38.710Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-08T10:49:38.859Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-08T10:49:53.301Z","level":"INFO","message":"[MANUAL] Waiting for user input","meta":{"inputType":"CAPTCHA"}}
+{"prgi_auto":"2026-12-08T10:54:09.383Z","level":"INFO","message":"[SIGNUP] Registration confirmed","meta":{"testId":"TC_SIGNUP_003","confirmationSource":"api"}}
+{"prgi_auto":"2026-12-08T10:54:09.613Z","level":"INFO","message":"[STORAGE] Signup account metadata and secure credentials saved","meta":{"testId":"TC_SIGNUP_003"}}
+{"prgi_auto":"2026-12-08T10:54:20.002Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T10:54:20.007Z","level":"INFO","message":"[SIGNUP] Registration and login verified","meta":{"testId":"TC_SIGNUP_003"}}
+{"prgi_auto":"2026-12-08T10:54:20.232Z","level":"INFO","message":"[SIGNUP] Automation batch completed","meta":{"registrationsProcessed":1,"credentialsSaved":6}}
+{"prgi_auto":"2026-12-08T10:55:19.756Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"signup","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T10:55:19.757Z","level":"INFO","message":"Execution completed","meta":{"executionId":"4106125a-d131-484e-94e2-5077f37008cc","environment":"uat","target":"signup","workflowCount":1}}
+{"prgi_auto":"2026-12-08T10:55:48.083Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"e6833f1d-b9f1-4b26-bb50-3dfc9c98def0","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:55:48.085Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:55:48.086Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:56:15.149Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/profile/owner-profile"}}
+{"prgi_auto":"2026-12-08T10:56:15.244Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796726978859@gmail.com"}}
+{"prgi_auto":"2026-12-08T10:56:15.298Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T10:56:35.415Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T10:56:35.445Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T10:56:36.943Z","level":"INFO","message":"Declaration checkbox already selected and verified"}
+{"prgi_auto":"2026-12-08T10:56:37.904Z","level":"INFO","message":"Resolving Publisher Profile primary action"}
+{"prgi_auto":"2026-12-08T10:56:40.264Z","level":"INFO","message":"eSign action detected; starting eSign workflow","meta":{"label":"E-sign & Update"}}
+{"prgi_auto":"2026-12-08T10:56:42.652Z","level":"INFO","message":"eSign action detected outside dialog","meta":{"label":"E-sign & Update"}}
+{"prgi_auto":"2026-12-08T10:56:42.653Z","level":"INFO","message":"Confirm & E-sign action is ready"}
+{"prgi_auto":"2026-12-08T10:57:08.773Z","level":"INFO","message":"eSign success confirmed; authentication window closed and workflow stopped"}
+{"prgi_auto":"2026-12-08T10:57:08.792Z","level":"INFO","message":"Owner/Applicant profile completion recorded","meta":{"email":"rni.owner.1796726978859@gmail.com","completedAt":"2026-12-08T10:57:08.777Z"}}
+{"prgi_auto":"2026-12-08T10:57:43.313Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T10:57:43.314Z","level":"INFO","message":"Execution completed","meta":{"executionId":"e6833f1d-b9f1-4b26-bb50-3dfc9c98def0","environment":"uat","target":"publisher-profile","workflowCount":1}}
+{"prgi_auto":"2026-12-08T10:58:00.606Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"0dcf56c6-38a5-45c6-be4f-9dd00631b07f","environment":"uat","command":"run","target":"registration-part-a","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:58:00.608Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-a"],"executionOrder":["registration-part-a"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:58:00.610Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-a","spec":"src/modules/prgi/registration/part-a/specs/Registration-PartA.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:58:10.838Z","level":"INFO","message":"Authentication started"}
+{"prgi_auto":"2026-12-08T10:58:10.889Z","level":"INFO","message":"Owner/Applicant profile prerequisite verified","meta":{"email":"rni.owner.1796726978859@gmail.com","completedAt":"2026-12-08T10:57:08.777Z"}}
+{"prgi_auto":"2026-12-08T10:58:14.021Z","level":"INFO","message":"Closing active dialog overlays"}
+{"prgi_auto":"2026-12-08T10:58:14.633Z","level":"WARN","message":"Manual CAPTCHA input is required before Part-A login"}
+{"prgi_auto":"2026-12-08T10:58:24.399Z","level":"INFO","message":" Authentication verified"}
+{"prgi_auto":"2026-12-08T10:58:34.532Z","level":"INFO","message":"Closing active dialog overlays"}
+{"prgi_auto":"2026-12-08T10:58:37.551Z","level":"INFO","message":" Application form initialized"}
+{"prgi_auto":"2026-12-08T10:58:37.569Z","level":"INFO","message":"Registration Part-A upload assets validated","meta":{"assetCount":4,"testMode":true}}
+{"prgi_auto":"2026-12-08T10:58:39.566Z","level":"WARN","message":" Dropdown matcher not found; fallback option will be used"}
+{"prgi_auto":"2026-12-08T10:59:14.439Z","level":"WARN","message":"[PART-A] Dropdown has no available options"}
+{"prgi_auto":"2026-12-08T10:59:18.277Z","level":"WARN","message":" Dropdown interaction failed"}
+{"prgi_auto":"2026-12-08T10:59:29.874Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"0a7e34ff-7205-4826-8787-4b11d98cc390","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T10:59:29.876Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T10:59:29.877Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T10:59:53.875Z","level":"INFO","message":"[LOGIN] Authentication verified","meta":{"url":"http://35.244.3.22/rni-uat/#/auth/dashboard"}}
+{"prgi_auto":"2026-12-08T10:59:53.989Z","level":"INFO","message":"Owner/Applicant first login established","meta":{"email":"rni.Owner.1796726978859@gmail.com"}}
+{"prgi_auto":"2026-12-08T10:59:54.021Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T10:59:59.150Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T10:59:59.178Z","level":"INFO","message":"Publisher profile document upload validated","meta":{"fileName":"test-only-owner-profile.pdf","sizeBytes":131072}}
+{"prgi_auto":"2026-12-08T11:00:00.867Z","level":"INFO","message":"Declaration checkbox selected and verified"}
+{"prgi_auto":"2026-12-08T11:00:02.128Z","level":"INFO","message":"Resolving Publisher Profile primary action"}
+{"prgi_auto":"2026-12-08T11:00:04.756Z","level":"INFO","message":"Publisher Profile action clicked","meta":{"action":"update","label":"Update"}}
+{"prgi_auto":"2026-12-08T11:00:05.375Z","level":"INFO","message":"Publisher Profile update confirmed by portal"}
+{"prgi_auto":"2026-12-08T11:00:05.376Z","level":"INFO","message":"Publisher Profile Update completed; eSign flow skipped because no eSign action was present"}
+{"prgi_auto":"2026-12-08T11:00:05.496Z","level":"INFO","message":"Owner/Applicant profile completion recorded","meta":{"email":"rni.owner.1796726978859@gmail.com","completedAt":"2026-12-08T11:00:05.494Z"}}
+{"prgi_auto":"2026-12-08T11:00:30.255Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T11:00:30.256Z","level":"INFO","message":"Execution completed","meta":{"executionId":"0a7e34ff-7205-4826-8787-4b11d98cc390","environment":"uat","target":"publisher-profile","workflowCount":1}}
+{"prgi_auto":"2026-12-08T11:01:05.511Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"068b3a02-be37-4bcc-ad20-18f0feb24bc4","environment":"uat","command":"run","target":"registration-part-a","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T11:01:05.513Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-a"],"executionOrder":["registration-part-a"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T11:01:05.514Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-a","spec":"src/modules/prgi/registration/part-a/specs/Registration-PartA.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T11:01:14.866Z","level":"INFO","message":"Authentication started"}
+{"prgi_auto":"2026-12-08T11:01:14.917Z","level":"INFO","message":"Owner/Applicant profile prerequisite verified","meta":{"email":"rni.owner.1796726978859@gmail.com","completedAt":"2026-12-08T11:00:05.494Z"}}
+{"prgi_auto":"2026-12-08T11:01:17.558Z","level":"INFO","message":"Closing active dialog overlays"}
+{"prgi_auto":"2026-12-08T11:01:18.206Z","level":"WARN","message":"Manual CAPTCHA input is required before Part-A login"}
+{"prgi_auto":"2026-12-08T11:01:30.928Z","level":"INFO","message":" Authentication verified"}
+{"prgi_auto":"2026-12-08T11:01:40.721Z","level":"INFO","message":"Closing active dialog overlays"}
+{"prgi_auto":"2026-12-08T11:01:43.749Z","level":"INFO","message":" Application form initialized"}
+{"prgi_auto":"2026-12-08T11:01:43.759Z","level":"INFO","message":"Registration Part-A upload assets validated","meta":{"assetCount":4,"testMode":true}}
+{"prgi_auto":"2026-12-08T11:01:46.081Z","level":"WARN","message":" Dropdown matcher not found; fallback option will be used"}
+{"prgi_auto":"2026-12-08T11:02:35.936Z","level":"INFO","message":"Step 3 form initialized"}
+{"prgi_auto":"2026-12-08T11:02:47.871Z","level":"WARN","message":" Dropdown matcher not found; fallback option will be used"}
+{"prgi_auto":"2026-12-08T11:02:52.553Z","level":"WARN","message":" Dropdown matcher not found; fallback option will be used"}
+{"prgi_auto":"2026-12-08T11:02:53.246Z","level":"INFO","message":"REGISTRATION-PART-A Step 3 validation completed"}
+{"prgi_auto":"2026-12-08T11:02:56.569Z","level":"INFO","message":" Waiting for Confirm & E-sign dialog"}
+{"prgi_auto":"2026-12-08T11:03:09.744Z","level":"INFO","message":" eAuth flow started"}
+{"prgi_auto":"2026-12-08T11:03:11.785Z","level":"INFO","message":" eAuth identity verification page detected"}
+{"prgi_auto":"2026-12-08T11:03:11.973Z","level":"INFO","message":" eAuth OTP request submitted"}
+{"prgi_auto":"2026-12-08T11:03:15.012Z","level":"INFO","message":" eAuth OTP input is ready for manual entry"}
+{"prgi_auto":"2026-12-08T11:03:20.058Z","level":"INFO","message":"[PART-A] Confirm & E-sign flow completed"}
+{"prgi_auto":"2026-12-08T11:03:20.059Z","level":"INFO","message":"Registration Waiting for eSign success redirect"}
+{"prgi_auto":"2026-12-08T11:03:41.518Z","level":"INFO","message":" eSign status page reached"}
+{"prgi_auto":"2026-12-08T11:03:41.519Z","level":"INFO","message":" eSign callback confirmed"}
+{"prgi_auto":"2026-12-08T11:03:41.520Z","level":"INFO","message":"REGISTRATION-PART-A eSign completed"}
+{"prgi_auto":"2026-12-08T11:03:41.520Z","level":"INFO","message":"REGISTRATION-PART-A Publisher invitation started"}
+{"prgi_auto":"2026-12-08T11:03:41.521Z","level":"INFO","message":"Publisher invitation started"}
+{"prgi_auto":"2026-12-08T11:03:49.227Z","level":"INFO","message":"Publisher invitation submitted and identity handoff saved","meta":{"handoffCreated":true}}
+{"prgi_auto":"2026-12-08T11:03:49.229Z","level":"INFO","message":"REGISTRATION-PART-A Publisher invitation completed","meta":{"credentialsGenerated":true}}
+{"prgi_auto":"2026-12-08T11:03:49.326Z","level":"INFO","message":"REGISTRATION-PART-A Workflow completed successfully","meta":{"artifactCaptured":true}}
+{"prgi_auto":"2026-12-08T11:04:50.171Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-a","status":"passed","exitCode":0}}
+{"prgi_auto":"2026-12-08T11:04:50.171Z","level":"INFO","message":"Execution completed","meta":{"executionId":"068b3a02-be37-4bcc-ad20-18f0feb24bc4","environment":"uat","target":"registration-part-a","workflowCount":1}}
+{"prgi_auto":"2026-12-08T11:05:29.745Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"d94c5a63-545d-48d3-9b07-6baf287c18dc","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T11:05:29.748Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T11:05:29.750Z","level":"INFO","message":"Part-A publisher handoff validated","meta":{"publisherEmailPresent":true,"publisherMobilePresent":true,"filePath":"D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-08T11:05:29.751Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-b","spec":"src/modules/prgi/registration/part-b/specs/Registration-PartB.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T11:05:40.132Z","level":"INFO","message":"Registration Part B workflow started"}
+{"prgi_auto":"2026-12-08T11:05:40.141Z","level":"INFO","message":"Invited publisher credentials validated","meta":{"emailValidated":true,"mobileValidated":true,"passwordAvailable":"[REDACTED]"}}
+{"prgi_auto":"2026-12-08T11:05:40.143Z","level":"INFO","message":"Publisher authentication started"}
+{"prgi_auto":"2026-12-08T11:05:44.015Z","level":"WARN","message":"Manual CAPTCHA verification required. Waiting for user input."}
+{"prgi_auto":"2026-12-08T11:06:00.278Z","level":"INFO","message":"CAPTCHA input detected"}
+{"prgi_auto":"2026-12-08T11:06:09.530Z","level":"INFO","message":"Publisher authentication completed"}
+{"prgi_auto":"2026-12-08T11:06:09.532Z","level":"INFO","message":"First-login publisher profile completion started","meta":{"publisherEmail":"rajendra.verma.ei@yopmail.com"}}
+{"prgi_auto":"2026-12-08T11:08:06.764Z","level":"INFO","message":"Invited publisher profile completion recorded","meta":{"publisherEmail":"rajendra.verma.ei@yopmail.com"}}
+{"prgi_auto":"2026-12-08T11:08:07.646Z","level":"INFO","message":"Registration list loaded","meta":{"registrationButtonCount":1}}
+{"prgi_auto":"2026-12-08T11:08:07.950Z","level":"INFO","message":"Registration form opened"}
+{"prgi_auto":"2026-12-08T11:08:07.952Z","level":"INFO","message":"Registration Part B form population started"}
+{"prgi_auto":"2026-12-08T11:08:08.037Z","level":"INFO","message":"Registration Part B price details started"}
+{"prgi_auto":"2026-12-08T11:08:15.066Z","level":"INFO","message":"Registration Part B publisher details started"}
+{"prgi_auto":"2026-12-08T11:08:24.974Z","level":"INFO","message":"Registration Part B printing press details started"}
+{"prgi_auto":"2026-12-08T11:08:31.667Z","level":"INFO","message":"Registration Part B form population completed"}
+{"prgi_auto":"2026-12-08T11:08:31.701Z","level":"INFO","message":"Registration Part B submitting form"}
+{"prgi_auto":"2026-12-08T11:08:33.882Z","level":"INFO","message":"Registration Part B submission triggered"}
+{"prgi_auto":"2026-12-08T11:08:33.883Z","level":"INFO","message":"Registration form population completed"}
+{"prgi_auto":"2026-12-08T11:08:33.884Z","level":"INFO","message":"Registration submission started"}
+{"prgi_auto":"2026-12-08T11:08:37.569Z","level":"INFO","message":"Registration confirmation action completed"}
+{"prgi_auto":"2026-12-08T11:08:57.600Z","level":"ERROR","message":"Registration Part B workflow failed","meta":{"step":"submission-verification","errorName":"Error","currentUrl":"http://35.244.3.22/rni-uat/#/auth/publisher/registration/registration-list"}}
+{"prgi_auto":"2026-12-08T11:09:26.308Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-b","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T11:09:26.309Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T11:09:26.309Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"d94c5a63-545d-48d3-9b07-6baf287c18dc","environment":"uat","target":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:13:10.179Z","level":"INFO","message":"Admin workflow started","meta":{"jobId":"5b46b18319f8bd3d","workflow":"suite:signup","parameters":{"headed":true,"noDeps":true,"workers":1,"retries":0}}}
+{"prgi_auto":"2026-12-08T12:13:11.258Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"8a61c880-037d-45b8-852b-a7f228878f23","environment":"mou","command":"suite","target":"signup","kind":"suite","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T12:13:11.260Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T12:13:11.473Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T12:13:41.751Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-08T12:13:41.855Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-08T12:13:50.218Z","level":"ERROR","message":"[SIGNUP] Failure evidence saved","meta":{"testId":"TC_SIGNUP_003","artifact":"D:\\Prgi-autoflow-updated\\Prgi-autoflow\\test\\artifacts\\signup-registration\\TC_SIGNUP_003-failure.json"}}
+{"prgi_auto":"2026-12-08T12:13:50.220Z","level":"ERROR","message":"[SIGNUP] Registration workflow failed","meta":{"testId":"TC_SIGNUP_003","errorName":"Error"}}
+{"prgi_auto":"2026-12-08T12:14:06.056Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"signup","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:14:06.057Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:14:06.057Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"8a61c880-037d-45b8-852b-a7f228878f23","environment":"mou","target":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:14:06.141Z","level":"INFO","message":"Admin workflow finalized","meta":{"jobId":"5b46b18319f8bd3d","workflow":"suite:signup","status":"failed","exitCode":1,"reportFile":"artifacts\\admin-reports\\5b46b18319f8bd3d.json"}}
+{"prgi_auto":"2026-12-08T12:14:49.370Z","level":"INFO","message":"Admin workflow started","meta":{"jobId":"47da410740e25fd6","workflow":"application-title-registration","parameters":{"headed":true,"noDeps":true,"workers":1,"retries":0}}}
+{"prgi_auto":"2026-12-08T12:14:50.461Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"247a6cfc-ee31-4698-a1f5-b458e680a7e7","environment":"mou","command":"run","target":"application-title-registration","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T12:14:50.462Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["application-title-registration"],"executionOrder":["application-title-registration"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T12:14:50.463Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"application-title-registration","spec":"src/modules/prgi/registration/part-a/specs/Application-Title-Registration.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T12:15:28.863Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"application-title-registration","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:15:28.864Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"application-title-registration","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:15:28.864Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"247a6cfc-ee31-4698-a1f5-b458e680a7e7","environment":"mou","target":"application-title-registration","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:15:28.912Z","level":"INFO","message":"Admin workflow finalized","meta":{"jobId":"47da410740e25fd6","workflow":"application-title-registration","status":"failed","exitCode":1,"reportFile":"artifacts\\admin-reports\\47da410740e25fd6.json"}}
+{"prgi_auto":"2026-12-08T12:15:52.811Z","level":"INFO","message":"Admin workflow started","meta":{"jobId":"a5fd054f08615815","workflow":"signup","parameters":{"headed":false,"noDeps":true,"workers":1,"retries":0}}}
+{"prgi_auto":"2026-12-08T12:15:53.755Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"9ca88057-8f54-4eb2-aa8a-1ca4e35776ff","environment":"mou","command":"run","target":"signup","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T12:15:53.756Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T12:15:53.757Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T12:16:03.696Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-08T12:16:03.878Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-08T12:16:11.572Z","level":"ERROR","message":"[SIGNUP] Failure evidence saved","meta":{"testId":"TC_SIGNUP_003","artifact":"D:\\Prgi-autoflow-updated\\Prgi-autoflow\\test\\artifacts\\signup-registration\\TC_SIGNUP_003-failure.json"}}
+{"prgi_auto":"2026-12-08T12:16:11.573Z","level":"ERROR","message":"[SIGNUP] Registration workflow failed","meta":{"testId":"TC_SIGNUP_003","errorName":"Error"}}
+{"prgi_auto":"2026-12-08T12:16:21.130Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"signup","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:16:21.130Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:16:21.131Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"9ca88057-8f54-4eb2-aa8a-1ca4e35776ff","environment":"mou","target":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:16:21.173Z","level":"INFO","message":"Admin workflow finalized","meta":{"jobId":"a5fd054f08615815","workflow":"signup","status":"failed","exitCode":1,"reportFile":"artifacts\\admin-reports\\a5fd054f08615815.json"}}
+{"prgi_auto":"2026-12-08T12:16:44.419Z","level":"INFO","message":"Admin workflow started","meta":{"jobId":"6a90f2ec29b7df9f","workflow":"registration-part-a","parameters":{"headed":false,"noDeps":true,"workers":1,"retries":0}}}
+{"prgi_auto":"2026-12-08T12:16:45.272Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"a6c20b85-64cc-4bf4-92b7-b2fab4973a2b","environment":"mou","command":"run","target":"registration-part-a","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-08T12:16:45.276Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-a"],"executionOrder":["registration-part-a"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-08T12:16:45.277Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-a","spec":"src/modules/prgi/registration/part-a/specs/Registration-PartA.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-08T12:16:55.935Z","level":"INFO","message":"Authentication started"}
+{"prgi_auto":"2026-12-08T12:17:06.485Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-a","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:17:06.485Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-a","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:17:06.486Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"a6c20b85-64cc-4bf4-92b7-b2fab4973a2b","environment":"mou","target":"registration-part-a","exitCode":1}}
+{"prgi_auto":"2026-12-08T12:17:06.531Z","level":"INFO","message":"Admin workflow finalized","meta":{"jobId":"6a90f2ec29b7df9f","workflow":"registration-part-a","status":"failed","exitCode":1,"reportFile":"artifacts\\admin-reports\\6a90f2ec29b7df9f.json"}}
+{"prgi_auto":"2026-12-09T05:00:31.068Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"1433115d-7348-468a-99e3-3ebe74861872","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-09T05:00:31.071Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-09T05:00:31.072Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-09T05:01:32.165Z","level":"ERROR","message":"[LOGIN] Authentication failed","meta":{"errorName":"TimeoutError","url":"http://35.244.3.22/rni-uat/#/"}}
+{"prgi_auto":"2026-12-09T05:01:32.169Z","level":"ERROR","message":"Publisher Profile workflow failed","meta":{"currentUrl":"http://35.244.3.22/rni-uat/#/","error":"locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"}}
+{"prgi_auto":"2026-12-09T05:01:58.039Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"publisher-profile","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:01:58.041Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:01:58.042Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"1433115d-7348-468a-99e3-3ebe74861872","environment":"uat","target":"publisher-profile","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:02:29.069Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"cfd62f8a-467f-43fe-aca0-e75f9b7a7d38","environment":"uat","command":"run","target":"registration-part-a","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-09T05:02:29.071Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-a"],"executionOrder":["registration-part-a"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-09T05:02:29.072Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"registration-part-a","spec":"src/modules/prgi/registration/part-a/specs/Registration-PartA.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-09T05:02:39.808Z","level":"INFO","message":"Authentication started"}
+{"prgi_auto":"2026-12-09T05:02:48.713Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"registration-part-a","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:02:48.714Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"registration-part-a","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:02:48.714Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"cfd62f8a-467f-43fe-aca0-e75f9b7a7d38","environment":"uat","target":"registration-part-a","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:03:12.581Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"90be9f5e-5b9b-462b-9e32-bf1a3092853b","environment":"uat","command":"run","target":"registration-part-b","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-09T05:03:12.583Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["registration-part-b"],"executionOrder":["registration-part-b"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-09T05:03:12.585Z","level":"ERROR","message":"Part-B precondition failed","meta":{"message":"Part-A publisher handoff is missing: D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\invite-publisher-user.json","expectedPath":"D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\invite-publisher-user.json"}}
+{"prgi_auto":"2026-12-09T05:03:12.585Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"90be9f5e-5b9b-462b-9e32-bf1a3092853b","environment":"uat","target":"registration-part-b","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:04:21.190Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"04037ad1-c91e-49d4-b0cf-4c0b83a80563","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-09T05:04:21.193Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-09T05:04:21.195Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-09T05:04:33.997Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"1511448c-0726-4ae4-856c-f7403d70cc6e","environment":"uat","command":"run","target":"publisher-profile","kind":"workflow","workflowCount":1,"dependencyAware":false,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-09T05:04:34.026Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["publisher-profile"],"executionOrder":["publisher-profile"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-09T05:04:34.030Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"publisher-profile","spec":"src/modules/prgi/publisher-profile/specs/publisher-profile.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-09T05:13:34.115Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"a102d5c9-908b-4ffa-9a85-cd153e30527d","environment":"uat","command":"run","target":"signup","kind":"workflow","workflowCount":1,"dependencyAware":true,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-09T05:13:34.118Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-09T05:13:34.119Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-09T05:13:49.468Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-09T05:13:49.526Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-09T05:13:59.971Z","level":"ERROR","message":"[SIGNUP] Failure evidence saved","meta":{"testId":"TC_SIGNUP_003","artifact":"D:\\Prgi-autoflow-updated\\Prgi-autoflow\\test\\artifacts\\signup-registration\\TC_SIGNUP_003-failure.json"}}
+{"prgi_auto":"2026-12-09T05:13:59.972Z","level":"ERROR","message":"[SIGNUP] Registration workflow failed","meta":{"testId":"TC_SIGNUP_003","errorName":"Error"}}
+{"prgi_auto":"2026-12-09T05:14:16.050Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"signup","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:14:16.052Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:14:16.054Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"a102d5c9-908b-4ffa-9a85-cd153e30527d","environment":"uat","target":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:15:08.724Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"fac4dd9b-ecba-46a3-b6e5-fb4e26b24c76","environment":"uat","command":"run","target":"signup","kind":"workflow","workflowCount":1,"dependencyAware":true,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-09T05:15:08.728Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-09T05:15:08.729Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-09T05:15:19.353Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-09T05:15:19.464Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-09T05:15:49.644Z","level":"ERROR","message":"[SIGNUP] Failure evidence saved","meta":{"testId":"TC_SIGNUP_003","artifact":"D:\\Prgi-autoflow-updated\\Prgi-autoflow\\test\\artifacts\\signup-registration\\TC_SIGNUP_003-failure.json"}}
+{"prgi_auto":"2026-12-09T05:15:49.645Z","level":"ERROR","message":"[SIGNUP] Registration workflow failed","meta":{"testId":"TC_SIGNUP_003","errorName":"TimeoutError"}}
+{"prgi_auto":"2026-12-09T05:16:10.914Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"signup","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:16:10.915Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:16:10.916Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"fac4dd9b-ecba-46a3-b6e5-fb4e26b24c76","environment":"uat","target":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:16:58.316Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"67458f07-235f-4930-99cf-e7ee57efc669","environment":"uat","command":"run","target":"signup","kind":"workflow","workflowCount":1,"dependencyAware":true,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-09T05:16:58.319Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-09T05:16:58.320Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-09T05:17:09.795Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-09T05:17:09.959Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-09T05:17:27.365Z","level":"ERROR","message":"[SIGNUP] Failure evidence saved","meta":{"testId":"TC_SIGNUP_003","artifact":"D:\\Prgi-autoflow-updated\\Prgi-autoflow\\test\\artifacts\\signup-registration\\TC_SIGNUP_003-failure.json"}}
+{"prgi_auto":"2026-12-09T05:17:27.367Z","level":"ERROR","message":"[SIGNUP] Registration workflow failed","meta":{"testId":"TC_SIGNUP_003","errorName":"Error"}}
+{"prgi_auto":"2026-12-09T05:17:42.090Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"signup","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:17:42.091Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:17:42.092Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"67458f07-235f-4930-99cf-e7ee57efc669","environment":"uat","target":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:18:16.572Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"e19cd5d2-72fd-40b4-b371-8c842ebf120a","environment":"uat","command":"run","target":"signup","kind":"workflow","workflowCount":1,"dependencyAware":true,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-09T05:18:16.577Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-09T05:18:16.579Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-09T05:18:27.255Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-09T05:18:27.358Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-09T05:18:43.744Z","level":"ERROR","message":"[SIGNUP] Failure evidence saved","meta":{"testId":"TC_SIGNUP_003","artifact":"D:\\Prgi-autoflow-updated\\Prgi-autoflow\\test\\artifacts\\signup-registration\\TC_SIGNUP_003-failure.json"}}
+{"prgi_auto":"2026-12-09T05:18:43.746Z","level":"ERROR","message":"[SIGNUP] Registration workflow failed","meta":{"testId":"TC_SIGNUP_003","errorName":"Error"}}
+{"prgi_auto":"2026-12-09T05:19:00.998Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"signup","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:19:01.000Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:19:01.001Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"e19cd5d2-72fd-40b4-b371-8c842ebf120a","environment":"uat","target":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:19:16.282Z","level":"INFO","message":"Execution request accepted","meta":{"executionId":"e94b662c-9757-41bf-a488-0d4f21175099","environment":"uat","command":"run","target":"signup","kind":"workflow","workflowCount":1,"dependencyAware":true,"headed":true,"dryRun":false}}
+{"prgi_auto":"2026-12-09T05:19:16.285Z","level":"INFO","message":"Resolved workflow execution plan","meta":{"targets":["signup"],"executionOrder":["signup"],"dependencyMode":"standalone"}}
+{"prgi_auto":"2026-12-09T05:19:16.289Z","level":"INFO","message":"Starting Playwright workflow","meta":{"workflow":"signup","spec":"src/modules/prgi/signup/specs/signup.spec.ts","headed":true}}
+{"prgi_auto":"2026-12-09T05:19:29.512Z","level":"INFO","message":"[SIGNUP] Registration batch started","meta":{"total":1}}
+{"prgi_auto":"2026-12-09T05:19:29.775Z","level":"INFO","message":"[SIGNUP] Workflow started","meta":{"testId":"TC_SIGNUP_003","role":"Owner/Applicant - Owner of Newspapers and Periodicals"}}
+{"prgi_auto":"2026-12-09T05:19:48.403Z","level":"ERROR","message":"[SIGNUP] Failure evidence saved","meta":{"testId":"TC_SIGNUP_003","artifact":"D:\\Prgi-autoflow-updated\\Prgi-autoflow\\test\\artifacts\\signup-registration\\TC_SIGNUP_003-failure.json"}}
+{"prgi_auto":"2026-12-09T05:19:48.407Z","level":"ERROR","message":"[SIGNUP] Registration workflow failed","meta":{"testId":"TC_SIGNUP_003","errorName":"Error"}}
+{"prgi_auto":"2026-12-09T05:20:05.248Z","level":"INFO","message":"Workflow execution recorded","meta":{"workflow":"signup","status":"failed","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:20:05.249Z","level":"ERROR","message":"Workflow chain stopped after failure","meta":{"failedWorkflow":"signup","exitCode":1}}
+{"prgi_auto":"2026-12-09T05:20:05.251Z","level":"ERROR","message":"Execution failed","meta":{"executionId":"e94b662c-9757-41bf-a488-0d4f21175099","environment":"uat","target":"signup","exitCode":1}}

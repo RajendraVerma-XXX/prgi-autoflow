@@ -1,0 +1,24 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T10-24-16-944Z",
+  "startedAt": "2026-12-08T10:24:16.944Z",
+  "finishedAt": "2026-12-08T10:25:17.607Z",
+  "durationMs": 60663,
+  "status": "passed",
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Account Creation and Login Verification",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\signup\\specs\\signup.spec.ts",
+      "project": "signup",
+      "status": "passed",
+      "durationMs": 42652,
+      "errors": []
+    }
+  ]
+}

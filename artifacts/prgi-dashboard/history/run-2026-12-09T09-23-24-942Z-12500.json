@@ -1,0 +1,1200 @@
+{
+  "metadata": {
+    "runId": "2026-12-09T09-23-24-942Z-12500",
+    "projectName": "PRGI Automation",
+    "application": "RNI Portal",
+    "applicationVersion": "Not supplied",
+    "environment": "uat",
+    "branch": "Not supplied",
+    "commit": "Not supplied",
+    "pipeline": "Local / unspecified",
+    "runUrl": "Not supplied",
+    "build": "Local Execution",
+    "host": "UTL-LPT-4189",
+    "platform": "win32 10.0.19045",
+    "nodeVersion": "v18.20.8",
+    "playwrightVersion": "1.61.1",
+    "workers": 1,
+    "startedAt": "2026-12-09T09:23:31.679Z",
+    "endedAt": "2026-12-09T09:23:43.567Z",
+    "runnerStatus": "failed",
+    "discoveredTests": 1,
+    "projects": [
+      "ceasing-request"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "flaky": 0,
+    "timedOut": 0,
+    "passRate": 0,
+    "failureRate": 100,
+    "durationMs": 2057,
+    "averageDurationMs": 2057,
+    "medianDurationMs": 2057,
+    "slowestDurationMs": 2057,
+    "discovered": 1,
+    "notRun": 0
+  },
+  "qualityGate": {
+    "status": "REVIEW REQUIRED",
+    "failedOrTimedOut": 1,
+    "rule": "Review required when failed or timed-out tests exist"
+  },
+  "projectSummary": [
+    {
+      "name": "ceasing-request",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 2057,
+      "averageDurationMs": 2057,
+      "medianDurationMs": 2057,
+      "slowestDurationMs": 2057
+    }
+  ],
+  "moduleSummary": [
+    {
+      "module": "Periodical Ceasing",
+      "projects": [
+        "ceasing-request"
+      ],
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "durationMs": 2057,
+      "passRate": 0,
+      "failureRate": 100
+    }
+  ],
+  "achievements": {
+    "uniqueAutomatedTestsInThisRun": 1,
+    "workflowsRepresentedInThisRun": 1,
+    "projectsExecutedInThisRun": 1,
+    "testsWithStepData": 1,
+    "note": "Execution-derived indicators only. Total application coverage and reusable-component counts require an independently maintained inventory."
+  },
+  "failureCategories": {
+    "Authentication / Authorization": 1
+  },
+  "failures": [
+    {
+      "id": "c79e796b4be3a8365ae2-fb08e6ab8d7972dfbcca",
+      "title": "Periodical Ceasing - Submit Request",
+      "titlePath": [
+        "",
+        "ceasing-request",
+        "modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts",
+        "PRGI Periodical Ceasing workflow",
+        "Periodical Ceasing - Submit Request"
+      ],
+      "suite": "ceasing-request / modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts / PRGI Periodical Ceasing workflow",
+      "project": "ceasing-request",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 2057,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts",
+        "line": 6,
+        "column": 7
+      },
+      "error": "Error: Set PRGI_USERNAME and enroll its password in Windows Credential Manager before running the Periodical Ceasing test.",
+      "stack": "Error: Set PRGI_USERNAME and enroll its password in Windows Credential Manager before running the Periodical Ceasing test.\n    at loginForPeriodicalCeasing (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:1095:11)\n    at action (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:2424:11)\n    at ceasingStep (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:1367:11)\n    at periodicalCeasingWorkflow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:2423:3)\n    at run_Prgi_webapplication_ceasing_request_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\workflows\\Prgi_webapplication_ceasing_request.workflow.ts:19:9)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts:8:5",
+      "attachments": [
+        {
+          "name": "periodical-ceasing-failure-screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-failure-screenshot-fea637078b998699d00db5ce825b9708d5e196bf.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "periodical-ceasing-diagnostics",
+          "contentType": "text/plain",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-diagnostics-361ea60798405ac1ad06f402c2678d2f4337123d.txt",
+          "bodyBytes": null
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "periodical-ceasing-audit-log",
+          "contentType": "application/x-ndjson",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-audit-log-25392f9a331aa07417787eb48791752c060e898d.jsonl",
+          "bodyBytes": null
+        },
+        {
+          "name": "periodical-ceasing-report-metadata",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 1821
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "workflow",
+          "description": "PRGI Periodical Ceasing"
+        },
+        {
+          "type": "module",
+          "description": "Ceasing"
+        }
+      ],
+      "startedAt": "2026-12-09T09:23:33.201Z",
+      "endedAt": "2026-12-09T09:23:36.878Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 2057,
+          "error": "Error: Set PRGI_USERNAME and enroll its password in Windows Credential Manager before running the Periodical Ceasing test.",
+          "stack": "Error: Set PRGI_USERNAME and enroll its password in Windows Credential Manager before running the Periodical Ceasing test.\n    at loginForPeriodicalCeasing (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:1095:11)\n    at action (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:2424:11)\n    at ceasingStep (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:1367:11)\n    at periodicalCeasingWorkflow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:2423:3)\n    at run_Prgi_webapplication_ceasing_request_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\workflows\\Prgi_webapplication_ceasing_request.workflow.ts:19:9)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts:8:5",
+          "attachments": [
+            {
+              "name": "periodical-ceasing-failure-screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-failure-screenshot-fea637078b998699d00db5ce825b9708d5e196bf.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "periodical-ceasing-diagnostics",
+              "contentType": "text/plain",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-diagnostics-361ea60798405ac1ad06f402c2678d2f4337123d.txt",
+              "bodyBytes": null
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "periodical-ceasing-audit-log",
+              "contentType": "application/x-ndjson",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-audit-log-25392f9a331aa07417787eb48791752c060e898d.jsonl",
+              "bodyBytes": null
+            },
+            {
+              "name": "periodical-ceasing-report-metadata",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 1821
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-09T09:23:33.201Z",
+          "endedAt": "2026-12-09T09:23:36.878Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 1600,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 1089,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 1083,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 91,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 73,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 381,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 376,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 4,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 527,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\automation\\human-pacing.ts",
+            "line": 30,
+            "column": 16,
+            "function": "humanPause"
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 92,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts",
+            "line": 134,
+            "column": 6,
+            "function": "captureFailure"
+          }
+        },
+        {
+          "title": "Attach \"periodical-ceasing-failure-screenshot\"",
+          "category": "test.attach",
+          "durationMs": 3,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts",
+            "line": 142,
+            "column": 8,
+            "function": "captureFailure"
+          }
+        },
+        {
+          "title": "Evaluate locator('body')",
+          "category": "pw:api",
+          "durationMs": 53,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts",
+            "line": 162,
+            "column": 6,
+            "function": "captureFailure"
+          }
+        },
+        {
+          "title": "Attach \"periodical-ceasing-diagnostics\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts",
+            "line": 220,
+            "column": 6,
+            "function": "captureFailure"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 381,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / afterEach hook",
+          "category": "hook",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts",
+            "line": 11,
+            "column": 8
+          }
+        },
+        {
+          "title": "After Hooks / afterEach hook / Attach \"periodical-ceasing-audit-log\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\workflows\\Prgi_webapplication_ceasing_request.workflow.ts",
+            "line": 36,
+            "column": 22,
+            "function": "run_Prgi_webapplication_ceasing_request_afterEach_1"
+          }
+        },
+        {
+          "title": "After Hooks / afterEach hook / Attach \"periodical-ceasing-report-metadata\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\workflows\\Prgi_webapplication_ceasing_request.workflow.ts",
+            "line": 63,
+            "column": 16,
+            "function": "run_Prgi_webapplication_ceasing_request_afterEach_1"
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 255,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 192,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 302,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 291,
+          "error": "",
+          "location": null
+        }
+      ],
+      "category": "Authentication / Authorization"
+    }
+  ],
+  "flakyTests": [],
+  "slowestTests": [
+    {
+      "id": "c79e796b4be3a8365ae2-fb08e6ab8d7972dfbcca",
+      "title": "Periodical Ceasing - Submit Request",
+      "titlePath": [
+        "",
+        "ceasing-request",
+        "modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts",
+        "PRGI Periodical Ceasing workflow",
+        "Periodical Ceasing - Submit Request"
+      ],
+      "suite": "ceasing-request / modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts / PRGI Periodical Ceasing workflow",
+      "project": "ceasing-request",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 2057,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts",
+        "line": 6,
+        "column": 7
+      },
+      "error": "Error: Set PRGI_USERNAME and enroll its password in Windows Credential Manager before running the Periodical Ceasing test.",
+      "stack": "Error: Set PRGI_USERNAME and enroll its password in Windows Credential Manager before running the Periodical Ceasing test.\n    at loginForPeriodicalCeasing (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:1095:11)\n    at action (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:2424:11)\n    at ceasingStep (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:1367:11)\n    at periodicalCeasingWorkflow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:2423:3)\n    at run_Prgi_webapplication_ceasing_request_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\workflows\\Prgi_webapplication_ceasing_request.workflow.ts:19:9)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts:8:5",
+      "attachments": [
+        {
+          "name": "periodical-ceasing-failure-screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-failure-screenshot-fea637078b998699d00db5ce825b9708d5e196bf.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "periodical-ceasing-diagnostics",
+          "contentType": "text/plain",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-diagnostics-361ea60798405ac1ad06f402c2678d2f4337123d.txt",
+          "bodyBytes": null
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "periodical-ceasing-audit-log",
+          "contentType": "application/x-ndjson",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-audit-log-25392f9a331aa07417787eb48791752c060e898d.jsonl",
+          "bodyBytes": null
+        },
+        {
+          "name": "periodical-ceasing-report-metadata",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 1821
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "workflow",
+          "description": "PRGI Periodical Ceasing"
+        },
+        {
+          "type": "module",
+          "description": "Ceasing"
+        }
+      ],
+      "startedAt": "2026-12-09T09:23:33.201Z",
+      "endedAt": "2026-12-09T09:23:36.878Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 2057,
+          "error": "Error: Set PRGI_USERNAME and enroll its password in Windows Credential Manager before running the Periodical Ceasing test.",
+          "stack": "Error: Set PRGI_USERNAME and enroll its password in Windows Credential Manager before running the Periodical Ceasing test.\n    at loginForPeriodicalCeasing (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:1095:11)\n    at action (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:2424:11)\n    at ceasingStep (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:1367:11)\n    at periodicalCeasingWorkflow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:2423:3)\n    at run_Prgi_webapplication_ceasing_request_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\workflows\\Prgi_webapplication_ceasing_request.workflow.ts:19:9)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts:8:5",
+          "attachments": [
+            {
+              "name": "periodical-ceasing-failure-screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-failure-screenshot-fea637078b998699d00db5ce825b9708d5e196bf.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "periodical-ceasing-diagnostics",
+              "contentType": "text/plain",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-diagnostics-361ea60798405ac1ad06f402c2678d2f4337123d.txt",
+              "bodyBytes": null
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "periodical-ceasing-audit-log",
+              "contentType": "application/x-ndjson",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-audit-log-25392f9a331aa07417787eb48791752c060e898d.jsonl",
+              "bodyBytes": null
+            },
+            {
+              "name": "periodical-ceasing-report-metadata",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 1821
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-09T09:23:33.201Z",
+          "endedAt": "2026-12-09T09:23:36.878Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 1600,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 1089,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 1083,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 91,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 73,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 381,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 376,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 4,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 527,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\automation\\human-pacing.ts",
+            "line": 30,
+            "column": 16,
+            "function": "humanPause"
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 92,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts",
+            "line": 134,
+            "column": 6,
+            "function": "captureFailure"
+          }
+        },
+        {
+          "title": "Attach \"periodical-ceasing-failure-screenshot\"",
+          "category": "test.attach",
+          "durationMs": 3,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts",
+            "line": 142,
+            "column": 8,
+            "function": "captureFailure"
+          }
+        },
+        {
+          "title": "Evaluate locator('body')",
+          "category": "pw:api",
+          "durationMs": 53,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts",
+            "line": 162,
+            "column": 6,
+            "function": "captureFailure"
+          }
+        },
+        {
+          "title": "Attach \"periodical-ceasing-diagnostics\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts",
+            "line": 220,
+            "column": 6,
+            "function": "captureFailure"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 381,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / afterEach hook",
+          "category": "hook",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts",
+            "line": 11,
+            "column": 8
+          }
+        },
+        {
+          "title": "After Hooks / afterEach hook / Attach \"periodical-ceasing-audit-log\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\workflows\\Prgi_webapplication_ceasing_request.workflow.ts",
+            "line": 36,
+            "column": 22,
+            "function": "run_Prgi_webapplication_ceasing_request_afterEach_1"
+          }
+        },
+        {
+          "title": "After Hooks / afterEach hook / Attach \"periodical-ceasing-report-metadata\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\workflows\\Prgi_webapplication_ceasing_request.workflow.ts",
+            "line": 63,
+            "column": 16,
+            "function": "run_Prgi_webapplication_ceasing_request_afterEach_1"
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 255,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 192,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 302,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 291,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ],
+  "retryCount": 0,
+  "previousRun": {
+    "runId": "2026-12-09T09-15-57-868Z-14572",
+    "endedAt": "2026-12-09T09:16:15.469Z",
+    "summary": {
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 2003,
+      "averageDurationMs": 2003,
+      "medianDurationMs": 2003,
+      "slowestDurationMs": 2003,
+      "discovered": 1,
+      "notRun": 0
+    }
+  },
+  "tests": [
+    {
+      "id": "c79e796b4be3a8365ae2-fb08e6ab8d7972dfbcca",
+      "title": "Periodical Ceasing - Submit Request",
+      "titlePath": [
+        "",
+        "ceasing-request",
+        "modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts",
+        "PRGI Periodical Ceasing workflow",
+        "Periodical Ceasing - Submit Request"
+      ],
+      "suite": "ceasing-request / modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts / PRGI Periodical Ceasing workflow",
+      "project": "ceasing-request",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 2057,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts",
+        "line": 6,
+        "column": 7
+      },
+      "error": "Error: Set PRGI_USERNAME and enroll its password in Windows Credential Manager before running the Periodical Ceasing test.",
+      "stack": "Error: Set PRGI_USERNAME and enroll its password in Windows Credential Manager before running the Periodical Ceasing test.\n    at loginForPeriodicalCeasing (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:1095:11)\n    at action (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:2424:11)\n    at ceasingStep (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:1367:11)\n    at periodicalCeasingWorkflow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:2423:3)\n    at run_Prgi_webapplication_ceasing_request_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\workflows\\Prgi_webapplication_ceasing_request.workflow.ts:19:9)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts:8:5",
+      "attachments": [
+        {
+          "name": "periodical-ceasing-failure-screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-failure-screenshot-fea637078b998699d00db5ce825b9708d5e196bf.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "periodical-ceasing-diagnostics",
+          "contentType": "text/plain",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-diagnostics-361ea60798405ac1ad06f402c2678d2f4337123d.txt",
+          "bodyBytes": null
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "periodical-ceasing-audit-log",
+          "contentType": "application/x-ndjson",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-audit-log-25392f9a331aa07417787eb48791752c060e898d.jsonl",
+          "bodyBytes": null
+        },
+        {
+          "name": "periodical-ceasing-report-metadata",
+          "contentType": "application/json",
+          "path": null,
+          "bodyBytes": 1821
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "workflow",
+          "description": "PRGI Periodical Ceasing"
+        },
+        {
+          "type": "module",
+          "description": "Ceasing"
+        }
+      ],
+      "startedAt": "2026-12-09T09:23:33.201Z",
+      "endedAt": "2026-12-09T09:23:36.878Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 2057,
+          "error": "Error: Set PRGI_USERNAME and enroll its password in Windows Credential Manager before running the Periodical Ceasing test.",
+          "stack": "Error: Set PRGI_USERNAME and enroll its password in Windows Credential Manager before running the Periodical Ceasing test.\n    at loginForPeriodicalCeasing (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:1095:11)\n    at action (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:2424:11)\n    at ceasingStep (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:1367:11)\n    at periodicalCeasingWorkflow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts:2423:3)\n    at run_Prgi_webapplication_ceasing_request_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\workflows\\Prgi_webapplication_ceasing_request.workflow.ts:19:9)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts:8:5",
+          "attachments": [
+            {
+              "name": "periodical-ceasing-failure-screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-failure-screenshot-fea637078b998699d00db5ce825b9708d5e196bf.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "periodical-ceasing-diagnostics",
+              "contentType": "text/plain",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-diagnostics-361ea60798405ac1ad06f402c2678d2f4337123d.txt",
+              "bodyBytes": null
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "periodical-ceasing-audit-log",
+              "contentType": "application/x-ndjson",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\attachments\\periodical-ceasing-audit-log-25392f9a331aa07417787eb48791752c060e898d.jsonl",
+              "bodyBytes": null
+            },
+            {
+              "name": "periodical-ceasing-report-metadata",
+              "contentType": "application/json",
+              "path": null,
+              "bodyBytes": 1821
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-ceasing-specs-5db22-al-Ceasing---Submit-Request-ceasing-request\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-09T09:23:33.201Z",
+          "endedAt": "2026-12-09T09:23:36.878Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 1600,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 1089,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 1083,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 91,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 73,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 381,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 376,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 4,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 527,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\automation\\human-pacing.ts",
+            "line": 30,
+            "column": 16,
+            "function": "humanPause"
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 92,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts",
+            "line": 134,
+            "column": 6,
+            "function": "captureFailure"
+          }
+        },
+        {
+          "title": "Attach \"periodical-ceasing-failure-screenshot\"",
+          "category": "test.attach",
+          "durationMs": 3,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts",
+            "line": 142,
+            "column": 8,
+            "function": "captureFailure"
+          }
+        },
+        {
+          "title": "Evaluate locator('body')",
+          "category": "pw:api",
+          "durationMs": 53,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts",
+            "line": 162,
+            "column": 6,
+            "function": "captureFailure"
+          }
+        },
+        {
+          "title": "Attach \"periodical-ceasing-diagnostics\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\processes\\Prgi.webapplication.ceasing.request.process.ts",
+            "line": 220,
+            "column": 6,
+            "function": "captureFailure"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 381,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / afterEach hook",
+          "category": "hook",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts",
+            "line": 11,
+            "column": 8
+          }
+        },
+        {
+          "title": "After Hooks / afterEach hook / Attach \"periodical-ceasing-audit-log\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\workflows\\Prgi_webapplication_ceasing_request.workflow.ts",
+            "line": 36,
+            "column": 22,
+            "function": "run_Prgi_webapplication_ceasing_request_afterEach_1"
+          }
+        },
+        {
+          "title": "After Hooks / afterEach hook / Attach \"periodical-ceasing-report-metadata\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\workflows\\Prgi_webapplication_ceasing_request.workflow.ts",
+            "line": 63,
+            "column": 16,
+            "function": "run_Prgi_webapplication_ceasing_request_afterEach_1"
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 255,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 192,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 302,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 291,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ]
+}

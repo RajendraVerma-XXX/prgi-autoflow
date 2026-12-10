@@ -1,0 +1,10 @@
+export { HelpDeskModule } from "./module";
+export { HelpDeskPage } from "./pages";
+export { suiteSpecs } from "./suite";
+export * as processes from "./processes";
+export * as pages from "./pages";
+export * as components from "./components";
+export * as models from "./models";
+export * as selectors from "./selectors";
+export * as workflows from "./workflows";
+export * as grievance from "./grievance";

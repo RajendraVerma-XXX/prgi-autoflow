@@ -1,0 +1,10 @@
+{
+  "workflow": "new-edition-printer",
+  "status": "failed",
+  "startedAt": "2026-12-10T05:25:26.707Z",
+  "finishedAt": "2026-12-10T05:25:43.365Z",
+  "durationMs": 16658,
+  "message": "Workflow exited with code 1",
+  "exitCode": 1,
+  "environment": "uat"
+}

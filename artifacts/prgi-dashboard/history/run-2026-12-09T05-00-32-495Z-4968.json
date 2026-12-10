@@ -1,0 +1,1608 @@
+{
+  "metadata": {
+    "runId": "2026-12-09T05-00-32-495Z-4968",
+    "projectName": "PRGI Automation",
+    "application": "RNI Portal",
+    "applicationVersion": "Not supplied",
+    "environment": "uat",
+    "branch": "Not supplied",
+    "commit": "Not supplied",
+    "pipeline": "Local / unspecified",
+    "runUrl": "Not supplied",
+    "build": "Local Execution",
+    "host": "UTL-LPT-4189",
+    "platform": "win32 10.0.19045",
+    "nodeVersion": "v18.20.8",
+    "playwrightVersion": "1.61.1",
+    "workers": 1,
+    "startedAt": "2026-12-09T05:00:41.991Z",
+    "endedAt": "2026-12-09T05:01:53.965Z",
+    "runnerStatus": "failed",
+    "discoveredTests": 1,
+    "projects": [
+      "publisher-profile"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "flaky": 0,
+    "timedOut": 0,
+    "passRate": 0,
+    "failureRate": 100,
+    "durationMs": 54701,
+    "averageDurationMs": 54701,
+    "medianDurationMs": 54701,
+    "slowestDurationMs": 54701,
+    "discovered": 1,
+    "notRun": 0
+  },
+  "qualityGate": {
+    "status": "REVIEW REQUIRED",
+    "failedOrTimedOut": 1,
+    "rule": "Review required when failed or timed-out tests exist"
+  },
+  "projectSummary": [
+    {
+      "name": "publisher-profile",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 54701,
+      "averageDurationMs": 54701,
+      "medianDurationMs": 54701,
+      "slowestDurationMs": 54701
+    }
+  ],
+  "moduleSummary": [
+    {
+      "module": "Publisher Profile",
+      "projects": [
+        "publisher-profile"
+      ],
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "durationMs": 54701,
+      "passRate": 0,
+      "failureRate": 100
+    }
+  ],
+  "achievements": {
+    "uniqueAutomatedTestsInThisRun": 1,
+    "workflowsRepresentedInThisRun": 1,
+    "projectsExecutedInThisRun": 1,
+    "testsWithStepData": 1,
+    "note": "Execution-derived indicators only. Total application coverage and reusable-component counts require an independently maintained inventory."
+  },
+  "failureCategories": {
+    "Authentication / Authorization": 1
+  },
+  "failures": [
+    {
+      "id": "64a52999f3183aaa71ff-e79dfcabc24048bea5e8",
+      "title": "Complete Publisher Profile",
+      "titlePath": [
+        "",
+        "publisher-profile",
+        "modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+        "Publisher Profile Automation",
+        "Complete Publisher Profile"
+      ],
+      "suite": "publisher-profile / modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts / Publisher Profile Automation",
+      "project": "publisher-profile",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 54701,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+        "line": 7,
+        "column": 13
+      },
+      "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "stack": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at loginWithSavedCredential (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts:1532:27)\n    at ensureOwnerApplicantSession (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:62:3)\n    at run_publisher_profile_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:87:5)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts:12:5",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-09T05:00:43.940Z",
+      "endedAt": "2026-12-09T05:01:43.661Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 54701,
+          "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+          "stack": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at loginWithSavedCredential (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts:1532:27)\n    at ensureOwnerApplicantSession (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:62:3)\n    at run_publisher_profile_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:87:5)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts:12:5",
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-09T05:00:43.940Z",
+          "endedAt": "2026-12-09T05:01:43.661Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 2635,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 1377,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 1365,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 73,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 54,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 1120,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 1115,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Query count locator('.p-dialog:visible, .mat-mdc-dialog-container:visible, .mat-dialog-container:visible, [role=\"dialog\"]:visible')",
+          "category": "pw:api",
+          "durationMs": 59,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 13,
+            "column": 31,
+            "function": "closeLoginBlockingDialogs"
+          }
+        },
+        {
+          "title": "Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 12830,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 39,
+            "column": 16,
+            "function": "ensureOwnerApplicantSession"
+          }
+        },
+        {
+          "title": "Query count locator('.p-dialog:visible, .mat-mdc-dialog-container:visible, .mat-dialog-container:visible, [role=\"dialog\"]:visible')",
+          "category": "pw:api",
+          "durationMs": 47,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 13,
+            "column": 31,
+            "function": "closeLoginBlockingDialogs"
+          }
+        },
+        {
+          "title": "Wait for load state \"domcontentloaded\"",
+          "category": "pw:api",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 472,
+            "column": 16,
+            "function": "waitForStableUI"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 509,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 473,
+            "column": 16,
+            "function": "waitForStableUI"
+          }
+        },
+        {
+          "title": "Query count locator('[role=\"dialog\"], mat-dialog-container, .modal.show, .modal[aria-modal=\"true\"]')",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1402,
+            "column": 33,
+            "function": "dismissBlockingLoginDialog"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible')",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1279,
+            "column": 39,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('input[type=\"password\"], [formcontrolname=\"password\" i], [name=\"password\" i], [name*=\"password\" i], [autocomplete=\"current-password\"], input[placeholder*=\"password\" i], input[aria-label*=\"password\" i], [data-placeholder*=\"password\" i]')",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1298,
+            "column": 53,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 555,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1324,
+            "column": 20,
+            "function": "findActiveLoginForm"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible')",
+          "category": "pw:api",
+          "durationMs": 83,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1279,
+            "column": 39,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('input[type=\"password\"], [formcontrolname=\"password\" i], [name=\"password\" i], [name*=\"password\" i], [autocomplete=\"current-password\"], input[placeholder*=\"password\" i], input[aria-label*=\"password\" i], [data-placeholder*=\"password\" i]')",
+          "category": "pw:api",
+          "durationMs": 65,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1284,
+            "column": 51,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('[formcontrolname=\"email\"]')",
+          "category": "pw:api",
+          "durationMs": 19,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1254,
+            "column": 40,
+            "function": "findVisibleInput"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('[formcontrolname=\"username\"]')",
+          "category": "pw:api",
+          "durationMs": 12,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1254,
+            "column": 40,
+            "function": "findVisibleInput"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1279,
+            "column": 39,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('input[type=\"password\"], [formcontrolname=\"password\" i], [name=\"password\" i], [name*=\"password\" i], [autocomplete=\"current-password\"], input[placeholder*=\"password\" i], input[aria-label*=\"password\" i], [data-placeholder*=\"password\" i]')",
+          "category": "pw:api",
+          "durationMs": 27,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1284,
+            "column": 51,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('[formcontrolname=\"password\"]')",
+          "category": "pw:api",
+          "durationMs": 26,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1254,
+            "column": 40,
+            "function": "findVisibleInput"
+          }
+        },
+        {
+          "title": "Fill \"rni.Owner.1796726978859@gmail.com\" locator('body').locator('form:visible').first().locator('[formcontrolname=\"username\"]').first()",
+          "category": "pw:api",
+          "durationMs": 259,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1513,
+            "column": 26,
+            "function": "loginWithSavedCredential"
+          }
+        },
+        {
+          "title": "Fill \"Rni@12345\" locator('body').locator('form:visible').first().locator('[formcontrolname=\"password\"]').first()",
+          "category": "pw:api",
+          "durationMs": 205,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1514,
+            "column": 29,
+            "function": "loginWithSavedCredential"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible')",
+          "category": "pw:api",
+          "durationMs": 23,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1279,
+            "column": 39,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('input[type=\"password\"], [formcontrolname=\"password\" i], [name=\"password\" i], [name*=\"password\" i], [autocomplete=\"current-password\"], input[placeholder*=\"password\" i], input[aria-label*=\"password\" i], [data-placeholder*=\"password\" i]')",
+          "category": "pw:api",
+          "durationMs": 17,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1284,
+            "column": 51,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button')",
+          "category": "pw:api",
+          "durationMs": 15,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1381,
+            "column": 36,
+            "function": "findLoginButton"
+          }
+        },
+        {
+          "title": "Wait for selector locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()",
+          "category": "pw:api",
+          "durationMs": 19,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1526,
+            "column": 27,
+            "function": "loginWithSavedCredential"
+          }
+        },
+        {
+          "title": "Click locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()",
+          "category": "pw:api",
+          "durationMs": 30028,
+          "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1532,
+            "column": 27,
+            "function": "loginWithSavedCredential"
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 225,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 97,
+            "column": 16,
+            "function": "run_publisher_profile_1"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 7768,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 7632,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 167,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 314,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 301,
+          "error": "",
+          "location": null
+        }
+      ],
+      "category": "Authentication / Authorization"
+    }
+  ],
+  "flakyTests": [],
+  "slowestTests": [
+    {
+      "id": "64a52999f3183aaa71ff-e79dfcabc24048bea5e8",
+      "title": "Complete Publisher Profile",
+      "titlePath": [
+        "",
+        "publisher-profile",
+        "modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+        "Publisher Profile Automation",
+        "Complete Publisher Profile"
+      ],
+      "suite": "publisher-profile / modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts / Publisher Profile Automation",
+      "project": "publisher-profile",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 54701,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+        "line": 7,
+        "column": 13
+      },
+      "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "stack": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at loginWithSavedCredential (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts:1532:27)\n    at ensureOwnerApplicantSession (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:62:3)\n    at run_publisher_profile_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:87:5)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts:12:5",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-09T05:00:43.940Z",
+      "endedAt": "2026-12-09T05:01:43.661Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 54701,
+          "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+          "stack": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at loginWithSavedCredential (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts:1532:27)\n    at ensureOwnerApplicantSession (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:62:3)\n    at run_publisher_profile_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:87:5)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts:12:5",
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-09T05:00:43.940Z",
+          "endedAt": "2026-12-09T05:01:43.661Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 2635,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 1377,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 1365,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 73,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 54,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 1120,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 1115,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Query count locator('.p-dialog:visible, .mat-mdc-dialog-container:visible, .mat-dialog-container:visible, [role=\"dialog\"]:visible')",
+          "category": "pw:api",
+          "durationMs": 59,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 13,
+            "column": 31,
+            "function": "closeLoginBlockingDialogs"
+          }
+        },
+        {
+          "title": "Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 12830,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 39,
+            "column": 16,
+            "function": "ensureOwnerApplicantSession"
+          }
+        },
+        {
+          "title": "Query count locator('.p-dialog:visible, .mat-mdc-dialog-container:visible, .mat-dialog-container:visible, [role=\"dialog\"]:visible')",
+          "category": "pw:api",
+          "durationMs": 47,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 13,
+            "column": 31,
+            "function": "closeLoginBlockingDialogs"
+          }
+        },
+        {
+          "title": "Wait for load state \"domcontentloaded\"",
+          "category": "pw:api",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 472,
+            "column": 16,
+            "function": "waitForStableUI"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 509,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 473,
+            "column": 16,
+            "function": "waitForStableUI"
+          }
+        },
+        {
+          "title": "Query count locator('[role=\"dialog\"], mat-dialog-container, .modal.show, .modal[aria-modal=\"true\"]')",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1402,
+            "column": 33,
+            "function": "dismissBlockingLoginDialog"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible')",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1279,
+            "column": 39,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('input[type=\"password\"], [formcontrolname=\"password\" i], [name=\"password\" i], [name*=\"password\" i], [autocomplete=\"current-password\"], input[placeholder*=\"password\" i], input[aria-label*=\"password\" i], [data-placeholder*=\"password\" i]')",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1298,
+            "column": 53,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 555,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1324,
+            "column": 20,
+            "function": "findActiveLoginForm"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible')",
+          "category": "pw:api",
+          "durationMs": 83,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1279,
+            "column": 39,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('input[type=\"password\"], [formcontrolname=\"password\" i], [name=\"password\" i], [name*=\"password\" i], [autocomplete=\"current-password\"], input[placeholder*=\"password\" i], input[aria-label*=\"password\" i], [data-placeholder*=\"password\" i]')",
+          "category": "pw:api",
+          "durationMs": 65,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1284,
+            "column": 51,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('[formcontrolname=\"email\"]')",
+          "category": "pw:api",
+          "durationMs": 19,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1254,
+            "column": 40,
+            "function": "findVisibleInput"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('[formcontrolname=\"username\"]')",
+          "category": "pw:api",
+          "durationMs": 12,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1254,
+            "column": 40,
+            "function": "findVisibleInput"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1279,
+            "column": 39,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('input[type=\"password\"], [formcontrolname=\"password\" i], [name=\"password\" i], [name*=\"password\" i], [autocomplete=\"current-password\"], input[placeholder*=\"password\" i], input[aria-label*=\"password\" i], [data-placeholder*=\"password\" i]')",
+          "category": "pw:api",
+          "durationMs": 27,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1284,
+            "column": 51,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('[formcontrolname=\"password\"]')",
+          "category": "pw:api",
+          "durationMs": 26,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1254,
+            "column": 40,
+            "function": "findVisibleInput"
+          }
+        },
+        {
+          "title": "Fill \"rni.Owner.1796726978859@gmail.com\" locator('body').locator('form:visible').first().locator('[formcontrolname=\"username\"]').first()",
+          "category": "pw:api",
+          "durationMs": 259,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1513,
+            "column": 26,
+            "function": "loginWithSavedCredential"
+          }
+        },
+        {
+          "title": "Fill \"Rni@12345\" locator('body').locator('form:visible').first().locator('[formcontrolname=\"password\"]').first()",
+          "category": "pw:api",
+          "durationMs": 205,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1514,
+            "column": 29,
+            "function": "loginWithSavedCredential"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible')",
+          "category": "pw:api",
+          "durationMs": 23,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1279,
+            "column": 39,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('input[type=\"password\"], [formcontrolname=\"password\" i], [name=\"password\" i], [name*=\"password\" i], [autocomplete=\"current-password\"], input[placeholder*=\"password\" i], input[aria-label*=\"password\" i], [data-placeholder*=\"password\" i]')",
+          "category": "pw:api",
+          "durationMs": 17,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1284,
+            "column": 51,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button')",
+          "category": "pw:api",
+          "durationMs": 15,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1381,
+            "column": 36,
+            "function": "findLoginButton"
+          }
+        },
+        {
+          "title": "Wait for selector locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()",
+          "category": "pw:api",
+          "durationMs": 19,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1526,
+            "column": 27,
+            "function": "loginWithSavedCredential"
+          }
+        },
+        {
+          "title": "Click locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()",
+          "category": "pw:api",
+          "durationMs": 30028,
+          "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1532,
+            "column": 27,
+            "function": "loginWithSavedCredential"
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 225,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 97,
+            "column": 16,
+            "function": "run_publisher_profile_1"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 7768,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 7632,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 167,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 314,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 301,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ],
+  "retryCount": 0,
+  "previousRun": {
+    "runId": "2026-12-08T12-16-46-358Z-8464",
+    "endedAt": "2026-12-08T12:17:04.980Z",
+    "summary": {
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 1408,
+      "averageDurationMs": 1408,
+      "medianDurationMs": 1408,
+      "slowestDurationMs": 1408,
+      "discovered": 1,
+      "notRun": 0
+    }
+  },
+  "tests": [
+    {
+      "id": "64a52999f3183aaa71ff-e79dfcabc24048bea5e8",
+      "title": "Complete Publisher Profile",
+      "titlePath": [
+        "",
+        "publisher-profile",
+        "modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+        "Publisher Profile Automation",
+        "Complete Publisher Profile"
+      ],
+      "suite": "publisher-profile / modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts / Publisher Profile Automation",
+      "project": "publisher-profile",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 54701,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+        "line": 7,
+        "column": 13
+      },
+      "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "stack": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at loginWithSavedCredential (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts:1532:27)\n    at ensureOwnerApplicantSession (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:62:3)\n    at run_publisher_profile_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:87:5)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts:12:5",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-09T05:00:43.940Z",
+      "endedAt": "2026-12-09T05:01:43.661Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 54701,
+          "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+          "stack": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at loginWithSavedCredential (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts:1532:27)\n    at ensureOwnerApplicantSession (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:62:3)\n    at run_publisher_profile_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:87:5)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts:12:5",
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-09T05:00:43.940Z",
+          "endedAt": "2026-12-09T05:01:43.661Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 2635,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 1377,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 1365,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 73,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 54,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 1120,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 1115,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Query count locator('.p-dialog:visible, .mat-mdc-dialog-container:visible, .mat-dialog-container:visible, [role=\"dialog\"]:visible')",
+          "category": "pw:api",
+          "durationMs": 59,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 13,
+            "column": 31,
+            "function": "closeLoginBlockingDialogs"
+          }
+        },
+        {
+          "title": "Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 12830,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 39,
+            "column": 16,
+            "function": "ensureOwnerApplicantSession"
+          }
+        },
+        {
+          "title": "Query count locator('.p-dialog:visible, .mat-mdc-dialog-container:visible, .mat-dialog-container:visible, [role=\"dialog\"]:visible')",
+          "category": "pw:api",
+          "durationMs": 47,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 13,
+            "column": 31,
+            "function": "closeLoginBlockingDialogs"
+          }
+        },
+        {
+          "title": "Wait for load state \"domcontentloaded\"",
+          "category": "pw:api",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 472,
+            "column": 16,
+            "function": "waitForStableUI"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 509,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 473,
+            "column": 16,
+            "function": "waitForStableUI"
+          }
+        },
+        {
+          "title": "Query count locator('[role=\"dialog\"], mat-dialog-container, .modal.show, .modal[aria-modal=\"true\"]')",
+          "category": "pw:api",
+          "durationMs": 8,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1402,
+            "column": 33,
+            "function": "dismissBlockingLoginDialog"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible')",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1279,
+            "column": 39,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('input[type=\"password\"], [formcontrolname=\"password\" i], [name=\"password\" i], [name*=\"password\" i], [autocomplete=\"current-password\"], input[placeholder*=\"password\" i], input[aria-label*=\"password\" i], [data-placeholder*=\"password\" i]')",
+          "category": "pw:api",
+          "durationMs": 7,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1298,
+            "column": 53,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 555,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1324,
+            "column": 20,
+            "function": "findActiveLoginForm"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible')",
+          "category": "pw:api",
+          "durationMs": 83,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1279,
+            "column": 39,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('input[type=\"password\"], [formcontrolname=\"password\" i], [name=\"password\" i], [name*=\"password\" i], [autocomplete=\"current-password\"], input[placeholder*=\"password\" i], input[aria-label*=\"password\" i], [data-placeholder*=\"password\" i]')",
+          "category": "pw:api",
+          "durationMs": 65,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1284,
+            "column": 51,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('[formcontrolname=\"email\"]')",
+          "category": "pw:api",
+          "durationMs": 19,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1254,
+            "column": 40,
+            "function": "findVisibleInput"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('[formcontrolname=\"username\"]')",
+          "category": "pw:api",
+          "durationMs": 12,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1254,
+            "column": 40,
+            "function": "findVisibleInput"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1279,
+            "column": 39,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('input[type=\"password\"], [formcontrolname=\"password\" i], [name=\"password\" i], [name*=\"password\" i], [autocomplete=\"current-password\"], input[placeholder*=\"password\" i], input[aria-label*=\"password\" i], [data-placeholder*=\"password\" i]')",
+          "category": "pw:api",
+          "durationMs": 27,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1284,
+            "column": 51,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('[formcontrolname=\"password\"]')",
+          "category": "pw:api",
+          "durationMs": 26,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1254,
+            "column": 40,
+            "function": "findVisibleInput"
+          }
+        },
+        {
+          "title": "Fill \"rni.Owner.1796726978859@gmail.com\" locator('body').locator('form:visible').first().locator('[formcontrolname=\"username\"]').first()",
+          "category": "pw:api",
+          "durationMs": 259,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1513,
+            "column": 26,
+            "function": "loginWithSavedCredential"
+          }
+        },
+        {
+          "title": "Fill \"Rni@12345\" locator('body').locator('form:visible').first().locator('[formcontrolname=\"password\"]').first()",
+          "category": "pw:api",
+          "durationMs": 205,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1514,
+            "column": 29,
+            "function": "loginWithSavedCredential"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible')",
+          "category": "pw:api",
+          "durationMs": 23,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1279,
+            "column": 39,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('input[type=\"password\"], [formcontrolname=\"password\" i], [name=\"password\" i], [name*=\"password\" i], [autocomplete=\"current-password\"], input[placeholder*=\"password\" i], input[aria-label*=\"password\" i], [data-placeholder*=\"password\" i]')",
+          "category": "pw:api",
+          "durationMs": 17,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1284,
+            "column": 51,
+            "function": "findInScope"
+          }
+        },
+        {
+          "title": "Query count locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button')",
+          "category": "pw:api",
+          "durationMs": 15,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1381,
+            "column": 36,
+            "function": "findLoginButton"
+          }
+        },
+        {
+          "title": "Wait for selector locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()",
+          "category": "pw:api",
+          "durationMs": 19,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1526,
+            "column": 27,
+            "function": "loginWithSavedCredential"
+          }
+        },
+        {
+          "title": "Click locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()",
+          "category": "pw:api",
+          "durationMs": 30028,
+          "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('body').locator('form:visible').first().locator('button[type=\"submit\"], input[type=\"submit\"], button.mat-mdc-raised-button, button.mat-raised-button, button').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" color=\"secondary\" mat-raised-button=\"\" _ngcontent-ng-c3797497577=\"\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" class=\"mdc-button mat-mdc-button-base login-button w-100 btn btn-success mdc-button--raised mat-mdc-raised-button mat-secondary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div _ngcontent-ng-c784867901=\"\" class=\"overlay ng-star-inserted\">…</div> from <app-loader _nghost-ng-c784867901=\"\">…</app-loader> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts",
+            "line": 1532,
+            "column": 27,
+            "function": "loginWithSavedCredential"
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 225,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 97,
+            "column": 16,
+            "function": "run_publisher_profile_1"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 7768,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 7632,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 167,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 314,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 301,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ]
+}

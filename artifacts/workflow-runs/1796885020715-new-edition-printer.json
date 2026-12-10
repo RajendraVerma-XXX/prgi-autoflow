@@ -1,0 +1,9 @@
+{
+  "workflow": "new-edition-printer",
+  "status": "passed",
+  "startedAt": "2026-12-10T06:40:33.505Z",
+  "finishedAt": "2026-12-10T06:43:40.715Z",
+  "durationMs": 187210,
+  "exitCode": 0,
+  "environment": "uat"
+}

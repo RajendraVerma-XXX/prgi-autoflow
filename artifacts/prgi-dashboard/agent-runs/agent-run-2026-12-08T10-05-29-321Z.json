@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T10-05-29-321Z",
+  "startedAt": "2026-12-08T10:05:29.321Z",
+  "finishedAt": "2026-12-08T10:05:43.742Z",
+  "durationMs": 14421,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Registration Part-B Auto-Fill",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+      "project": "registration-part-b",
+      "status": "failed",
+      "durationMs": 1077,
+      "errors": [
+        "Error: [REGISTRATION PART-B] Failed during 'dependency-validation': Part-A successfully records the invited publisher identity (rajendra.verma.gg@yopmail.com), but it does not create or store that publisher's password. Part-B cannot log in until the invited publisher account has been activated and its actual password has been saved in Windows Credential Manager for this exact email. Vault lookup: Credentials are not enrolled in Windows Credential Manager for rajendra.verma.gg@yopmail.com (invitedPublisher, uat)."
+      ]
+    }
+  ]
+}

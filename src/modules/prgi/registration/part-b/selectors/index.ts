@@ -1,0 +1,18 @@
+export const SELECTORS = Object.freeze({
+  S0001: ".cdk-overlay-pane",
+  S0002: "mat-option",
+  S0003: "input[type=\"file\"]",
+  S0004: "xpath=..",
+  S0005: "mat-select",
+  S0006: "xpath=ancestor::mat-form-field",
+  S0007: "mat-datepicker-toggle",
+  S0008: "input",
+  S0009: "button",
+  S0010: "mat-calendar, .mat-calendar",
+  S0011: "button.mat-calendar-body-cell:not(.mat-calendar-body-disabled)",
+  S0012: "mat-form-field",
+  S0013: "button:has-text('Submit'), button.mdc-button",
+  S0014: "span.mdc-button__label",
+  S0015: "button[type='submit'], button:has-text('Submit')",
+  S0016: "button:has-text('Confirm and Submit'), button.mdc-button",
+} as const);

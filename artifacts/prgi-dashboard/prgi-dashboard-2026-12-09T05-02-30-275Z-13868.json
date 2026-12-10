@@ -1,0 +1,1068 @@
+{
+  "metadata": {
+    "runId": "2026-12-09T05-02-30-275Z-13868",
+    "projectName": "PRGI Automation",
+    "application": "RNI Portal",
+    "applicationVersion": "Not supplied",
+    "environment": "uat",
+    "branch": "Not supplied",
+    "commit": "Not supplied",
+    "pipeline": "Local / unspecified",
+    "runUrl": "Not supplied",
+    "build": "Local Execution",
+    "host": "UTL-LPT-4189",
+    "platform": "win32 10.0.19045",
+    "nodeVersion": "v18.20.8",
+    "playwrightVersion": "1.61.1",
+    "workers": 1,
+    "startedAt": "2026-12-09T05:02:37.062Z",
+    "endedAt": "2026-12-09T05:02:46.987Z",
+    "runnerStatus": "failed",
+    "discoveredTests": 1,
+    "projects": [
+      "registration-part-a"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "flaky": 0,
+    "timedOut": 0,
+    "passRate": 0,
+    "failureRate": 100,
+    "durationMs": 1247,
+    "averageDurationMs": 1247,
+    "medianDurationMs": 1247,
+    "slowestDurationMs": 1247,
+    "discovered": 1,
+    "notRun": 0
+  },
+  "qualityGate": {
+    "status": "REVIEW REQUIRED",
+    "failedOrTimedOut": 1,
+    "rule": "Review required when failed or timed-out tests exist"
+  },
+  "projectSummary": [
+    {
+      "name": "registration-part-a",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 1247,
+      "averageDurationMs": 1247,
+      "medianDurationMs": 1247,
+      "slowestDurationMs": 1247
+    }
+  ],
+  "moduleSummary": [
+    {
+      "module": "Registration Part A",
+      "projects": [
+        "registration-part-a"
+      ],
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "durationMs": 1247,
+      "passRate": 0,
+      "failureRate": 100
+    }
+  ],
+  "achievements": {
+    "uniqueAutomatedTestsInThisRun": 1,
+    "workflowsRepresentedInThisRun": 1,
+    "projectsExecutedInThisRun": 1,
+    "testsWithStepData": 1,
+    "note": "Execution-derived indicators only. Total application coverage and reusable-component counts require an independently maintained inventory."
+  },
+  "failureCategories": {
+    "Unclassified — review required": 1
+  },
+  "failures": [
+    {
+      "id": "c9f6e0687a5a755db8b2-4a6bd38308b258751ca9",
+      "title": "End-to-End Publication Title Verification Pipeline",
+      "titlePath": [
+        "",
+        "registration-part-a",
+        "modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+        "RNI Registration Part-A",
+        "End-to-End Publication Title Verification Pipeline"
+      ],
+      "suite": "registration-part-a / modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts / RNI Registration Part-A",
+      "project": "registration-part-a",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 1247,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+        "line": 15,
+        "column": 7
+      },
+      "error": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.",
+      "stack": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.\n    at requireOwnerProfileCompleted (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\workflows\\owner-profile-state.ts:45:11)\n    at run_Registration_PartA_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Registration_PartA.workflow.ts:20:57)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:56:11\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:55:9",
+      "attachments": [
+        {
+          "name": "registration-part-a-error.txt",
+          "contentType": "text/plain",
+          "path": null,
+          "bodyBytes": 2437
+        },
+        {
+          "name": "registration-part-a-failure.png",
+          "contentType": "image/png",
+          "path": null,
+          "bodyBytes": 4027
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "RNI Registration Part-A",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Publication Title Verification Pipeline",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-mode",
+          "description": "End-to-End",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-id",
+          "description": "c9f6e0687a5a755db8b2-4a6bd38308b258751ca9"
+        },
+        {
+          "type": "workflow-status",
+          "description": "Failed"
+        },
+        {
+          "type": "workflow-error",
+          "description": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first."
+        }
+      ],
+      "startedAt": "2026-12-09T05:02:38.796Z",
+      "endedAt": "2026-12-09T05:02:40.815Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 1247,
+          "error": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.",
+          "stack": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.\n    at requireOwnerProfileCompleted (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\workflows\\owner-profile-state.ts:45:11)\n    at run_Registration_PartA_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Registration_PartA.workflow.ts:20:57)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:56:11\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:55:9",
+          "attachments": [
+            {
+              "name": "registration-part-a-error.txt",
+              "contentType": "text/plain",
+              "path": null,
+              "bodyBytes": 2437
+            },
+            {
+              "name": "registration-part-a-failure.png",
+              "contentType": "image/png",
+              "path": null,
+              "bodyBytes": 4027
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-09T05:02:38.796Z",
+          "endedAt": "2026-12-09T05:02:40.815Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 956,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 376,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 370,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 63,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 34,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 472,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 467,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 6,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Execute Publication Title Verification Pipeline",
+          "category": "test.step",
+          "durationMs": 115,
+          "error": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 55,
+            "column": 9
+          }
+        },
+        {
+          "title": "Attach \"registration-part-a-error.txt\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 87,
+            "column": 24
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 138,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 98,
+            "column": 12
+          }
+        },
+        {
+          "title": "Attach \"registration-part-a-failure.png\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 105,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 442,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 342,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 254,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 245,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 238,
+          "error": "",
+          "location": null
+        }
+      ],
+      "category": "Unclassified — review required"
+    }
+  ],
+  "flakyTests": [],
+  "slowestTests": [
+    {
+      "id": "c9f6e0687a5a755db8b2-4a6bd38308b258751ca9",
+      "title": "End-to-End Publication Title Verification Pipeline",
+      "titlePath": [
+        "",
+        "registration-part-a",
+        "modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+        "RNI Registration Part-A",
+        "End-to-End Publication Title Verification Pipeline"
+      ],
+      "suite": "registration-part-a / modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts / RNI Registration Part-A",
+      "project": "registration-part-a",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 1247,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+        "line": 15,
+        "column": 7
+      },
+      "error": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.",
+      "stack": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.\n    at requireOwnerProfileCompleted (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\workflows\\owner-profile-state.ts:45:11)\n    at run_Registration_PartA_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Registration_PartA.workflow.ts:20:57)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:56:11\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:55:9",
+      "attachments": [
+        {
+          "name": "registration-part-a-error.txt",
+          "contentType": "text/plain",
+          "path": null,
+          "bodyBytes": 2437
+        },
+        {
+          "name": "registration-part-a-failure.png",
+          "contentType": "image/png",
+          "path": null,
+          "bodyBytes": 4027
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "RNI Registration Part-A",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Publication Title Verification Pipeline",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-mode",
+          "description": "End-to-End",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-id",
+          "description": "c9f6e0687a5a755db8b2-4a6bd38308b258751ca9"
+        },
+        {
+          "type": "workflow-status",
+          "description": "Failed"
+        },
+        {
+          "type": "workflow-error",
+          "description": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first."
+        }
+      ],
+      "startedAt": "2026-12-09T05:02:38.796Z",
+      "endedAt": "2026-12-09T05:02:40.815Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 1247,
+          "error": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.",
+          "stack": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.\n    at requireOwnerProfileCompleted (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\workflows\\owner-profile-state.ts:45:11)\n    at run_Registration_PartA_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Registration_PartA.workflow.ts:20:57)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:56:11\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:55:9",
+          "attachments": [
+            {
+              "name": "registration-part-a-error.txt",
+              "contentType": "text/plain",
+              "path": null,
+              "bodyBytes": 2437
+            },
+            {
+              "name": "registration-part-a-failure.png",
+              "contentType": "image/png",
+              "path": null,
+              "bodyBytes": 4027
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-09T05:02:38.796Z",
+          "endedAt": "2026-12-09T05:02:40.815Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 956,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 376,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 370,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 63,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 34,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 472,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 467,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 6,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Execute Publication Title Verification Pipeline",
+          "category": "test.step",
+          "durationMs": 115,
+          "error": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 55,
+            "column": 9
+          }
+        },
+        {
+          "title": "Attach \"registration-part-a-error.txt\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 87,
+            "column": 24
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 138,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 98,
+            "column": 12
+          }
+        },
+        {
+          "title": "Attach \"registration-part-a-failure.png\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 105,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 442,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 342,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 254,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 245,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 238,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ],
+  "retryCount": 0,
+  "previousRun": {
+    "runId": "2026-12-09T05-00-32-495Z-4968",
+    "endedAt": "2026-12-09T05:01:53.965Z",
+    "summary": {
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 54701,
+      "averageDurationMs": 54701,
+      "medianDurationMs": 54701,
+      "slowestDurationMs": 54701,
+      "discovered": 1,
+      "notRun": 0
+    }
+  },
+  "tests": [
+    {
+      "id": "c9f6e0687a5a755db8b2-4a6bd38308b258751ca9",
+      "title": "End-to-End Publication Title Verification Pipeline",
+      "titlePath": [
+        "",
+        "registration-part-a",
+        "modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+        "RNI Registration Part-A",
+        "End-to-End Publication Title Verification Pipeline"
+      ],
+      "suite": "registration-part-a / modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts / RNI Registration Part-A",
+      "project": "registration-part-a",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 1247,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+        "line": 15,
+        "column": 7
+      },
+      "error": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.",
+      "stack": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.\n    at requireOwnerProfileCompleted (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\workflows\\owner-profile-state.ts:45:11)\n    at run_Registration_PartA_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Registration_PartA.workflow.ts:20:57)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:56:11\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:55:9",
+      "attachments": [
+        {
+          "name": "registration-part-a-error.txt",
+          "contentType": "text/plain",
+          "path": null,
+          "bodyBytes": 2437
+        },
+        {
+          "name": "registration-part-a-failure.png",
+          "contentType": "image/png",
+          "path": null,
+          "bodyBytes": 4027
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "RNI Registration Part-A",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Publication Title Verification Pipeline",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-mode",
+          "description": "End-to-End",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-id",
+          "description": "c9f6e0687a5a755db8b2-4a6bd38308b258751ca9"
+        },
+        {
+          "type": "workflow-status",
+          "description": "Failed"
+        },
+        {
+          "type": "workflow-error",
+          "description": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first."
+        }
+      ],
+      "startedAt": "2026-12-09T05:02:38.796Z",
+      "endedAt": "2026-12-09T05:02:40.815Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 1247,
+          "error": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.",
+          "stack": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.\n    at requireOwnerProfileCompleted (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\workflows\\owner-profile-state.ts:45:11)\n    at run_Registration_PartA_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\workflows\\Registration_PartA.workflow.ts:20:57)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:56:11\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:55:9",
+          "attachments": [
+            {
+              "name": "registration-part-a-error.txt",
+              "contentType": "text/plain",
+              "path": null,
+              "bodyBytes": 2437
+            },
+            {
+              "name": "registration-part-a-failure.png",
+              "contentType": "image/png",
+              "path": null,
+              "bodyBytes": 4027
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-09T05:02:38.796Z",
+          "endedAt": "2026-12-09T05:02:40.815Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 956,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 376,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 370,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 63,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 34,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 472,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 467,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 6,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Execute Publication Title Verification Pipeline",
+          "category": "test.step",
+          "durationMs": 115,
+          "error": "Error: [REGISTRATION PART-A] Owner profile completion belongs to a different Signup account. Complete the profile for the latest Owner/Applicant account first.",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 55,
+            "column": 9
+          }
+        },
+        {
+          "title": "Attach \"registration-part-a-error.txt\"",
+          "category": "test.attach",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 87,
+            "column": 24
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 138,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 98,
+            "column": 12
+          }
+        },
+        {
+          "title": "Attach \"registration-part-a-failure.png\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 105,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 442,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 342,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 254,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 245,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 238,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ]
+}

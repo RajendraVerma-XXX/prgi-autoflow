@@ -1,0 +1,10 @@
+{
+  "workflow": "registration-part-a",
+  "status": "failed",
+  "startedAt": "2026-12-08T10:25:34.716Z",
+  "finishedAt": "2026-12-08T10:25:51.790Z",
+  "durationMs": 17074,
+  "message": "Workflow exited with code 1",
+  "exitCode": 1,
+  "environment": "uat"
+}

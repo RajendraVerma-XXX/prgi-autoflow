@@ -1,0 +1,780 @@
+{
+  "metadata": {
+    "runId": "2026-12-08T08-49-17-072Z-19548",
+    "projectName": "PRGI Automation",
+    "application": "RNI Portal",
+    "applicationVersion": "Not supplied",
+    "environment": "uat",
+    "branch": "Not supplied",
+    "commit": "Not supplied",
+    "pipeline": "Local / unspecified",
+    "runUrl": "Not supplied",
+    "build": "Local Execution",
+    "host": "UTL-LPT-4189",
+    "platform": "win32 10.0.19045",
+    "nodeVersion": "v18.20.8",
+    "playwrightVersion": "1.61.1",
+    "workers": 1,
+    "startedAt": "2026-12-08T08:49:23.596Z",
+    "endedAt": "2026-12-08T08:49:35.455Z",
+    "runnerStatus": "failed",
+    "discoveredTests": 1,
+    "projects": [
+      "publisher-profile"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "flaky": 0,
+    "timedOut": 0,
+    "passRate": 0,
+    "failureRate": 100,
+    "durationMs": 1930,
+    "averageDurationMs": 1930,
+    "medianDurationMs": 1930,
+    "slowestDurationMs": 1930,
+    "discovered": 1,
+    "notRun": 0
+  },
+  "qualityGate": {
+    "status": "REVIEW REQUIRED",
+    "failedOrTimedOut": 1,
+    "rule": "Review required when failed or timed-out tests exist"
+  },
+  "projectSummary": [
+    {
+      "name": "publisher-profile",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 1930,
+      "averageDurationMs": 1930,
+      "medianDurationMs": 1930,
+      "slowestDurationMs": 1930
+    }
+  ],
+  "moduleSummary": [
+    {
+      "module": "Publisher Profile",
+      "projects": [
+        "publisher-profile"
+      ],
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "durationMs": 1930,
+      "passRate": 0,
+      "failureRate": 100
+    }
+  ],
+  "achievements": {
+    "uniqueAutomatedTestsInThisRun": 1,
+    "workflowsRepresentedInThisRun": 1,
+    "projectsExecutedInThisRun": 1,
+    "testsWithStepData": 1,
+    "note": "Execution-derived indicators only. Total application coverage and reusable-component counts require an independently maintained inventory."
+  },
+  "failureCategories": {
+    "Unclassified — review required": 1
+  },
+  "failures": [
+    {
+      "id": "64a52999f3183aaa71ff-e79dfcabc24048bea5e8",
+      "title": "Complete Publisher Profile",
+      "titlePath": [
+        "",
+        "publisher-profile",
+        "modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+        "Publisher Profile Automation",
+        "Complete Publisher Profile"
+      ],
+      "suite": "publisher-profile / modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts / Publisher Profile Automation",
+      "project": "publisher-profile",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 1930,
+      "retry": 0,
+      "location": {
+        "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+        "line": 7,
+        "column": 13
+      },
+      "error": "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment.",
+      "stack": "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment.\n    at getLatestSuccessfulOwnerApplicantRegistration (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts:1464:15)\n    at ensureOwnerApplicantSession (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:26:75)\n    at run_publisher_profile_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:67:11)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts:12:34",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-08T08:49:25.125Z",
+      "endedAt": "2026-12-08T08:49:29.544Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 1930,
+          "error": "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment.",
+          "stack": "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment.\n    at getLatestSuccessfulOwnerApplicantRegistration (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts:1464:15)\n    at ensureOwnerApplicantSession (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:26:75)\n    at run_publisher_profile_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:67:11)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts:12:34",
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T08:49:25.125Z",
+          "endedAt": "2026-12-08T08:49:29.544Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 3508,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 2037,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 2032,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 109,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 96,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 1333,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 1329,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 111,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 77,
+            "column": 16,
+            "function": "run_publisher_profile_1"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 364,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 250,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 174,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 300,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 290,
+          "error": "",
+          "location": null
+        }
+      ],
+      "category": "Unclassified — review required"
+    }
+  ],
+  "flakyTests": [],
+  "slowestTests": [
+    {
+      "id": "64a52999f3183aaa71ff-e79dfcabc24048bea5e8",
+      "title": "Complete Publisher Profile",
+      "titlePath": [
+        "",
+        "publisher-profile",
+        "modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+        "Publisher Profile Automation",
+        "Complete Publisher Profile"
+      ],
+      "suite": "publisher-profile / modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts / Publisher Profile Automation",
+      "project": "publisher-profile",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 1930,
+      "retry": 0,
+      "location": {
+        "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+        "line": 7,
+        "column": 13
+      },
+      "error": "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment.",
+      "stack": "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment.\n    at getLatestSuccessfulOwnerApplicantRegistration (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts:1464:15)\n    at ensureOwnerApplicantSession (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:26:75)\n    at run_publisher_profile_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:67:11)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts:12:34",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-08T08:49:25.125Z",
+      "endedAt": "2026-12-08T08:49:29.544Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 1930,
+          "error": "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment.",
+          "stack": "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment.\n    at getLatestSuccessfulOwnerApplicantRegistration (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts:1464:15)\n    at ensureOwnerApplicantSession (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:26:75)\n    at run_publisher_profile_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:67:11)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts:12:34",
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T08:49:25.125Z",
+          "endedAt": "2026-12-08T08:49:29.544Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 3508,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 2037,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 2032,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 109,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 96,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 1333,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 1329,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 111,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 77,
+            "column": 16,
+            "function": "run_publisher_profile_1"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 364,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 250,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 174,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 300,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 290,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ],
+  "retryCount": 0,
+  "previousRun": {
+    "runId": "2026-12-08T08-44-34-211Z-448",
+    "endedAt": "2026-12-08T08:44:49.641Z",
+    "summary": {
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 1141,
+      "averageDurationMs": 1141,
+      "medianDurationMs": 1141,
+      "slowestDurationMs": 1141,
+      "discovered": 1,
+      "notRun": 0
+    }
+  },
+  "tests": [
+    {
+      "id": "64a52999f3183aaa71ff-e79dfcabc24048bea5e8",
+      "title": "Complete Publisher Profile",
+      "titlePath": [
+        "",
+        "publisher-profile",
+        "modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+        "Publisher Profile Automation",
+        "Complete Publisher Profile"
+      ],
+      "suite": "publisher-profile / modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts / Publisher Profile Automation",
+      "project": "publisher-profile",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 1930,
+      "retry": 0,
+      "location": {
+        "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+        "line": 7,
+        "column": 13
+      },
+      "error": "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment.",
+      "stack": "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment.\n    at getLatestSuccessfulOwnerApplicantRegistration (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts:1464:15)\n    at ensureOwnerApplicantSession (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:26:75)\n    at run_publisher_profile_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:67:11)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts:12:34",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-08T08:49:25.125Z",
+      "endedAt": "2026-12-08T08:49:29.544Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 1930,
+          "error": "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment.",
+          "stack": "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment.\n    at getLatestSuccessfulOwnerApplicantRegistration (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\signup\\processes\\Prgi.webapplication.signup.process.ts:1464:15)\n    at ensureOwnerApplicantSession (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:26:75)\n    at run_publisher_profile_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts:67:11)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts:12:34",
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-publisher-pro-c0eb7--Complete-Publisher-Profile-publisher-profile\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T08:49:25.125Z",
+          "endedAt": "2026-12-08T08:49:29.544Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 3508,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 2037,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 2032,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 109,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 96,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 1333,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 1329,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 111,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\workflows\\publisher_profile.workflow.ts",
+            "line": 77,
+            "column": 16,
+            "function": "run_publisher_profile_1"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 364,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 250,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 174,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 300,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 290,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ]
+}

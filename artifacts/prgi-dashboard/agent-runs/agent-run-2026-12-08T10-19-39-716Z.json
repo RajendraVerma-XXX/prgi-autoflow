@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T10-19-39-716Z",
+  "startedAt": "2026-12-08T10:19:39.716Z",
+  "finishedAt": "2026-12-08T10:20:46.511Z",
+  "durationMs": 66795,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Registration Part-B Auto-Fill",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+      "project": "registration-part-b",
+      "status": "failed",
+      "durationMs": 47291,
+      "errors": [
+        "Error: [REGISTRATION PART-B] Failed during 'registration-list': locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('mat-icon[ptooltip=\"Register\"],mat-icon:has-text(\"edit_note\")').first() to be visible\u001b[22m\n"
+      ]
+    }
+  ]
+}

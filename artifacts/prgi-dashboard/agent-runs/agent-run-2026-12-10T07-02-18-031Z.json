@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-10T07-02-18-031Z",
+  "startedAt": "2026-12-10T07:02:18.031Z",
+  "finishedAt": "2026-12-10T07:04:49.958Z",
+  "durationMs": 151927,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Login → New Edition → Part-A → verified completion → Part-B",
+      "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+      "project": "new-edition",
+      "status": "failed",
+      "durationMs": 100447,
+      "errors": [
+        "Error: [TIMEOUT] authenticated post-login application state after 60000ms"
+      ]
+    }
+  ]
+}

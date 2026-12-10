@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T09-08-15-280Z",
+  "startedAt": "2026-12-08T09:08:15.280Z",
+  "finishedAt": "2026-12-08T09:09:23.148Z",
+  "durationMs": 67868,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Complete Publisher Profile",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+      "project": "publisher-profile",
+      "status": "failed",
+      "durationMs": 45415,
+      "errors": [
+        "Error: [ADDRESS] Address proof checkbox could not be enabled."
+      ]
+    }
+  ]
+}

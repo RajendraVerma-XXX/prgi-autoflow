@@ -1,0 +1,8 @@
+{
+  "runId": "20261210071011111-7292",
+  "testCaseId": "PRGI-NE-REG-A-B-001",
+  "status": "FAILED",
+  "finishedAt": "2026-12-10T07:10:31.223Z",
+  "error": "[VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.",
+  "auditFile": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\qms\\system-audit.jsonl"
+}

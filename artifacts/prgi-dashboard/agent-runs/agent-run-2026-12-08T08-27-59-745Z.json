@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T08-27-59-745Z",
+  "startedAt": "2026-12-08T08:27:59.745Z",
+  "finishedAt": "2026-12-08T08:28:20.301Z",
+  "durationMs": 20556,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Complete Publisher Profile",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+      "project": "publisher-profile",
+      "status": "failed",
+      "durationMs": 1096,
+      "errors": [
+        "Error: A successfully registered and authenticated Signup Owner/Applicant account is required for UAT. Run Signup once in this environment."
+      ]
+    }
+  ]
+}

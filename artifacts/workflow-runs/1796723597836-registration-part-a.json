@@ -1,0 +1,9 @@
+{
+  "workflow": "registration-part-a",
+  "status": "passed",
+  "startedAt": "2026-12-08T09:49:19.352Z",
+  "finishedAt": "2026-12-08T09:53:17.836Z",
+  "durationMs": 238484,
+  "exitCode": 0,
+  "environment": "uat"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T10-39-08-993Z",
+  "startedAt": "2026-12-08T10:39:08.993Z",
+  "finishedAt": "2026-12-08T10:43:20.107Z",
+  "durationMs": 251114,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Registration Part-B Auto-Fill",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-b\\specs\\Registration-PartB.spec.ts",
+      "project": "registration-part-b",
+      "status": "timedOut",
+      "durationMs": 199609,
+      "errors": [
+        "\u001b[31mTest timeout of 180000ms exceeded.\u001b[39m",
+        "Error: [REGISTRATION PART-B] Failed during 'submission-verification': Registration submission could not be verified. No recognized success confirmation was detected."
+      ]
+    }
+  ]
+}

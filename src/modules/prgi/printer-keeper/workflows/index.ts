@@ -1,0 +1,3 @@
+export * as Prgi_webapplication_printerkeeper_submit_workflow from "./Prgi_webapplication_printerkeeper_submit.workflow";
+export * as Prgi_webapplication_printerkeeperpublisher_submit_workflow from "./Prgi_webapplication_printerkeeperpublisher_submit.workflow";
+export * as Prgi_webapplication_printerkeeperpublisher_submit_dm_approval_workflow from "./Prgi_webapplication_printerkeeperpublisher_submit_dm_approval.workflow";

@@ -1,0 +1,1 @@
+export { CheckboxAutomation } from "./checkbox";

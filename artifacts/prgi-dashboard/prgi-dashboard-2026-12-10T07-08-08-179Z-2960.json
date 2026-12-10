@@ -1,0 +1,2112 @@
+{
+  "metadata": {
+    "runId": "2026-12-10T07-08-08-179Z-2960",
+    "projectName": "PRGI Automation",
+    "application": "RNI Portal",
+    "applicationVersion": "Not supplied",
+    "environment": "uat",
+    "branch": "Not supplied",
+    "commit": "Not supplied",
+    "pipeline": "Local / unspecified",
+    "runUrl": "Not supplied",
+    "build": "Local Execution",
+    "host": "UTL-LPT-4189",
+    "platform": "win32 10.0.19045",
+    "nodeVersion": "v18.20.8",
+    "playwrightVersion": "1.61.1",
+    "workers": 1,
+    "startedAt": "2026-12-10T07:08:16.155Z",
+    "endedAt": "2026-12-10T07:08:49.867Z",
+    "runnerStatus": "failed",
+    "discoveredTests": 1,
+    "projects": [
+      "new-edition"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "flaky": 0,
+    "timedOut": 0,
+    "passRate": 0,
+    "failureRate": 100,
+    "durationMs": 20580,
+    "averageDurationMs": 20580,
+    "medianDurationMs": 20580,
+    "slowestDurationMs": 20580,
+    "discovered": 1,
+    "notRun": 0
+  },
+  "qualityGate": {
+    "status": "REVIEW REQUIRED",
+    "failedOrTimedOut": 1,
+    "rule": "Review required when failed or timed-out tests exist"
+  },
+  "projectSummary": [
+    {
+      "name": "new-edition",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 20580,
+      "averageDurationMs": 20580,
+      "medianDurationMs": 20580,
+      "slowestDurationMs": 20580
+    }
+  ],
+  "moduleSummary": [
+    {
+      "module": "New Edition",
+      "projects": [
+        "new-edition"
+      ],
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "durationMs": 20580,
+      "passRate": 0,
+      "failureRate": 100
+    }
+  ],
+  "achievements": {
+    "uniqueAutomatedTestsInThisRun": 1,
+    "workflowsRepresentedInThisRun": 1,
+    "projectsExecutedInThisRun": 1,
+    "testsWithStepData": 1,
+    "note": "Execution-derived indicators only. Total application coverage and reusable-component counts require an independently maintained inventory."
+  },
+  "failureCategories": {
+    "Authentication / Authorization": 1
+  },
+  "failures": [
+    {
+      "id": "4ced580968f8537f05a4-7815fc0e2327ba72cafb",
+      "title": "Login → New Edition → Part-A → verified completion → Part-B",
+      "titlePath": [
+        "",
+        "new-edition",
+        "modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+        "Owner - New Edition → Registration Part-A → Part-B",
+        "Login → New Edition → Part-A → verified completion → Part-B"
+      ],
+      "suite": "new-edition / modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts / Owner - New Edition → Registration Part-A → Part-B",
+      "project": "new-edition",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 20580,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+        "line": 7,
+        "column": 13
+      },
+      "error": "Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.",
+      "stack": "Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.\n    at clickLastTitleVerificationView (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:1857:15)\n    at completeNewEditionApprovalFlow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:2272:33)\n    at withAudit (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:130:24)\n    at run_Prgi_webapplication_new_edition_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\workflows\\Prgi_webapplication_new_edition.workflow.ts:20:23)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts:12:5",
+      "attachments": [
+        {
+          "name": "failure-screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\attachments\\failure-screenshot-d8d43aaff0383ef0e243d5a9eccf4a8c56311447.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-10T07:08:17.689Z",
+      "endedAt": "2026-12-10T07:08:41.423Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 20580,
+          "error": "Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.",
+          "stack": "Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.\n    at clickLastTitleVerificationView (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:1857:15)\n    at completeNewEditionApprovalFlow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:2272:33)\n    at withAudit (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:130:24)\n    at run_Prgi_webapplication_new_edition_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\workflows\\Prgi_webapplication_new_edition.workflow.ts:20:23)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts:12:5",
+          "attachments": [
+            {
+              "name": "failure-screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\attachments\\failure-screenshot-d8d43aaff0383ef0e243d5a9eccf4a8c56311447.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-10T07:08:17.689Z",
+          "endedAt": "2026-12-10T07:08:41.423Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 822,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 313,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 304,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 81,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 63,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 395,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 391,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 1576,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 456,
+            "column": 16,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 1116,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 461,
+            "column": 16,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Close\")')",
+          "category": "pw:api",
+          "durationMs": 61,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Click locator('button:has-text(\"Close\")').first()",
+          "category": "pw:api",
+          "durationMs": 107,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 361,
+            "column": 32,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 310,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 365,
+            "column": 32,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"OK\")')",
+          "category": "pw:api",
+          "durationMs": 14,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Ok\")')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Got it\")')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button[aria-label=\"Close\"]')",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('.mat-dialog-container button')",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('.modal-dialog button')",
+          "category": "pw:api",
+          "durationMs": 12,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Expect \"toBeVisible\" locator('input[formcontrolname=\"username\"],input[formcontrolname=\"email\"],input[type=\"email\"],input[name=\"username\"]').first()",
+          "category": "expect",
+          "durationMs": 23,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 481,
+            "column": 28,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Expect \"toBeVisible\" locator('input[formcontrolname=\"password\"],input[type=\"password\"],input[name=\"password\"]').first()",
+          "category": "expect",
+          "durationMs": 21,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 485,
+            "column": 28,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Fill \"puran.bist@hindustantimes.com\" locator('input[formcontrolname=\"username\"],input[formcontrolname=\"email\"],input[type=\"email\"],input[name=\"username\"]').first()",
+          "category": "pw:api",
+          "durationMs": 39,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 489,
+            "column": 20,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Fill \"Rni@12345\" locator('input[formcontrolname=\"password\"],input[type=\"password\"],input[name=\"password\"]').first()",
+          "category": "pw:api",
+          "durationMs": 58,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 490,
+            "column": 20,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Click locator('#mat-input-2,input[formcontrolname=\"captcha\"],input[placeholder*=\"Captcha\" i],input[name*=\"captcha\" i],input[id*=\"captcha\" i]').first()",
+          "category": "pw:api",
+          "durationMs": 87,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 516,
+            "column": 23,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 1521,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 595,
+            "column": 16,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Close\")')",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"OK\")')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Ok\")')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Got it\")')",
+          "category": "pw:api",
+          "durationMs": 12,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button[aria-label=\"Close\"]')",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('.mat-dialog-container button')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('.modal-dialog button')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Expect \"toBeVisible\" locator('div[data-i18n=\"Analytics\"]').filter({ hasText: 'New Registration PART – A (To be filled by Owner)' }).first()",
+          "category": "expect",
+          "durationMs": 15,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 622,
+            "column": 10,
+            "function": "openTitleVerificationList"
+          }
+        },
+        {
+          "title": "Scroll into view locator('div[data-i18n=\"Analytics\"]').filter({ hasText: 'New Registration PART – A (To be filled by Owner)' }).first()",
+          "category": "pw:api",
+          "durationMs": 82,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 630,
+            "column": 32,
+            "function": "openTitleVerificationList"
+          }
+        },
+        {
+          "title": "Click locator('div[data-i18n=\"Analytics\"]').filter({ hasText: 'New Registration PART – A (To be filled by Owner)' }).first()",
+          "category": "pw:api",
+          "durationMs": 82,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 632,
+            "column": 32,
+            "function": "openTitleVerificationList"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 2033,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 634,
+            "column": 16,
+            "function": "openTitleVerificationList"
+          }
+        },
+        {
+          "title": "Query count locator('i.pi-eye[ptooltip=\"View\"]')",
+          "category": "pw:api",
+          "durationMs": 17,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1762,
+            "column": 25,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Expect \"toBeVisible\" locator('i.pi-eye[ptooltip=\"View\"]').last()",
+          "category": "expect",
+          "durationMs": 18,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1778,
+            "column": 10,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Scroll into view locator('i.pi-eye[ptooltip=\"View\"]').last()",
+          "category": "pw:api",
+          "durationMs": 51,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1782,
+            "column": 24,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Scroll into view locator('i.pi-eye[ptooltip=\"View\"]').last()",
+          "category": "pw:api",
+          "durationMs": 45,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 186,
+            "column": 19,
+            "function": "safeClickVerified"
+          }
+        },
+        {
+          "title": "Click locator('i.pi-eye[ptooltip=\"View\"]').last()",
+          "category": "pw:api",
+          "durationMs": 172,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 192,
+            "column": 27,
+            "function": "safeClickVerified"
+          }
+        },
+        {
+          "title": "Wait for load state \"domcontentloaded\"",
+          "category": "pw:api",
+          "durationMs": 4,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1798,
+            "column": 16,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Query count getByText(/^Pincode\\\\s*:?\\\\s*$/i).first()",
+          "category": "pw:api",
+          "durationMs": 18,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1813,
+            "column": 28,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 175,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\workflows\\Prgi_webapplication_new_edition.workflow.ts",
+            "line": 71,
+            "column": 34,
+            "function": "run_Prgi_webapplication_new_edition_1"
+          }
+        },
+        {
+          "title": "Attach \"failure-screenshot\"",
+          "category": "test.attach",
+          "durationMs": 5,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\workflows\\Prgi_webapplication_new_edition.workflow.ts",
+            "line": 75,
+            "column": 38,
+            "function": "run_Prgi_webapplication_new_edition_1"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 5895,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 5713,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 376,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 378,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 366,
+          "error": "",
+          "location": null
+        }
+      ],
+      "category": "Authentication / Authorization"
+    }
+  ],
+  "flakyTests": [],
+  "slowestTests": [
+    {
+      "id": "4ced580968f8537f05a4-7815fc0e2327ba72cafb",
+      "title": "Login → New Edition → Part-A → verified completion → Part-B",
+      "titlePath": [
+        "",
+        "new-edition",
+        "modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+        "Owner - New Edition → Registration Part-A → Part-B",
+        "Login → New Edition → Part-A → verified completion → Part-B"
+      ],
+      "suite": "new-edition / modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts / Owner - New Edition → Registration Part-A → Part-B",
+      "project": "new-edition",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 20580,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+        "line": 7,
+        "column": 13
+      },
+      "error": "Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.",
+      "stack": "Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.\n    at clickLastTitleVerificationView (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:1857:15)\n    at completeNewEditionApprovalFlow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:2272:33)\n    at withAudit (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:130:24)\n    at run_Prgi_webapplication_new_edition_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\workflows\\Prgi_webapplication_new_edition.workflow.ts:20:23)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts:12:5",
+      "attachments": [
+        {
+          "name": "failure-screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\attachments\\failure-screenshot-d8d43aaff0383ef0e243d5a9eccf4a8c56311447.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-10T07:08:17.689Z",
+      "endedAt": "2026-12-10T07:08:41.423Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 20580,
+          "error": "Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.",
+          "stack": "Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.\n    at clickLastTitleVerificationView (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:1857:15)\n    at completeNewEditionApprovalFlow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:2272:33)\n    at withAudit (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:130:24)\n    at run_Prgi_webapplication_new_edition_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\workflows\\Prgi_webapplication_new_edition.workflow.ts:20:23)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts:12:5",
+          "attachments": [
+            {
+              "name": "failure-screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\attachments\\failure-screenshot-d8d43aaff0383ef0e243d5a9eccf4a8c56311447.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-10T07:08:17.689Z",
+          "endedAt": "2026-12-10T07:08:41.423Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 822,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 313,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 304,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 81,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 63,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 395,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 391,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 1576,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 456,
+            "column": 16,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 1116,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 461,
+            "column": 16,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Close\")')",
+          "category": "pw:api",
+          "durationMs": 61,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Click locator('button:has-text(\"Close\")').first()",
+          "category": "pw:api",
+          "durationMs": 107,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 361,
+            "column": 32,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 310,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 365,
+            "column": 32,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"OK\")')",
+          "category": "pw:api",
+          "durationMs": 14,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Ok\")')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Got it\")')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button[aria-label=\"Close\"]')",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('.mat-dialog-container button')",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('.modal-dialog button')",
+          "category": "pw:api",
+          "durationMs": 12,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Expect \"toBeVisible\" locator('input[formcontrolname=\"username\"],input[formcontrolname=\"email\"],input[type=\"email\"],input[name=\"username\"]').first()",
+          "category": "expect",
+          "durationMs": 23,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 481,
+            "column": 28,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Expect \"toBeVisible\" locator('input[formcontrolname=\"password\"],input[type=\"password\"],input[name=\"password\"]').first()",
+          "category": "expect",
+          "durationMs": 21,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 485,
+            "column": 28,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Fill \"puran.bist@hindustantimes.com\" locator('input[formcontrolname=\"username\"],input[formcontrolname=\"email\"],input[type=\"email\"],input[name=\"username\"]').first()",
+          "category": "pw:api",
+          "durationMs": 39,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 489,
+            "column": 20,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Fill \"Rni@12345\" locator('input[formcontrolname=\"password\"],input[type=\"password\"],input[name=\"password\"]').first()",
+          "category": "pw:api",
+          "durationMs": 58,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 490,
+            "column": 20,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Click locator('#mat-input-2,input[formcontrolname=\"captcha\"],input[placeholder*=\"Captcha\" i],input[name*=\"captcha\" i],input[id*=\"captcha\" i]').first()",
+          "category": "pw:api",
+          "durationMs": 87,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 516,
+            "column": 23,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 1521,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 595,
+            "column": 16,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Close\")')",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"OK\")')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Ok\")')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Got it\")')",
+          "category": "pw:api",
+          "durationMs": 12,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button[aria-label=\"Close\"]')",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('.mat-dialog-container button')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('.modal-dialog button')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Expect \"toBeVisible\" locator('div[data-i18n=\"Analytics\"]').filter({ hasText: 'New Registration PART – A (To be filled by Owner)' }).first()",
+          "category": "expect",
+          "durationMs": 15,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 622,
+            "column": 10,
+            "function": "openTitleVerificationList"
+          }
+        },
+        {
+          "title": "Scroll into view locator('div[data-i18n=\"Analytics\"]').filter({ hasText: 'New Registration PART – A (To be filled by Owner)' }).first()",
+          "category": "pw:api",
+          "durationMs": 82,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 630,
+            "column": 32,
+            "function": "openTitleVerificationList"
+          }
+        },
+        {
+          "title": "Click locator('div[data-i18n=\"Analytics\"]').filter({ hasText: 'New Registration PART – A (To be filled by Owner)' }).first()",
+          "category": "pw:api",
+          "durationMs": 82,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 632,
+            "column": 32,
+            "function": "openTitleVerificationList"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 2033,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 634,
+            "column": 16,
+            "function": "openTitleVerificationList"
+          }
+        },
+        {
+          "title": "Query count locator('i.pi-eye[ptooltip=\"View\"]')",
+          "category": "pw:api",
+          "durationMs": 17,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1762,
+            "column": 25,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Expect \"toBeVisible\" locator('i.pi-eye[ptooltip=\"View\"]').last()",
+          "category": "expect",
+          "durationMs": 18,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1778,
+            "column": 10,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Scroll into view locator('i.pi-eye[ptooltip=\"View\"]').last()",
+          "category": "pw:api",
+          "durationMs": 51,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1782,
+            "column": 24,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Scroll into view locator('i.pi-eye[ptooltip=\"View\"]').last()",
+          "category": "pw:api",
+          "durationMs": 45,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 186,
+            "column": 19,
+            "function": "safeClickVerified"
+          }
+        },
+        {
+          "title": "Click locator('i.pi-eye[ptooltip=\"View\"]').last()",
+          "category": "pw:api",
+          "durationMs": 172,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 192,
+            "column": 27,
+            "function": "safeClickVerified"
+          }
+        },
+        {
+          "title": "Wait for load state \"domcontentloaded\"",
+          "category": "pw:api",
+          "durationMs": 4,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1798,
+            "column": 16,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Query count getByText(/^Pincode\\\\s*:?\\\\s*$/i).first()",
+          "category": "pw:api",
+          "durationMs": 18,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1813,
+            "column": 28,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 175,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\workflows\\Prgi_webapplication_new_edition.workflow.ts",
+            "line": 71,
+            "column": 34,
+            "function": "run_Prgi_webapplication_new_edition_1"
+          }
+        },
+        {
+          "title": "Attach \"failure-screenshot\"",
+          "category": "test.attach",
+          "durationMs": 5,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\workflows\\Prgi_webapplication_new_edition.workflow.ts",
+            "line": 75,
+            "column": 38,
+            "function": "run_Prgi_webapplication_new_edition_1"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 5895,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 5713,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 376,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 378,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 366,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ],
+  "retryCount": 0,
+  "previousRun": {
+    "runId": "2026-12-10T07-02-18-041Z-16936",
+    "endedAt": "2026-12-10T07:04:49.960Z",
+    "summary": {
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 100447,
+      "averageDurationMs": 100447,
+      "medianDurationMs": 100447,
+      "slowestDurationMs": 100447,
+      "discovered": 1,
+      "notRun": 0
+    }
+  },
+  "tests": [
+    {
+      "id": "4ced580968f8537f05a4-7815fc0e2327ba72cafb",
+      "title": "Login → New Edition → Part-A → verified completion → Part-B",
+      "titlePath": [
+        "",
+        "new-edition",
+        "modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+        "Owner - New Edition → Registration Part-A → Part-B",
+        "Login → New Edition → Part-A → verified completion → Part-B"
+      ],
+      "suite": "new-edition / modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts / Owner - New Edition → Registration Part-A → Part-B",
+      "project": "new-edition",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 20580,
+      "retry": 0,
+      "location": {
+        "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts",
+        "line": 7,
+        "column": 13
+      },
+      "error": "Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.",
+      "stack": "Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.\n    at clickLastTitleVerificationView (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:1857:15)\n    at completeNewEditionApprovalFlow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:2272:33)\n    at withAudit (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:130:24)\n    at run_Prgi_webapplication_new_edition_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\workflows\\Prgi_webapplication_new_edition.workflow.ts:20:23)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts:12:5",
+      "attachments": [
+        {
+          "name": "failure-screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\attachments\\failure-screenshot-d8d43aaff0383ef0e243d5a9eccf4a8c56311447.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [],
+      "startedAt": "2026-12-10T07:08:17.689Z",
+      "endedAt": "2026-12-10T07:08:41.423Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 20580,
+          "error": "Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.",
+          "stack": "Error: [VIEW] A valid six-digit pincode could not be extracted from the Title Verification details.\n    at clickLastTitleVerificationView (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:1857:15)\n    at completeNewEditionApprovalFlow (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:2272:33)\n    at withAudit (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts:130:24)\n    at run_Prgi_webapplication_new_edition_1 (D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\workflows\\Prgi_webapplication_new_edition.workflow.ts:20:23)\n    at D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\specs\\Prgi.webapplication.new.edition.spec.ts:12:5",
+          "attachments": [
+            {
+              "name": "failure-screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\attachments\\failure-screenshot-d8d43aaff0383ef0e243d5a9eccf4a8c56311447.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\artifacts\\uat\\test-results\\modules-prgi-new-edition-s-f34ae-erified-completion-→-Part-B-new-edition\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-10T07:08:17.689Z",
+          "endedAt": "2026-12-10T07:08:41.423Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 822,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 313,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 304,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 81,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 63,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 395,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 391,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Navigate to \"/rni-uat/\"",
+          "category": "pw:api",
+          "durationMs": 1576,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 456,
+            "column": 16,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 1116,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 461,
+            "column": 16,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Close\")')",
+          "category": "pw:api",
+          "durationMs": 61,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Click locator('button:has-text(\"Close\")').first()",
+          "category": "pw:api",
+          "durationMs": 107,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 361,
+            "column": 32,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 310,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 365,
+            "column": 32,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"OK\")')",
+          "category": "pw:api",
+          "durationMs": 14,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Ok\")')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Got it\")')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button[aria-label=\"Close\"]')",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('.mat-dialog-container button')",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('.modal-dialog button')",
+          "category": "pw:api",
+          "durationMs": 12,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Expect \"toBeVisible\" locator('input[formcontrolname=\"username\"],input[formcontrolname=\"email\"],input[type=\"email\"],input[name=\"username\"]').first()",
+          "category": "expect",
+          "durationMs": 23,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 481,
+            "column": 28,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Expect \"toBeVisible\" locator('input[formcontrolname=\"password\"],input[type=\"password\"],input[name=\"password\"]').first()",
+          "category": "expect",
+          "durationMs": 21,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 485,
+            "column": 28,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Fill \"puran.bist@hindustantimes.com\" locator('input[formcontrolname=\"username\"],input[formcontrolname=\"email\"],input[type=\"email\"],input[name=\"username\"]').first()",
+          "category": "pw:api",
+          "durationMs": 39,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 489,
+            "column": 20,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Fill \"Rni@12345\" locator('input[formcontrolname=\"password\"],input[type=\"password\"],input[name=\"password\"]').first()",
+          "category": "pw:api",
+          "durationMs": 58,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 490,
+            "column": 20,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Click locator('#mat-input-2,input[formcontrolname=\"captcha\"],input[placeholder*=\"Captcha\" i],input[name*=\"captcha\" i],input[id*=\"captcha\" i]').first()",
+          "category": "pw:api",
+          "durationMs": 87,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 516,
+            "column": 23,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 1521,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 595,
+            "column": 16,
+            "function": "loginOwner"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Close\")')",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"OK\")')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Ok\")')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button:has-text(\"Got it\")')",
+          "category": "pw:api",
+          "durationMs": 12,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('button[aria-label=\"Close\"]')",
+          "category": "pw:api",
+          "durationMs": 10,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('.mat-dialog-container button')",
+          "category": "pw:api",
+          "durationMs": 11,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Query count locator('.modal-dialog button')",
+          "category": "pw:api",
+          "durationMs": 9,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 350,
+            "column": 27,
+            "function": "closeRealDialogs"
+          }
+        },
+        {
+          "title": "Expect \"toBeVisible\" locator('div[data-i18n=\"Analytics\"]').filter({ hasText: 'New Registration PART – A (To be filled by Owner)' }).first()",
+          "category": "expect",
+          "durationMs": 15,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 622,
+            "column": 10,
+            "function": "openTitleVerificationList"
+          }
+        },
+        {
+          "title": "Scroll into view locator('div[data-i18n=\"Analytics\"]').filter({ hasText: 'New Registration PART – A (To be filled by Owner)' }).first()",
+          "category": "pw:api",
+          "durationMs": 82,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 630,
+            "column": 32,
+            "function": "openTitleVerificationList"
+          }
+        },
+        {
+          "title": "Click locator('div[data-i18n=\"Analytics\"]').filter({ hasText: 'New Registration PART – A (To be filled by Owner)' }).first()",
+          "category": "pw:api",
+          "durationMs": 82,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 632,
+            "column": 32,
+            "function": "openTitleVerificationList"
+          }
+        },
+        {
+          "title": "Wait for timeout",
+          "category": "pw:api",
+          "durationMs": 2033,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 634,
+            "column": 16,
+            "function": "openTitleVerificationList"
+          }
+        },
+        {
+          "title": "Query count locator('i.pi-eye[ptooltip=\"View\"]')",
+          "category": "pw:api",
+          "durationMs": 17,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1762,
+            "column": 25,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Expect \"toBeVisible\" locator('i.pi-eye[ptooltip=\"View\"]').last()",
+          "category": "expect",
+          "durationMs": 18,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1778,
+            "column": 10,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Scroll into view locator('i.pi-eye[ptooltip=\"View\"]').last()",
+          "category": "pw:api",
+          "durationMs": 51,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1782,
+            "column": 24,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Scroll into view locator('i.pi-eye[ptooltip=\"View\"]').last()",
+          "category": "pw:api",
+          "durationMs": 45,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 186,
+            "column": 19,
+            "function": "safeClickVerified"
+          }
+        },
+        {
+          "title": "Click locator('i.pi-eye[ptooltip=\"View\"]').last()",
+          "category": "pw:api",
+          "durationMs": 172,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 192,
+            "column": 27,
+            "function": "safeClickVerified"
+          }
+        },
+        {
+          "title": "Wait for load state \"domcontentloaded\"",
+          "category": "pw:api",
+          "durationMs": 4,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1798,
+            "column": 16,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Query count getByText(/^Pincode\\\\s*:?\\\\s*$/i).first()",
+          "category": "pw:api",
+          "durationMs": 18,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\processes\\Prgi.webapplication.new.edition.process.ts",
+            "line": 1813,
+            "column": 28,
+            "function": "clickLastTitleVerificationView"
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 175,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\workflows\\Prgi_webapplication_new_edition.workflow.ts",
+            "line": 71,
+            "column": 34,
+            "function": "run_Prgi_webapplication_new_edition_1"
+          }
+        },
+        {
+          "title": "Attach \"failure-screenshot\"",
+          "category": "test.attach",
+          "durationMs": 5,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\new-edition\\workflows\\Prgi_webapplication_new_edition.workflow.ts",
+            "line": 75,
+            "column": 38,
+            "function": "run_Prgi_webapplication_new_edition_1"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 5895,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": {
+            "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 1,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 5713,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 376,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 378,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 366,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ]
+}

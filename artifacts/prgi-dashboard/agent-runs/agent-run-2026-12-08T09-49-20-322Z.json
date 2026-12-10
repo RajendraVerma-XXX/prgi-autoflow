@@ -1,0 +1,24 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T09-49-20-322Z",
+  "startedAt": "2026-12-08T09:49:20.322Z",
+  "finishedAt": "2026-12-08T09:53:14.954Z",
+  "durationMs": 234632,
+  "status": "passed",
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "End-to-End Publication Title Verification Pipeline",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+      "project": "registration-part-a",
+      "status": "passed",
+      "durationMs": 184154,
+      "errors": []
+    }
+  ]
+}

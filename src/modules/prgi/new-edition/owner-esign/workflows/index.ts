@@ -1,0 +1,1 @@
+export * as Prgi_webapplication_new_edition_printer_approval_owner_esign_workflow from "./Prgi_webapplication_new_edition_printer_approval_owner_esign.workflow";

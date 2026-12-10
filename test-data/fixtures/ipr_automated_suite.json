@@ -1,0 +1,2492 @@
+[
+  {
+    "sNo": 1,
+    "tcId": "TC_IPR_001",
+    "subModule": "Profile Section",
+    "objective": "To verify that the IPR user profile can be created successfully through the User Master module.",
+    "preRequisite": "1. Admin/User Master must have valid login credentials.2. User Master module must be accessible.",
+    "description": "Verify successful creation of an IPR user profile.",
+    "steps": "1. Log in as Admin/User Master.2. Navigate to the User Master module.3. Create a new user with the IPR role.4. Enter all mandatory details.5. Select a valid state.6. Save the profile.",
+    "expectedResult": "The IPR user profile should be created successfully, and a success message should be displayed."
+  },
+  {
+    "sNo": 2,
+    "tcId": "TC_IPR_002",
+    "subModule": "Profile Section",
+    "objective": "To verify that an IPR user can log in successfully after profile creation.",
+    "preRequisite": "1. Valid IPR user profile must exist.2. User credentials must be active.",
+    "description": "Verify successful login of the IPR user.",
+    "steps": "1. Open the login page.2. Enter valid username and password.3. Click the Login button.",
+    "expectedResult": "The IPR user should be logged in successfully and redirected to the dashboard."
+  },
+  {
+    "sNo": 3,
+    "tcId": "TC_IPR_003",
+    "subModule": "Profile Section",
+    "objective": "To verify that an IPR user cannot log in before the profile is created.",
+    "preRequisite": "No IPR profile should exist for the entered credentials.",
+    "description": "Verify login restriction for a non-existing IPR user.",
+    "steps": "1. Open the login page.2. Enter credentials of a non-existing IPR user.3. Click the Login button.",
+    "expectedResult": "The system should prevent login and display an appropriate error message."
+  },
+  {
+    "sNo": 4,
+    "tcId": "TC_IPR_004",
+    "subModule": "Profile Section",
+    "objective": "To verify that the IPR role is assigned according to the selected state during profile creation.",
+    "preRequisite": "1. Admin/User Master must have valid login credentials.",
+    "description": "Verify state-based role assignment for the IPR user.",
+    "steps": "1. Create an IPR user profile.2. Select a specific state.3. Save the profile.4. Log in using the created profile.",
+    "expectedResult": "The IPR user should be assigned access only for the selected state."
+  },
+  {
+    "sNo": 5,
+    "tcId": "TC_IPR_005",
+    "subModule": "Profile Section",
+    "objective": "To verify that the IPR user can access data only for the assigned state.",
+    "preRequisite": "1. IPR user must be logged in.2. Data should exist for multiple states.",
+    "description": "Verify state-wise data accessibility.",
+    "steps": "1. Log in as an IPR user.2. Navigate to different modules containing state-wise records.3. Observe the displayed data.",
+    "expectedResult": "Only records belonging to the assigned state should be displayed."
+  },
+  {
+    "sNo": 6,
+    "tcId": "TC_IPR_006",
+    "subModule": "Profile Section",
+    "objective": "To verify that data belonging to other states is not accessible to the IPR user.",
+    "preRequisite": "1. IPR user must be logged in.2. Records from multiple states must exist.",
+    "description": "Verify restriction on viewing data of other states.",
+    "steps": "1. Log in as an IPR user.2. Attempt to search or access records of another state.",
+    "expectedResult": "The system should not display records belonging to any other state."
+  },
+  {
+    "sNo": 7,
+    "tcId": "TC_IPR_007",
+    "subModule": "Profile Section",
+    "objective": "To verify that the Personal Information section displays the correct user details.",
+    "preRequisite": "1. IPR user must be logged in.2. User profile must contain valid information.",
+    "description": "Verify display of Personal Information on the profile page.",
+    "steps": "1. Log in as an IPR user.2. Open the My Profile page.3. Verify Name, Designation, State, Contact and Email fields.",
+    "expectedResult": "All Personal Information fields should display the correct values as stored in the User Master."
+  },
+  {
+    "sNo": 8,
+    "tcId": "TC_IPR_008",
+    "subModule": "Profile Section",
+    "objective": "To verify that the Change Photo button is displayed on the profile page.",
+    "preRequisite": "IPR user must be logged in successfully.",
+    "description": "Verify the availability of the Change Photo option.",
+    "steps": "1. Log in as an IPR user.2. Open the My Profile page.3. Verify the Change Photo button.",
+    "expectedResult": "The Change Photo button should be visible and accessible on the profile page."
+  },
+  {
+    "sNo": 9,
+    "tcId": "TC_IPR_009",
+    "subModule": "Profile Section",
+    "objective": "To verify that the Last Login section displays the latest successful login details.",
+    "preRequisite": "1. IPR user must have logged in successfully at least once.",
+    "description": "Verify the Last Login information displayed on the profile page.",
+    "steps": "1. Log in as an IPR user.2. Open the My Profile page.3. Verify the Last Login section.",
+    "expectedResult": "The Last Login section should display the latest successful login date and time."
+  },
+  {
+    "sNo": 10,
+    "tcId": "TC_IPR_010",
+    "subModule": "Profile Section",
+    "objective": "To verify that Audit Logs display the user's login history correctly.",
+    "preRequisite": "1. IPR user must have multiple login attempts.",
+    "description": "Verify the Audit Logs section on the profile page.",
+    "steps": "1. Log in as an IPR user.2. Open the My Profile page.3. Verify the Audit Logs table.",
+    "expectedResult": "The Audit Logs should display Login Date & Time, IP Address, Type and Status correctly."
+  },
+  {
+    "sNo": 11,
+    "tcId": "TC_IPR_011",
+    "subModule": "Profile Section",
+    "objective": "To verify that successful login attempts are displayed with the correct status in Audit Logs.",
+    "preRequisite": "Successful login records must exist.",
+    "description": "Verify successful login status in Audit Logs.",
+    "steps": "1. Log in successfully.2. Open the My Profile page.3. Verify the latest Audit Log entry.",
+    "expectedResult": "The login attempt should be displayed with the status as \"Success\"."
+  },
+  {
+    "sNo": 12,
+    "tcId": "TC_IPR_012",
+    "subModule": "Profile Section",
+    "objective": "To verify that failed login attempts are recorded in Audit Logs.",
+    "preRequisite": "Failed login attempts must exist.",
+    "description": "Verify failed login status in Audit Logs.",
+    "steps": "1. Attempt login using an incorrect password.2. Log in successfully.3. Open the My Profile page.4. Verify the Audit Logs.",
+    "expectedResult": "The failed login attempt should be recorded with the status as \"Failed\"."
+  },
+  {
+    "sNo": 13,
+    "tcId": "TC_IPR_013",
+    "subModule": "Profile Section",
+    "objective": "To verify that the profile page displays the correct email address of the IPR user.",
+    "preRequisite": "IPR user profile must contain a valid email address.",
+    "description": "Verify the Email field displayed in Personal Information.",
+    "steps": "1. Log in as an IPR user.2. Open the My Profile page.3. Verify the Email field.",
+    "expectedResult": "The Email field should display the same email address configured in the User Master."
+  },
+  {
+    "sNo": 14,
+    "tcId": "TC_IPR_014",
+    "subModule": "Profile Section",
+    "objective": "To verify that the profile page displays the correct state assigned to the IPR user.",
+    "preRequisite": "IPR user profile must be mapped to a state.",
+    "description": "Verify the State field displayed in Personal Information.",
+    "steps": "1. Log in as an IPR user.2. Open the My Profile page.3. Verify the State field.",
+    "expectedResult": "The State field should display the state assigned during profile creation."
+  },
+  {
+    "sNo": 15,
+    "tcId": "TC_IPR_015",
+    "subModule": "Profile Section",
+    "objective": "To verify that the profile page loads successfully after login without any UI issues.",
+    "preRequisite": "IPR user must have valid login credentials.",
+    "description": "Verify successful loading of the My Profile page.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the My Profile page.3. Verify the complete page layout and all profile sections.",
+    "expectedResult": "The My Profile page should load successfully with all profile details, Last Login information, Audit Logs and UI elements displayed correctly."
+  },
+  {
+    "sNo": 16,
+    "tcId": "TC_IPR_016",
+    "subModule": "Profile Section",
+    "objective": "To verify that the IPR user can successfully change the password using valid credentials.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. User must be logged into the application.",
+    "description": "Verify successful password change with valid old password and matching new password.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Change Password page.3. Enter the correct Old Password.4. Enter a valid New Password.5. Re-enter the same password in the Confirm Password field.6. Click the Submit button.",
+    "expectedResult": "The password should be updated successfully, and a success message should be displayed."
+  },
+  {
+    "sNo": 17,
+    "tcId": "TC_IPR_017",
+    "subModule": "Profile Section",
+    "objective": "To verify that the system does not allow password change when an incorrect old password is entered.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. User must be logged into the application.",
+    "description": "Verify validation for incorrect old password.",
+    "steps": "1. Navigate to the Change Password page.2. Enter an incorrect Old Password.3. Enter a valid New Password.4. Enter the same password in the Confirm Password field.5. Click the Submit button.",
+    "expectedResult": "The system should not change the password and should display an appropriate validation message indicating that the old password is incorrect."
+  },
+  {
+    "sNo": 18,
+    "tcId": "TC_IPR_018",
+    "subModule": "Profile Section",
+    "objective": "To verify that the system validates the New Password and Confirm Password fields when the values do not match.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. User must be logged into the application.",
+    "description": "Verify password confirmation validation.",
+    "steps": "1. Navigate to the Change Password page.2. Enter the correct Old Password.3. Enter a valid New Password.4. Enter a different password in the Confirm Password field.5. Click the Submit button.",
+    "expectedResult": "The system should not change the password and should display an appropriate validation message indicating that both passwords do not match."
+  },
+  {
+    "sNo": 19,
+    "tcId": "TC_IPR_019",
+    "subModule": "Profile Section",
+    "objective": "To verify that the Old Password field is mandatory.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify mandatory field validation for Old Password.",
+    "steps": "1. Navigate to the Change Password page.2. Leave the Old Password field blank.3. Enter valid values in the New Password and Confirm Password fields.4. Click the Submit button.",
+    "expectedResult": "The system should display a mandatory field validation message for the Old Password field and should not update the password."
+  },
+  {
+    "sNo": 20,
+    "tcId": "TC_IPR_020",
+    "subModule": "Profile Section",
+    "objective": "To verify that the New Password field is mandatory.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify mandatory field validation for New Password.",
+    "steps": "1. Navigate to the Change Password page.2. Enter the correct Old Password.3. Leave the New Password field blank.4. Enter a value in the Confirm Password field.5. Click the Submit button.",
+    "expectedResult": "The system should display a mandatory field validation message for the New Password field and should not update the password."
+  },
+  {
+    "sNo": 21,
+    "tcId": "TC_IPR_021",
+    "subModule": "Profile Section",
+    "objective": "To verify that the Confirm Password field is mandatory.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify mandatory field validation for Confirm Password.",
+    "steps": "1. Navigate to the Change Password page.2. Enter the correct Old Password.3. Enter a valid New Password.4. Leave the Confirm Password field blank.5. Click the Submit button.",
+    "expectedResult": "The system should display a mandatory field validation message for the Confirm Password field and should not update the password."
+  },
+  {
+    "sNo": 22,
+    "tcId": "TC_IPR_022",
+    "subModule": "Profile Section",
+    "objective": "To verify that the user can log in using the newly changed password.",
+    "preRequisite": "1. Password must have been changed successfully.2. User must be logged out.",
+    "description": "Verify login using the updated password.",
+    "steps": "1. Open the Login page.2. Enter the username.3. Enter the newly changed password.4. Click the Login button.",
+    "expectedResult": "The user should be logged into the application successfully using the new password."
+  },
+  {
+    "sNo": 23,
+    "tcId": "TC_IPR_023",
+    "subModule": "Profile Section",
+    "objective": "To verify that the old password becomes invalid after a successful password change.",
+    "preRequisite": "1. Password must have been changed successfully.2. User must be logged out.",
+    "description": "Verify that the old password cannot be used after password update.",
+    "steps": "1. Open the Login page.2. Enter the username.3. Enter the old password.4. Click the Login button.",
+    "expectedResult": "The system should not allow login using the old password and should display an appropriate error message."
+  },
+  {
+    "sNo": 24,
+    "tcId": "TC_IPR_024",
+    "subModule": "Profile Section",
+    "objective": "To verify that the system does not allow the new password to be the same as the old password.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify validation when the old and new passwords are identical.",
+    "steps": "1. Navigate to the Change Password page.2. Enter the correct Old Password.3. Enter the same password in the New Password field.4. Enter the same password in the Confirm Password field.5. Click the Submit button.",
+    "expectedResult": "The system should not update the password and should display an appropriate validation message indicating that the new password cannot be the same as the old password."
+  },
+  {
+    "sNo": 25,
+    "tcId": "TC_IPR_025",
+    "subModule": "Profile Section",
+    "objective": "To verify that the Change Password page is accessible only to authenticated IPR users.",
+    "preRequisite": "User must have valid IPR login credentials.",
+    "description": "Verify access to the Change Password functionality.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Change Password page from the profile section.",
+    "expectedResult": "The Change Password page should open successfully and display the Old Password, New Password and Confirm Password fields along with the Submit button."
+  },
+  {
+    "sNo": 26,
+    "tcId": "TC_IPR_026",
+    "subModule": "Press Data",
+    "objective": "To verify that the Press Data page is displayed successfully for the IPR user.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. User must be logged into the application.",
+    "description": "Verify successful loading of the Press Data page.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Press Data page.",
+    "expectedResult": "The Press Data page should be displayed successfully with all filters, summary tile and district-wise list."
+  },
+  {
+    "sNo": 27,
+    "tcId": "TC_IPR_027",
+    "subModule": "Press Data",
+    "objective": "To verify that the State filter is auto-populated based on the logged-in IPR user's assigned state.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. User must be mapped to a state.",
+    "description": "Verify automatic population of the State filter.",
+    "steps": "1. Log in as an IPR user.2. Open the Press Data page.3. Verify the State filter.",
+    "expectedResult": "The State filter should display the state assigned to the logged-in IPR user by default."
+  },
+  {
+    "sNo": 28,
+    "tcId": "TC_IPR_028",
+    "subModule": "Press Data",
+    "objective": "To verify that the State filter is displayed as disabled for the IPR user.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify accessibility of the State filter.",
+    "steps": "1. Navigate to the Press Data page.2. Attempt to modify the State filter.",
+    "expectedResult": "The State filter should remain disabled and should not allow modification."
+  },
+  {
+    "sNo": 29,
+    "tcId": "TC_IPR_029",
+    "subModule": "Press Data",
+    "objective": "To verify that the From Month/Year and To Month/Year filters are displayed on the Press Data page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the date filters.",
+    "steps": "1. Navigate to the Press Data page.2. Verify the filter section.",
+    "expectedResult": "Month and Year based filters should be displayed for data filtering."
+  },
+  {
+    "sNo": 30,
+    "tcId": "TC_IPR_030",
+    "subModule": "Press Data",
+    "objective": "To verify that complete Press Data is displayed by default when no filter is applied.",
+    "preRequisite": "Approved Press records should exist for the assigned state.",
+    "description": "Verify default data loading.",
+    "steps": "1. Log in as an IPR user.2. Open the Press Data page without applying any filter.",
+    "expectedResult": "The system should display complete approved Press Data for the assigned state by default."
+  },
+  {
+    "sNo": 31,
+    "tcId": "TC_IPR_031",
+    "subModule": "Press Data",
+    "objective": "To verify that Press Data is filtered successfully based on the selected month.",
+    "preRequisite": "Approved Press records should exist for multiple months.",
+    "description": "Verify month-wise filtering.",
+    "steps": "1. Select a specific month.2. Click the Search button.",
+    "expectedResult": "Only records belonging to the selected month should be displayed."
+  },
+  {
+    "sNo": 32,
+    "tcId": "TC_IPR_032",
+    "subModule": "Press Data",
+    "objective": "To verify that Press Data is filtered successfully based on the selected year.",
+    "preRequisite": "Approved Press records should exist for multiple years.",
+    "description": "Verify year-wise filtering.",
+    "steps": "1. Select a specific year.2. Click the Search button.",
+    "expectedResult": "Only records belonging to the selected year should be displayed."
+  },
+  {
+    "sNo": 33,
+    "tcId": "TC_IPR_033",
+    "subModule": "Press Data",
+    "objective": "To verify that Press Data is filtered successfully based on both month and year.",
+    "preRequisite": "Approved Press records should exist for the selected period.",
+    "description": "Verify combined month and year filtering.",
+    "steps": "1. Select the required month and year.2. Click the Search button.",
+    "expectedResult": "Only records matching the selected month and year should be displayed."
+  },
+  {
+    "sNo": 34,
+    "tcId": "TC_IPR_034",
+    "subModule": "Press Data",
+    "objective": "To verify that the Reset button clears all applied filters.",
+    "preRequisite": "User must have applied one or more filters.",
+    "description": "Verify Reset functionality.",
+    "steps": "1. Apply Month and Year filters.2. Click the Reset button.",
+    "expectedResult": "All filters should be cleared and the default Press Data should be displayed."
+  },
+  {
+    "sNo": 35,
+    "tcId": "TC_IPR_035",
+    "subModule": "Press Data",
+    "objective": "To verify that the total approved Press count is displayed correctly in the summary tile.",
+    "preRequisite": "Approved Press records should exist.",
+    "description": "Verify the Total Presses summary tile.",
+    "steps": "1. Navigate to the Press Data page.2. Verify the Total Presses tile.",
+    "expectedResult": "The tile should display the total number of approved presses for the selected criteria."
+  },
+  {
+    "sNo": 36,
+    "tcId": "TC_IPR_036",
+    "subModule": "Press Data",
+    "objective": "To verify that district-wise Press count is displayed correctly.",
+    "preRequisite": "Approved Press records should exist across multiple districts.",
+    "description": "Verify district-wise Press listing.",
+    "steps": "1. Navigate to the district list section.2. Verify the Press count against each district.",
+    "expectedResult": "Each district should display the correct number of approved presses."
+  },
+  {
+    "sNo": 37,
+    "tcId": "TC_IPR_037",
+    "subModule": "Press Data",
+    "objective": "To verify that the sum of all district-wise Press counts is equal to the total Press count displayed in the summary tile.",
+    "preRequisite": "Multiple district records should exist.",
+    "description": "Verify count consistency.",
+    "steps": "1. Note the Total Presses count.2. Add all district-wise Press counts.3. Compare both values.",
+    "expectedResult": "The sum of all district-wise counts should be equal to the Total Presses count."
+  },
+  {
+    "sNo": 38,
+    "tcId": "TC_IPR_038",
+    "subModule": "Press Data",
+    "objective": "To verify that clicking the Press count against a district opens the corresponding Press application list.",
+    "preRequisite": "District-wise Press records should exist.",
+    "description": "Verify drill-down functionality.",
+    "steps": "1. Click the Press count displayed against a district.",
+    "expectedResult": "The system should open the list of approved Press applications belonging to the selected district."
+  },
+  {
+    "sNo": 39,
+    "tcId": "TC_IPR_039",
+    "subModule": "Press Data",
+    "objective": "To verify that only Press applications of the selected district are displayed after drill-down.",
+    "preRequisite": "District-wise Press records should exist.",
+    "description": "Verify district-specific data display.",
+    "steps": "1. Click the count for a district.2. Verify the displayed records.",
+    "expectedResult": "Only Press applications belonging to the selected district should be displayed."
+  },
+  {
+    "sNo": 40,
+    "tcId": "TC_IPR_040",
+    "subModule": "Press Data",
+    "objective": "To verify that only approved Press applications are included in the summary and district-wise list.",
+    "preRequisite": "Press records with multiple statuses should exist.",
+    "description": "Verify status-based data display.",
+    "steps": "1. Navigate to the Press Data page.2. Verify displayed counts.",
+    "expectedResult": "Only approved Press applications should be considered in the displayed data."
+  },
+  {
+    "sNo": 41,
+    "tcId": "TC_IPR_041",
+    "subModule": "Press Data",
+    "objective": "To verify that the Search button displays filtered data successfully.",
+    "preRequisite": "Filter values should be available.",
+    "description": "Verify Search functionality.",
+    "steps": "1. Select Month and Year.2. Click the Search button.",
+    "expectedResult": "The system should display records matching the selected filter criteria."
+  },
+  {
+    "sNo": 42,
+    "tcId": "TC_IPR_042",
+    "subModule": "Press Data",
+    "objective": "To verify that an appropriate message is displayed when no Press Data is available for the selected filter criteria.",
+    "preRequisite": "No approved Press records should exist for the selected period.",
+    "description": "Verify no-data scenario.",
+    "steps": "1. Select a Month and Year having no records.2. Click the Search button.",
+    "expectedResult": "The system should display an appropriate \"No Data Available\" message."
+  },
+  {
+    "sNo": 43,
+    "tcId": "TC_IPR_043",
+    "subModule": "Press Data",
+    "objective": "To verify that the district list is refreshed according to the applied filter criteria.",
+    "preRequisite": "Approved Press records should exist for multiple periods.",
+    "description": "Verify filtered district-wise summary.",
+    "steps": "1. Apply Month and Year filters.2. Click the Search button.3. Verify the district list.",
+    "expectedResult": "The district-wise Press counts should be refreshed according to the selected filters."
+  },
+  {
+    "sNo": 44,
+    "tcId": "TC_IPR_044",
+    "subModule": "Press Data",
+    "objective": "To verify that the logged-in IPR user cannot access Press Data belonging to another state.",
+    "preRequisite": "Data should exist for multiple states.",
+    "description": "Verify state-based data restriction.",
+    "steps": "1. Log in as an IPR user.2. Open the Press Data page.3. Verify displayed records.",
+    "expectedResult": "The system should display Press Data only for the assigned state and should not display records belonging to other states."
+  },
+  {
+    "sNo": 45,
+    "tcId": "TC_IPR_045",
+    "subModule": "Press Data",
+    "objective": "To verify that the Press Data page loads successfully after applying filters without any UI or data inconsistency.",
+    "preRequisite": "Approved Press records should exist.",
+    "description": "Verify overall page behavior after filtering.",
+    "steps": "1. Apply Month and Year filters.2. Click the Search button.3. Verify the summary tile, district list and drill-down functionality.",
+    "expectedResult": "The page should load successfully with correct filtered data, accurate counts and proper navigation to the Press application list."
+  },
+  {
+    "sNo": 46,
+    "tcId": "TC_IPR_046",
+    "subModule": "Press Data",
+    "objective": "To verify that the system validates the selected Month/Year range when the From Month/Year is greater than the To Month/Year.",
+    "preRequisite": "User must have valid IPR login credentials.",
+    "description": "Verify validation for an invalid Month/Year range.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Press Data page.3. Select a From Month/Year greater than the To Month/Year.4. Click the Search button.",
+    "expectedResult": "The system should not perform the search and should display an appropriate validation message indicating that the From Month/Year cannot be greater than the To Month/Year."
+  },
+  {
+    "sNo": 47,
+    "tcId": "TC_IPR_047",
+    "subModule": "Press Data",
+    "objective": "To verify that the system restricts the selection of future Month/Year values in the filter.",
+    "preRequisite": "User must have valid IPR login credentials.",
+    "description": "Verify validation for future Month/Year selection.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Press Data page.3. Attempt to select a future Month/Year in the filter.",
+    "expectedResult": "The system should not allow selection of a future Month/Year or should display an appropriate validation message."
+  },
+  {
+    "sNo": 48,
+    "tcId": "TC_IPR_048",
+    "subModule": "Press Data",
+    "objective": "To verify that the district-wise Press list is displayed in alphabetical order.",
+    "preRequisite": "Approved Press records should exist for multiple districts.",
+    "description": "Verify sorting of the district-wise Press list.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Press Data page.3. Verify the sequence of districts displayed in the list.",
+    "expectedResult": "The district names should be displayed in alphabetical order. (If a different sorting logic is defined in the requirement, the list should follow the configured sorting order.)"
+  },
+  {
+    "sNo": 49,
+    "tcId": "TC_IPR_049",
+    "subModule": "Press Data",
+    "objective": "To verify that districts having zero approved Presses are not displayed in the district-wise list.",
+    "preRequisite": "Approved Press records should exist, and one or more districts should have zero approved Presses.",
+    "description": "Verify visibility of districts with zero approved Presses.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Press Data page.3. Verify the district-wise Press list.",
+    "expectedResult": "Districts having zero approved Presses should not be displayed in the district-wise list."
+  },
+  {
+    "sNo": 50,
+    "tcId": "TC_IPR_050",
+    "subModule": "Press Data",
+    "objective": "To verify that the Press Application List is opened when the user clicks on the Press count against a district.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. District-wise Press Data should be available.",
+    "description": "Verify navigation to the Press Application List.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Press Data page.3. Click on the Press count against any district.",
+    "expectedResult": "The Press Application List should be opened displaying the records of the selected district."
+  },
+  {
+    "sNo": 51,
+    "tcId": "TC_IPR_051",
+    "subModule": "Press Data",
+    "objective": "To verify that only Press Applications belonging to the selected district are displayed in the list.",
+    "preRequisite": "District-wise Press records should exist.",
+    "description": "Verify district-specific Press Application List.",
+    "steps": "1. Click the Press count against a district.2. Verify all displayed records.",
+    "expectedResult": "Only Press Applications belonging to the selected district should be displayed."
+  },
+  {
+    "sNo": 52,
+    "tcId": "TC_IPR_052",
+    "subModule": "Press Data",
+    "objective": "To verify that the Capacity filter is displayed on the Press Application List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Capacity filter.",
+    "steps": "1. Open the Press Application List.2. Verify the filter section.",
+    "expectedResult": "The Capacity filter should be displayed on the page."
+  },
+  {
+    "sNo": 53,
+    "tcId": "TC_IPR_053",
+    "subModule": "Press Data",
+    "objective": "To verify that the Year of Registration filter is displayed on the Press Application List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Year of Registration filter.",
+    "steps": "1. Open the Press Application List.2. Verify the filter section.",
+    "expectedResult": "The Year of Registration filter should be displayed on the page."
+  },
+  {
+    "sNo": 54,
+    "tcId": "TC_IPR_054",
+    "subModule": "Press Data",
+    "objective": "To verify that the Place of Press filter is displayed on the Press Application List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Place of Press filter.",
+    "steps": "1. Open the Press Application List.2. Verify the filter section.",
+    "expectedResult": "The Place of Press filter should be displayed on the page."
+  },
+  {
+    "sNo": 55,
+    "tcId": "TC_IPR_055",
+    "subModule": "Press Data",
+    "objective": "To verify that the Capacity filter displays records matching the selected capacity range.",
+    "preRequisite": "Press records with different capacities should exist.",
+    "description": "Verify Capacity filter functionality.",
+    "steps": "1. Select a Capacity range.2. Click the Search button.",
+    "expectedResult": "Only Press Applications matching the selected Capacity range should be displayed."
+  },
+  {
+    "sNo": 56,
+    "tcId": "TC_IPR_056",
+    "subModule": "Press Data",
+    "objective": "To verify that the Year of Registration filter displays records matching the selected year.",
+    "preRequisite": "Press records should exist for multiple registration years.",
+    "description": "Verify Year of Registration filter functionality.",
+    "steps": "1. Enter a valid Year of Registration.2. Click the Search button.",
+    "expectedResult": "Only Press Applications approved in the selected year should be displayed."
+  },
+  {
+    "sNo": 57,
+    "tcId": "TC_IPR_057",
+    "subModule": "Press Data",
+    "objective": "To verify that the Place of Press filter displays records matching the entered location.",
+    "preRequisite": "Press records should exist with different Place of Press values.",
+    "description": "Verify Place of Press filter functionality.",
+    "steps": "1. Enter a Place of Press.2. Click the Search button.",
+    "expectedResult": "Only Press Applications matching the entered Place of Press should be displayed."
+  },
+  {
+    "sNo": 58,
+    "tcId": "TC_IPR_058",
+    "subModule": "Press Data",
+    "objective": "To verify that multiple filters can be applied simultaneously on the Press Application List.",
+    "preRequisite": "Records matching the filter combination should exist.",
+    "description": "Verify combined filter functionality.",
+    "steps": "1. Select Capacity.2. Enter Year of Registration.3. Enter Place of Press.4. Click the Search button.",
+    "expectedResult": "The system should display only those Press Applications matching all selected filter criteria."
+  },
+  {
+    "sNo": 59,
+    "tcId": "TC_IPR_059",
+    "subModule": "Press Data",
+    "objective": "To verify that the Reset button clears all applied filters from the Press Application List.",
+    "preRequisite": "One or more filters should be applied.",
+    "description": "Verify Reset functionality.",
+    "steps": "1. Apply filters.2. Click the Reset button.",
+    "expectedResult": "All filters should be cleared and complete Press Application data for the selected district should be displayed."
+  },
+  {
+    "sNo": 60,
+    "tcId": "TC_IPR_060",
+    "subModule": "Press Data",
+    "objective": "To verify that all visible columns are displayed correctly in the Press Application List.",
+    "preRequisite": "Press Application records should exist.",
+    "description": "Verify column visibility.",
+    "steps": "1. Open the Press Application List.2. Verify the displayed columns.",
+    "expectedResult": "Registration Number, Owner Name, Owner Address, Capacity, Year of Registration and Place of Press should be displayed correctly."
+  },
+  {
+    "sNo": 61,
+    "tcId": "TC_IPR_061",
+    "subModule": "Press Data",
+    "objective": "To verify that the Year of Registration displayed in the list is the approval year of the Press Application.",
+    "preRequisite": "Approved Press Applications should exist.",
+    "description": "Verify Year of Registration data accuracy.",
+    "steps": "1. Open the Press Application List.2. Verify the Year of Registration against the application approval details.",
+    "expectedResult": "The Year of Registration should match the approval year of the respective Press Application."
+  },
+  {
+    "sNo": 62,
+    "tcId": "TC_IPR_062",
+    "subModule": "Press Data",
+    "objective": "To verify that the Export to Excel button is available on the Press Application List page.",
+    "preRequisite": "User must have access to the Press Application List.",
+    "description": "Verify availability of the Export to Excel option.",
+    "steps": "1. Open the Press Application List.2. Verify the Export to Excel button.",
+    "expectedResult": "The Export to Excel button should be displayed and enabled."
+  },
+  {
+    "sNo": 63,
+    "tcId": "TC_IPR_063",
+    "subModule": "Press Data",
+    "objective": "To verify that the Export to Excel functionality exports the displayed Press Application List successfully.",
+    "preRequisite": "Press Application records should be displayed.",
+    "description": "Verify Export to Excel functionality.",
+    "steps": "1. Apply filters if required.2. Click the Export to Excel button.",
+    "expectedResult": "An Excel file should be generated containing the displayed Press Application records with correct column names and data."
+  },
+  {
+    "sNo": 64,
+    "tcId": "TC_IPR_064",
+    "subModule": "Press Data",
+    "objective": "To verify that the Export to PDF button is available on the Press Application List page.",
+    "preRequisite": "User must have access to the Press Application List.",
+    "description": "Verify availability of the Export to PDF option.",
+    "steps": "1. Open the Press Application List.2. Verify the Export to PDF button.",
+    "expectedResult": "The Export to PDF button should be displayed and enabled."
+  },
+  {
+    "sNo": 65,
+    "tcId": "TC_IPR_065",
+    "subModule": "Press Data",
+    "objective": "To verify that the Export to PDF functionality exports the displayed Press Application List successfully.",
+    "preRequisite": "Press Application records should be displayed.",
+    "description": "Verify Export to PDF functionality.",
+    "steps": "1. Apply filters if required.2. Click the Export to PDF button.",
+    "expectedResult": "A PDF file should be generated containing the displayed Press Application records with correct column names and data."
+  },
+  {
+    "sNo": 66,
+    "tcId": "TC_IPR_066",
+    "subModule": "Press Data",
+    "objective": "To verify that clicking the Close Details button closes the Press Application List.",
+    "preRequisite": "Press Application List should be opened.",
+    "description": "Verify Close Details functionality.",
+    "steps": "1. Open the Press Application List.2. Click the Close Details button.",
+    "expectedResult": "The Press Application List should be closed, and the user should be returned to the district-wise Press Data page."
+  },
+  {
+    "sNo": 67,
+    "tcId": "TC_IPR_067",
+    "subModule": "Press Data",
+    "objective": "To verify that an appropriate message is displayed when no Press Applications match the applied filter criteria.",
+    "preRequisite": "No Press Applications should exist for the selected filter combination.",
+    "description": "Verify no-data scenario after filtering.",
+    "steps": "1. Apply filter criteria for which no records exist.2. Click the Search button.",
+    "expectedResult": "The system should display an appropriate \"No Data Available\" message and should not display any Press Application records."
+  },
+  {
+    "sNo": 68,
+    "tcId": "TC_IPR_068",
+    "subModule": "Press Data",
+    "objective": "To verify that the Year of Registration filter accepts only valid four-digit year values.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify validation of the Year of Registration field.",
+    "steps": "1. Enter alphabets or special characters in the Year of Registration field.2. Click the Search button.",
+    "expectedResult": "The system should accept only valid four-digit numeric year values or display an appropriate validation message."
+  },
+  {
+    "sNo": 69,
+    "tcId": "TC_IPR_069",
+    "subModule": "Press Data",
+    "objective": "To verify that future Year of Registration values are not accepted in the filter.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify validation for future year selection.",
+    "steps": "1. Enter a future year in the Year of Registration field.2. Click the Search button.",
+    "expectedResult": "The system should not return any records or should display an appropriate validation message, as future approval years are not valid."
+  },
+  {
+    "sNo": 70,
+    "tcId": "TC_IPR_070",
+    "subModule": "Press Data",
+    "objective": "To verify that the exported Excel and PDF files contain only the filtered records displayed on the screen.",
+    "preRequisite": "Filtered Press Application records should be displayed.",
+    "description": "Verify consistency between displayed data and exported data.",
+    "steps": "1. Apply one or more filters.2. Export the data in Excel and PDF formats.3. Compare the exported data with the displayed list.",
+    "expectedResult": "The exported Excel and PDF files should contain exactly the same records as displayed on the Press Application List."
+  },
+  {
+    "sNo": 71,
+    "tcId": "TC_IPR_071",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Total Active Publications page is displayed successfully for the IPR user.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. User must be logged into the application.",
+    "description": "Verify successful loading of the Total Active Publications page.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Total Active Publications page.",
+    "expectedResult": "The Total Active Publications page should be displayed successfully with all filters, summary tile and district-wise list."
+  },
+  {
+    "sNo": 72,
+    "tcId": "TC_IPR_072",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the State filter is auto-populated based on the logged-in IPR user's assigned state.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. User must be mapped to a state.",
+    "description": "Verify automatic population of the State filter.",
+    "steps": "1. Log in as an IPR user.2. Open the Total Active Publications page.3. Verify the State filter.",
+    "expectedResult": "The State filter should display the state assigned to the logged-in IPR user by default."
+  },
+  {
+    "sNo": 73,
+    "tcId": "TC_IPR_073",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the State filter is displayed as disabled for the IPR user.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify accessibility of the State filter.",
+    "steps": "1. Navigate to the Total Active Publications page.2. Attempt to modify the State filter.",
+    "expectedResult": "The State filter should remain disabled and should not allow modification."
+  },
+  {
+    "sNo": 74,
+    "tcId": "TC_IPR_074",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that complete Active Publication data is displayed by default when no filter is applied.",
+    "preRequisite": "Active Publication records should exist for the assigned state.",
+    "description": "Verify default data loading.",
+    "steps": "1. Log in as an IPR user.2. Open the Total Active Publications page without applying any filter.",
+    "expectedResult": "The system should display complete Active Publication data for the assigned state by default."
+  },
+  {
+    "sNo": 75,
+    "tcId": "TC_IPR_075",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that Active Publication data is filtered successfully based on the selected month.",
+    "preRequisite": "Active Publication records should exist for multiple months.",
+    "description": "Verify month-wise filtering.",
+    "steps": "1. Select a specific month.2. Click the Search button.",
+    "expectedResult": "Only Active Publication records belonging to the selected month should be displayed."
+  },
+  {
+    "sNo": 76,
+    "tcId": "TC_IPR_076",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that Active Publication data is filtered successfully based on the selected year.",
+    "preRequisite": "Active Publication records should exist for multiple years.",
+    "description": "Verify year-wise filtering.",
+    "steps": "1. Select a specific year.2. Click the Search button.",
+    "expectedResult": "Only Active Publication records belonging to the selected year should be displayed."
+  },
+  {
+    "sNo": 77,
+    "tcId": "TC_IPR_077",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that Active Publication data is filtered successfully based on the selected month and year.",
+    "preRequisite": "Active Publication records should exist for the selected period.",
+    "description": "Verify combined month and year filtering.",
+    "steps": "1. Select the required month and year.2. Click the Search button.",
+    "expectedResult": "Only Active Publication records matching the selected month and year should be displayed."
+  },
+  {
+    "sNo": 78,
+    "tcId": "TC_IPR_078",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Search button displays filtered Active Publication data successfully.",
+    "preRequisite": "Filter values should be available.",
+    "description": "Verify Search functionality.",
+    "steps": "1. Apply Month and Year filters.2. Click the Search button.",
+    "expectedResult": "The system should display Active Publication records matching the selected filter criteria."
+  },
+  {
+    "sNo": 79,
+    "tcId": "TC_IPR_079",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Reset button clears all applied filters.",
+    "preRequisite": "One or more filters should be applied.",
+    "description": "Verify Reset functionality.",
+    "steps": "1. Apply Month and Year filters.2. Click the Reset button.",
+    "expectedResult": "All applied filters should be cleared and complete Active Publication data should be displayed."
+  },
+  {
+    "sNo": 80,
+    "tcId": "TC_IPR_080",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the total Active Publications count is displayed correctly in the summary tile.",
+    "preRequisite": "Active Publication records should exist.",
+    "description": "Verify the Total Active Publications summary tile.",
+    "steps": "1. Navigate to the Total Active Publications page.2. Verify the Total Active Publications tile.",
+    "expectedResult": "The tile should display the total number of Active Publications for the selected criteria."
+  },
+  {
+    "sNo": 81,
+    "tcId": "TC_IPR_081",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that district-wise Active Publication count is displayed correctly.",
+    "preRequisite": "Active Publication records should exist across multiple districts.",
+    "description": "Verify district-wise Active Publication listing.",
+    "steps": "1. Navigate to the district list section.2. Verify the Active Publication count against each district.",
+    "expectedResult": "Each district should display the correct number of Active Publications."
+  },
+  {
+    "sNo": 82,
+    "tcId": "TC_IPR_082",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the sum of all district-wise Active Publication counts is equal to the total Active Publications count displayed in the summary tile.",
+    "preRequisite": "Multiple district records should exist.",
+    "description": "Verify count consistency.",
+    "steps": "1. Note the Total Active Publications count.2. Add all district-wise Active Publication counts.3. Compare both values.",
+    "expectedResult": "The sum of all district-wise counts should be equal to the Total Active Publications count."
+  },
+  {
+    "sNo": 83,
+    "tcId": "TC_IPR_083",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that clicking the Active Publication count against a district opens the corresponding Press Application List.",
+    "preRequisite": "District-wise Active Publication records should exist.",
+    "description": "Verify drill-down functionality.",
+    "steps": "1. Click the Active Publication count displayed against a district.",
+    "expectedResult": "The system should open the Press Application List containing Active Publications of the selected district."
+  },
+  {
+    "sNo": 84,
+    "tcId": "TC_IPR_084",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that only Active Publication records belonging to the selected district are displayed after drill-down.",
+    "preRequisite": "District-wise Active Publication records should exist.",
+    "description": "Verify district-specific Active Publication data.",
+    "steps": "1. Click the Active Publication count against a district.2. Verify the displayed records.",
+    "expectedResult": "Only Active Publication records belonging to the selected district should be displayed."
+  },
+  {
+    "sNo": 85,
+    "tcId": "TC_IPR_085",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that an appropriate message is displayed when no Active Publication records are available for the selected filter criteria.",
+    "preRequisite": "No Active Publication records should exist for the selected filter criteria.",
+    "description": "Verify no-data scenario after filtering.",
+    "steps": "1. Select Month and Year for which no Active Publication records exist.2. Click the Search button.",
+    "expectedResult": "The system should display an appropriate \"No Data Available\" message and should not display any district-wise records."
+  },
+  {
+    "sNo": 86,
+    "tcId": "TC_IPR_086",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Active Publications List is opened when the user clicks on the Active Publication count against a district.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. Active Publication records should exist for the selected district.",
+    "description": "Verify navigation to the Active Publications List.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Total Active Publications page.3. Click the Active Publication count against any district.",
+    "expectedResult": "The Active Publications List should be opened displaying the records of the selected district."
+  },
+  {
+    "sNo": 87,
+    "tcId": "TC_IPR_087",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that only Active Publications belonging to the selected district are displayed in the list.",
+    "preRequisite": "Active Publication records should exist for multiple districts.",
+    "description": "Verify district-specific Active Publications List.",
+    "steps": "1. Click the Active Publication count against a district.2. Verify all displayed records.",
+    "expectedResult": "Only Active Publications belonging to the selected district should be displayed."
+  },
+  {
+    "sNo": 88,
+    "tcId": "TC_IPR_088",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Title Name filter is displayed on the Active Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Title Name filter.",
+    "steps": "1. Open the Active Publications List.2. Verify the filter section.",
+    "expectedResult": "The Title Name filter should be displayed on the page."
+  },
+  {
+    "sNo": 89,
+    "tcId": "TC_IPR_089",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Language filter is displayed on the Active Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Language filter.",
+    "steps": "1. Open the Active Publications List.2. Verify the filter section.",
+    "expectedResult": "The Language filter should be displayed on the page."
+  },
+  {
+    "sNo": 90,
+    "tcId": "TC_IPR_090",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Periodicity filter is displayed on the Active Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Periodicity filter.",
+    "steps": "1. Open the Active Publications List.2. Verify the filter section.",
+    "expectedResult": "The Periodicity filter should be displayed on the page."
+  },
+  {
+    "sNo": 91,
+    "tcId": "TC_IPR_091",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Registration Number filter is displayed on the Active Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Registration Number filter.",
+    "steps": "1. Open the Active Publications List.2. Verify the filter section.",
+    "expectedResult": "The Registration Number filter should be displayed on the page."
+  },
+  {
+    "sNo": 92,
+    "tcId": "TC_IPR_092",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Title Name filter displays records matching the entered title.",
+    "preRequisite": "Active Publication records should exist with different title names.",
+    "description": "Verify Title Name filter functionality.",
+    "steps": "1. Enter a valid Title Name.2. Click the Search button.",
+    "expectedResult": "Only Active Publications matching the entered Title Name should be displayed."
+  },
+  {
+    "sNo": 93,
+    "tcId": "TC_IPR_093",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Language filter displays records matching the selected language.",
+    "preRequisite": "Active Publication records should exist in multiple languages.",
+    "description": "Verify Language filter functionality.",
+    "steps": "1. Select a Language.2. Click the Search button.",
+    "expectedResult": "Only Active Publications belonging to the selected language should be displayed."
+  },
+  {
+    "sNo": 94,
+    "tcId": "TC_IPR_094",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Periodicity filter displays records matching the selected periodicity.",
+    "preRequisite": "Active Publication records should exist with different periodicities.",
+    "description": "Verify Periodicity filter functionality.",
+    "steps": "1. Select a Periodicity.2. Click the Search button.",
+    "expectedResult": "Only Active Publications matching the selected periodicity should be displayed."
+  },
+  {
+    "sNo": 95,
+    "tcId": "TC_IPR_095",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Registration Number filter displays the matching publication record.",
+    "preRequisite": "Active Publication records should exist.",
+    "description": "Verify Registration Number filter functionality.",
+    "steps": "1. Enter a valid Registration Number.2. Click the Search button.",
+    "expectedResult": "The system should display the publication corresponding to the entered Registration Number."
+  },
+  {
+    "sNo": 96,
+    "tcId": "TC_IPR_096",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that multiple filters can be applied simultaneously on the Active Publications List.",
+    "preRequisite": "Records matching the selected filter criteria should exist.",
+    "description": "Verify combined filter functionality.",
+    "steps": "1. Enter Title Name.2. Select Language.3. Select Periodicity.4. Enter Registration Number if required.5. Click the Search button.",
+    "expectedResult": "The system should display only those Active Publications matching all selected filter criteria."
+  },
+  {
+    "sNo": 97,
+    "tcId": "TC_IPR_097",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Reset button clears all applied filters.",
+    "preRequisite": "One or more filters should be applied.",
+    "description": "Verify Reset functionality.",
+    "steps": "1. Apply one or more filters.2. Click the Reset button.",
+    "expectedResult": "All filters should be cleared and complete Active Publication data for the selected district should be displayed."
+  },
+  {
+    "sNo": 98,
+    "tcId": "TC_IPR_098",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that all visible columns are displayed correctly on the Active Publications List page.",
+    "preRequisite": "Active Publication records should exist.",
+    "description": "Verify visibility of all columns.",
+    "steps": "1. Open the Active Publications List.2. Verify all displayed columns.",
+    "expectedResult": "Title Name, Registration No., Registration Date, Language, Periodicity, Publisher Name, Owner Name, Publication State, Publication District, Status and View/History columns should be displayed correctly."
+  },
+  {
+    "sNo": 99,
+    "tcId": "TC_IPR_099",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that all column values are displayed with correct data.",
+    "preRequisite": "Active Publication records should exist.",
+    "description": "Verify accuracy of displayed publication details.",
+    "steps": "1. Open the Active Publications List.2. Compare displayed values with the corresponding publication records.",
+    "expectedResult": "All displayed column values should match the data stored in the system."
+  },
+  {
+    "sNo": 100,
+    "tcId": "TC_IPR_100",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Status column displays the correct status for each publication.",
+    "preRequisite": "Publications with Active status should exist.",
+    "description": "Verify publication status display.",
+    "steps": "1. Open the Active Publications List.2. Verify the Status column for each publication.",
+    "expectedResult": "The Status column should display the correct publication status for every record."
+  },
+  {
+    "sNo": 101,
+    "tcId": "TC_IPR_101",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Export to Excel functionality exports the displayed Active Publications successfully.",
+    "preRequisite": "Active Publication records should be displayed.",
+    "description": "Verify Export to Excel functionality.",
+    "steps": "1. Apply filters if required.2. Click the Export to Excel button.",
+    "expectedResult": "An Excel file should be generated containing the displayed Active Publication records with correct column names and data."
+  },
+  {
+    "sNo": 102,
+    "tcId": "TC_IPR_102",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Export to PDF functionality exports the displayed Active Publications successfully.",
+    "preRequisite": "Active Publication records should be displayed.",
+    "description": "Verify Export to PDF functionality.",
+    "steps": "1. Apply filters if required.2. Click the Export to PDF button.",
+    "expectedResult": "A PDF file should be generated containing the displayed Active Publication records with correct column names and data."
+  },
+  {
+    "sNo": 103,
+    "tcId": "TC_IPR_103",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that clicking the Close Details button closes the Active Publications List.",
+    "preRequisite": "Active Publications List should be opened.",
+    "description": "Verify Close Details functionality.",
+    "steps": "1. Open the Active Publications List.2. Click the Close Details button.",
+    "expectedResult": "The Active Publications List should be closed, and the user should be returned to the Total Active Publications page."
+  },
+  {
+    "sNo": 104,
+    "tcId": "TC_IPR_104",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that an appropriate message is displayed when no Active Publications match the applied filter criteria.",
+    "preRequisite": "No records should exist for the selected filter criteria.",
+    "description": "Verify no-data scenario after filtering.",
+    "steps": "1. Apply filter criteria for which no records exist.2. Click the Search button.",
+    "expectedResult": "The system should display an appropriate \"No Data Available\" message and should not display any publication records."
+  },
+  {
+    "sNo": 105,
+    "tcId": "TC_IPR_105",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the exported Excel and PDF files contain only the filtered Active Publication records displayed on the screen.",
+    "preRequisite": "Filtered records should be displayed.",
+    "description": "Verify consistency between displayed data and exported data.",
+    "steps": "1. Apply one or more filters.2. Export the data in Excel and PDF formats.3. Compare the exported data with the displayed list.",
+    "expectedResult": "The exported Excel and PDF files should contain exactly the same records as displayed on the Active Publications List."
+  },
+  {
+    "sNo": 106,
+    "tcId": "TC_IPR_106",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Registration Number filter returns an exact matching publication record.",
+    "preRequisite": "Active Publication records should exist.",
+    "description": "Verify exact match search using Registration Number.",
+    "steps": "1. Enter a valid Registration Number.2. Click the Search button.3. Verify the displayed record.",
+    "expectedResult": "The system should display only the publication having the exact Registration Number entered by the user."
+  },
+  {
+    "sNo": 107,
+    "tcId": "TC_IPR_107",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Registration Details side panel is opened when the user clicks on the Registration Number.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. Active Publication records should exist.",
+    "description": "Verify navigation to the Registration Details side panel.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Active Publications List.3. Click on any Registration Number.",
+    "expectedResult": "The Registration Details side panel should be opened successfully."
+  },
+  {
+    "sNo": 108,
+    "tcId": "TC_IPR_108",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the selected publication details are displayed in the Registration Details side panel.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify publication details displayed in the side panel.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the displayed publication details.",
+    "expectedResult": "The side panel should display details of the selected publication only."
+  },
+  {
+    "sNo": 109,
+    "tcId": "TC_IPR_109",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Registration Number is displayed correctly in the header of the side panel.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify Registration Number displayed in the header.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the Registration Number displayed in the header.",
+    "expectedResult": "The Registration Number should match the selected publication."
+  },
+  {
+    "sNo": 110,
+    "tcId": "TC_IPR_110",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Title Name is displayed correctly in the header of the side panel.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify Title Name displayed in the header.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the Title Name displayed in the header.",
+    "expectedResult": "The Title Name should match the selected publication."
+  },
+  {
+    "sNo": 111,
+    "tcId": "TC_IPR_111",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Periodicity is displayed correctly in the header of the side panel.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify Periodicity displayed in the header.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the Periodicity displayed in the header.",
+    "expectedResult": "The Periodicity should match the selected publication details."
+  },
+  {
+    "sNo": 112,
+    "tcId": "TC_IPR_112",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the \"View Certificate\" section is displayed in the Registration Details side panel.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify availability of the View Certificate section.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the available sections.",
+    "expectedResult": "The \"View Certificate\" section should be displayed successfully."
+  },
+  {
+    "sNo": 113,
+    "tcId": "TC_IPR_113",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the \"Annual Statement Filed\" section is displayed in the Registration Details side panel.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify availability of the Annual Statement Filed section.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the available sections.",
+    "expectedResult": "The \"Annual Statement Filed\" section should be displayed successfully."
+  },
+  {
+    "sNo": 114,
+    "tcId": "TC_IPR_114",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the \"Title Activity - History Logs\" section is displayed in the Registration Details side panel.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify availability of the Title Activity - History Logs section.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the available sections.",
+    "expectedResult": "The \"Title Activity - History Logs\" section should be displayed successfully."
+  },
+  {
+    "sNo": 115,
+    "tcId": "TC_IPR_115",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the \"Regularity Filed by the Publication\" section is displayed in the Registration Details side panel.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify availability of the Regularity Filed by the Publication section.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the available sections.",
+    "expectedResult": "The \"Regularity Filed by the Publication\" section should be displayed successfully."
+  },
+  {
+    "sNo": 116,
+    "tcId": "TC_IPR_116",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that all sections of the Registration Details side panel are displayed in the correct sequence.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify the display order of all sections.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the sequence of all available sections.",
+    "expectedResult": "All sections should be displayed in the configured sequence without any missing section."
+  },
+  {
+    "sNo": 117,
+    "tcId": "TC_IPR_117",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the close icon closes the Registration Details side panel successfully.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify close functionality of the side panel.",
+    "steps": "1. Open the Registration Details side panel.2. Click the Close (X) icon.",
+    "expectedResult": "The Registration Details side panel should be closed successfully, and the Active Publications List should remain displayed."
+  },
+  {
+    "sNo": 118,
+    "tcId": "TC_IPR_118",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that all section data belongs to the selected publication only.",
+    "preRequisite": "Multiple publication records should exist.",
+    "description": "Verify data consistency across all sections.",
+    "steps": "1. Open the Registration Details side panel for a publication.2. Verify the data displayed in all sections.",
+    "expectedResult": "All sections should display information corresponding only to the selected publication."
+  },
+  {
+    "sNo": 119,
+    "tcId": "TC_IPR_119",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that an appropriate message is displayed when data is unavailable for any section of the Registration Details side panel.",
+    "preRequisite": "At least one section should not have data for the selected publication.",
+    "description": "Verify handling of no-data scenarios.",
+    "steps": "1. Open the Registration Details side panel for a publication having no data in one or more sections.2. Verify the respective section.",
+    "expectedResult": "The respective section should display an appropriate \"No Data Available\" message instead of remaining blank or displaying incorrect information."
+  },
+  {
+    "sNo": 120,
+    "tcId": "TC_IPR_120",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the View Certificate section is displayed successfully.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify availability of the View Certificate section.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the View Certificate section.",
+    "expectedResult": "The View Certificate section should be displayed successfully."
+  },
+  {
+    "sNo": 121,
+    "tcId": "TC_IPR_121",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that previously issued certificates are displayed year-wise.",
+    "preRequisite": "Previous certificates should exist.",
+    "description": "Verify year-wise certificate listing.",
+    "steps": "1. Open the View Certificate section.2. Verify the displayed records.",
+    "expectedResult": "Previously issued certificates should be displayed year-wise."
+  },
+  {
+    "sNo": 122,
+    "tcId": "TC_IPR_122",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that Remarks are displayed against each certificate record.",
+    "preRequisite": "Certificate records should exist.",
+    "description": "Verify Remarks column.",
+    "steps": "1. Open the View Certificate section.2. Verify the Remarks column.",
+    "expectedResult": "Appropriate remarks should be displayed for every certificate record."
+  },
+  {
+    "sNo": 123,
+    "tcId": "TC_IPR_123",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the View option is displayed only when a certificate is available.",
+    "preRequisite": "Certificate records with generated certificates should exist.",
+    "description": "Verify View button availability.",
+    "steps": "1. Open the View Certificate section.2. Verify certificate records.",
+    "expectedResult": "The View button should be displayed only for records where a certificate is available."
+  },
+  {
+    "sNo": 124,
+    "tcId": "TC_IPR_124",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that no View option is displayed when the certificate is not generated.",
+    "preRequisite": "Certificate records without generated certificates should exist.",
+    "description": "Verify certificate visibility.",
+    "steps": "1. Open the View Certificate section.2. Verify records without certificates.",
+    "expectedResult": "No certificate View option should be displayed for those records."
+  },
+  {
+    "sNo": 125,
+    "tcId": "TC_IPR_125",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that clicking the View button opens the corresponding certificate.",
+    "preRequisite": "Certificate should be available.",
+    "description": "Verify View Certificate functionality.",
+    "steps": "1. Click the View button against any certificate.",
+    "expectedResult": "The corresponding certificate should be opened successfully."
+  },
+  {
+    "sNo": 126,
+    "tcId": "TC_IPR_126",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Annual Statement Filed section is displayed successfully.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify availability of the Annual Statement Filed section.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the Annual Statement Filed section.",
+    "expectedResult": "The Annual Statement Filed section should be displayed successfully."
+  },
+  {
+    "sNo": 127,
+    "tcId": "TC_IPR_127",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that Annual Statement status is displayed year-wise.",
+    "preRequisite": "Annual Statement records should exist.",
+    "description": "Verify year-wise Annual Statement status.",
+    "steps": "1. Open the Annual Statement Filed section.2. Verify displayed records.",
+    "expectedResult": "Annual Statement status should be displayed against each Financial Year."
+  },
+  {
+    "sNo": 128,
+    "tcId": "TC_IPR_128",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Annual Statement status is displayed as \"Yes\" when the application is CA Approved.",
+    "preRequisite": "CA Approved Annual Statement should exist.",
+    "description": "Verify CA Approved status.",
+    "steps": "1. Open the Annual Statement Filed section.2. Verify the record having CA Approved status.",
+    "expectedResult": "Status should be displayed as \"Yes\"."
+  },
+  {
+    "sNo": 129,
+    "tcId": "TC_IPR_129",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Annual Statement status is displayed as \"No\" when the application is in Draft status.",
+    "preRequisite": "Draft Annual Statement should exist.",
+    "description": "Verify Draft status.",
+    "steps": "1. Open the Annual Statement Filed section.2. Verify the Draft record.",
+    "expectedResult": "Status should be displayed as \"No\"."
+  },
+  {
+    "sNo": 130,
+    "tcId": "TC_IPR_130",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Annual Statement status is displayed as \"No\" when the application is pending CA approval.",
+    "preRequisite": "CA Pending Annual Statement should exist.",
+    "description": "Verify CA Pending status.",
+    "steps": "1. Open the Annual Statement Filed section.2. Verify the CA Pending record.",
+    "expectedResult": "Status should be displayed as \"No\"."
+  },
+  {
+    "sNo": 131,
+    "tcId": "TC_IPR_131",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Circulation Verification Data section is displayed successfully.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify availability of the Circulation Verification Data section.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the Circulation Verification Data section.",
+    "expectedResult": "The Circulation Verification Data section should be displayed successfully."
+  },
+  {
+    "sNo": 132,
+    "tcId": "TC_IPR_132",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that approved Circulation Verification figures are displayed Financial Year-wise.",
+    "preRequisite": "Approved CV applications should exist.",
+    "description": "Verify Financial Year-wise CV data.",
+    "steps": "1. Open the Circulation Verification Data section.2. Verify the displayed data.",
+    "expectedResult": "Approved circulation figures should be displayed against the respective Financial Year."
+  },
+  {
+    "sNo": 133,
+    "tcId": "TC_IPR_133",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that Circulation Verification figures are displayed only after PRGI approval.",
+    "preRequisite": "PRGI Approved CV application should exist.",
+    "description": "Verify PRGI approval dependency.",
+    "steps": "1. Verify a PRGI Approved CV application.2. Open the Circulation Verification Data section.",
+    "expectedResult": "Circulation figure should be displayed only after PRGI approval."
+  },
+  {
+    "sNo": 134,
+    "tcId": "TC_IPR_134",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that no circulation figure is displayed when the CV application is not filed, pending or rejected.",
+    "preRequisite": "CV applications in different statuses should exist.",
+    "description": "Verify non-approved CV scenarios.",
+    "steps": "1. Open the Circulation Verification Data section.2. Verify Pending, Rejected and Not Filed records.",
+    "expectedResult": "No circulation figure should be displayed for these records."
+  },
+  {
+    "sNo": 135,
+    "tcId": "TC_IPR_135",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Title Activity - History Logs section is displayed successfully.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify availability of the Title Activity - History Logs section.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the Title Activity - History Logs section.",
+    "expectedResult": "The Title Activity - History Logs section should be displayed successfully."
+  },
+  {
+    "sNo": 136,
+    "tcId": "TC_IPR_136",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the current title status is displayed correctly in the History Logs.",
+    "preRequisite": "Title activity records should exist.",
+    "description": "Verify title status.",
+    "steps": "1. Open the Title Activity - History Logs section.2. Verify displayed status.",
+    "expectedResult": "The current title status should be displayed correctly."
+  },
+  {
+    "sNo": 137,
+    "tcId": "TC_IPR_137",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the title activity date is displayed correctly.",
+    "preRequisite": "Title history should exist.",
+    "description": "Verify activity date.",
+    "steps": "1. Open the Title Activity - History Logs section.2. Verify the activity date.",
+    "expectedResult": "The correct activity date should be displayed."
+  },
+  {
+    "sNo": 138,
+    "tcId": "TC_IPR_138",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the reason for title activity is displayed correctly.",
+    "preRequisite": "Title history should exist.",
+    "description": "Verify activity reason.",
+    "steps": "1. Open the Title Activity - History Logs section.2. Verify the Reason column.",
+    "expectedResult": "The correct reason should be displayed for the title activity."
+  },
+  {
+    "sNo": 139,
+    "tcId": "TC_IPR_139",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that Title Activity is displayed only after final action is taken on the title.",
+    "preRequisite": "Publications with pending and completed title actions should exist.",
+    "description": "Verify final action dependency.",
+    "steps": "1. Verify publications having pending and completed title actions.2. Compare the displayed history.",
+    "expectedResult": "Title Activity should be displayed only when final action has been taken."
+  },
+  {
+    "sNo": 140,
+    "tcId": "TC_IPR_140",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Regularity Filed by the Publication section is displayed successfully.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify availability of the Regularity Filed by the Publication section.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the Regularity Filed by the Publication section.",
+    "expectedResult": "The Regularity Filed by the Publication section should be displayed successfully."
+  },
+  {
+    "sNo": 141,
+    "tcId": "TC_IPR_141",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that Regularity data is displayed Financial Year-wise.",
+    "preRequisite": "Regularity records should exist.",
+    "description": "Verify Financial Year-wise Regularity data.",
+    "steps": "1. Open the Regularity Filed by the Publication section.2. Verify displayed records.",
+    "expectedResult": "Regularity details should be displayed against each Financial Year."
+  },
+  {
+    "sNo": 142,
+    "tcId": "TC_IPR_142",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Periodicity is displayed correctly for each Financial Year.",
+    "preRequisite": "Regularity records should exist.",
+    "description": "Verify Periodicity display.",
+    "steps": "1. Open the Regularity Filed by the Publication section.2. Verify the Periodicity column.",
+    "expectedResult": "The correct Periodicity should be displayed for every Financial Year."
+  },
+  {
+    "sNo": 143,
+    "tcId": "TC_IPR_143",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Total Publication Days and Actual Regularity Submitted values are displayed correctly.",
+    "preRequisite": "Regularity records should exist.",
+    "description": "Verify Regularity counts.",
+    "steps": "1. Open the Regularity Filed by the Publication section.2. Verify Total Days and Actual Regularity Submitted values.",
+    "expectedResult": "Total Publication Days and Actual Regularity Submitted values should be displayed correctly."
+  },
+  {
+    "sNo": 144,
+    "tcId": "TC_IPR_144",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Remarks column displays the correct Regularity status based on the submitted publication days.",
+    "preRequisite": "Regularity records should exist.",
+    "description": "Verify Remarks generation.",
+    "steps": "1. Open the Regularity Filed by the Publication section.2. Verify the Remarks column against each Financial Year.",
+    "expectedResult": "Appropriate remarks should be displayed based on the submitted regularity data for the respective Financial Year."
+  },
+  {
+    "sNo": 145,
+    "tcId": "TC_IPR_145",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that Financial Year values are displayed in chronological order across all applicable sections.",
+    "preRequisite": "Historical publication records should exist.",
+    "description": "Verify ordering of Financial Year records.",
+    "steps": "1. Open the Registration Details side panel.2. Verify the Financial Year sequence in View Certificate, Annual Statement Filed, Circulation Verification Data and Regularity Filed sections.",
+    "expectedResult": "Financial Year records should be displayed in chronological order as configured by the system."
+  },
+  {
+    "sNo": 146,
+    "tcId": "TC_IPR_146",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that publication details displayed in the header remain unchanged while navigating through different sections of the side panel.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify consistency of header information.",
+    "steps": "1. Open the Registration Details side panel.2. Scroll through all available sections.3. Verify the publication details displayed in the header.",
+    "expectedResult": "Registration Number, Title and Periodicity should remain consistent throughout the session."
+  },
+  {
+    "sNo": 147,
+    "tcId": "TC_IPR_147",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that all displayed information belongs only to the selected publication.",
+    "preRequisite": "Multiple publication records should exist.",
+    "description": "Verify publication-specific data consistency.",
+    "steps": "1. Open the Registration Details side panel for a publication.2. Verify information displayed in every section.",
+    "expectedResult": "All displayed information should belong only to the selected publication and should not contain data of any other publication."
+  },
+  {
+    "sNo": 148,
+    "tcId": "TC_IPR_148",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Registration Details side panel displays an appropriate message when no historical information is available for any section.",
+    "preRequisite": "A publication without historical records should exist.",
+    "description": "Verify handling of empty historical data.",
+    "steps": "1. Open the Registration Details side panel for a publication having no historical records.2. Verify all sections.",
+    "expectedResult": "Sections having no records should display an appropriate \"No Data Available\" message."
+  },
+  {
+    "sNo": 149,
+    "tcId": "TC_IPR_149",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that vertical scrolling works properly when the Registration Details side panel contains large historical data.",
+    "preRequisite": "A publication with large historical records should exist.",
+    "description": "Verify scrolling behavior of the side panel.",
+    "steps": "1. Open the Registration Details side panel.2. Scroll from top to bottom.3. Scroll back to the top.",
+    "expectedResult": "The side panel should scroll smoothly and all records should remain accessible."
+  },
+  {
+    "sNo": 150,
+    "tcId": "TC_IPR_150",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that data displayed in all sections is refreshed when another Registration Number is selected.",
+    "preRequisite": "Multiple publication records should exist.",
+    "description": "Verify data refresh for another publication.",
+    "steps": "1. Open the Registration Details side panel for one publication.2. Close the side panel.3. Open another publication.4. Verify the displayed information.",
+    "expectedResult": "All sections should display data corresponding to the newly selected publication only."
+  },
+  {
+    "sNo": 151,
+    "tcId": "TC_IPR_151",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Registration Details side panel closes successfully using the Close (X) icon without affecting the Active Publications List.",
+    "preRequisite": "Registration Details side panel should be opened.",
+    "description": "Verify close functionality after viewing publication history.",
+    "steps": "1. Open the Registration Details side panel.2. Click the Close (X) icon.",
+    "expectedResult": "The side panel should close successfully, and the user should remain on the Active Publications List without any data loss or page refresh."
+  },
+  {
+    "sNo": 152,
+    "tcId": "TC_IPR_152",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Publication History Details pop-up is opened successfully when the user clicks the History icon.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. Publication records having history should exist.",
+    "description": "Verify navigation to the Publication History Details pop-up.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Active Publications List.3. Click the History icon against any publication.",
+    "expectedResult": "The Publication History Details pop-up should be opened successfully."
+  },
+  {
+    "sNo": 153,
+    "tcId": "TC_IPR_153",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the \"Certificate Registration Number Update History\" section is displayed successfully.",
+    "preRequisite": "Publication History Details pop-up should be opened.",
+    "description": "Verify availability of the Certificate Registration Number Update History section.",
+    "steps": "1. Open the Publication History Details pop-up.2. Verify the available sections.",
+    "expectedResult": "The Certificate Registration Number Update History section should be displayed successfully."
+  },
+  {
+    "sNo": 154,
+    "tcId": "TC_IPR_154",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Financial Year is displayed correctly in the Certificate Registration Number Update History section.",
+    "preRequisite": "Certificate history records should exist.",
+    "description": "Verify Financial Year data.",
+    "steps": "1. Open the Certificate Registration Number Update History section.2. Verify the Financial Year column.",
+    "expectedResult": "The Financial Year should be displayed correctly for every record."
+  },
+  {
+    "sNo": 155,
+    "tcId": "TC_IPR_155",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Registration Number is displayed correctly in the Certificate Registration Number Update History section.",
+    "preRequisite": "Certificate history records should exist.",
+    "description": "Verify Registration Number data.",
+    "steps": "1. Open the Certificate Registration Number Update History section.2. Verify the Registration Number column.",
+    "expectedResult": "The Registration Number should be displayed correctly for every record."
+  },
+  {
+    "sNo": 156,
+    "tcId": "TC_IPR_156",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Remark is displayed correctly in the Certificate Registration Number Update History section.",
+    "preRequisite": "Certificate history records should exist.",
+    "description": "Verify Remark data.",
+    "steps": "1. Open the Certificate Registration Number Update History section.2. Verify the Remark column.",
+    "expectedResult": "The appropriate Remark should be displayed for every certificate history record."
+  },
+  {
+    "sNo": 157,
+    "tcId": "TC_IPR_157",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Reason is displayed correctly in the Certificate Registration Number Update History section.",
+    "preRequisite": "Certificate history records should exist.",
+    "description": "Verify Reason data.",
+    "steps": "1. Open the Certificate Registration Number Update History section.2. Verify the Reason column.",
+    "expectedResult": "The appropriate Reason should be displayed for every certificate history record."
+  },
+  {
+    "sNo": 158,
+    "tcId": "TC_IPR_158",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that previous certificate registration numbers are displayed correctly.",
+    "preRequisite": "Previous certificate records should exist.",
+    "description": "Verify display of old certificate registration numbers.",
+    "steps": "1. Open the Certificate Registration Number Update History section.2. Verify historical certificate records.",
+    "expectedResult": "Previous certificate registration numbers should be displayed correctly along with their respective Financial Year."
+  },
+  {
+    "sNo": 159,
+    "tcId": "TC_IPR_159",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the latest certificate registration number is displayed correctly after revision or ownership transfer.",
+    "preRequisite": "Revised publication records should exist.",
+    "description": "Verify latest certificate registration number.",
+    "steps": "1. Open the Certificate Registration Number Update History section.2. Verify the latest certificate entry.",
+    "expectedResult": "The latest certificate registration number should be displayed correctly with the corresponding Remark and Reason."
+  },
+  {
+    "sNo": 160,
+    "tcId": "TC_IPR_160",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the \"Revision History of Publication\" section is displayed successfully.",
+    "preRequisite": "Publication History Details pop-up should be opened.",
+    "description": "Verify availability of the Revision History of Publication section.",
+    "steps": "1. Open the Publication History Details pop-up.2. Verify the Revision History of Publication section.",
+    "expectedResult": "The Revision History of Publication section should be displayed successfully."
+  },
+  {
+    "sNo": 161,
+    "tcId": "TC_IPR_161",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Financial Year is displayed correctly in the Revision History of Publication section.",
+    "preRequisite": "Revision history records should exist.",
+    "description": "Verify Financial Year data.",
+    "steps": "1. Open the Revision History of Publication section.2. Verify the Financial Year column.",
+    "expectedResult": "The Financial Year should be displayed correctly for every revision record."
+  },
+  {
+    "sNo": 162,
+    "tcId": "TC_IPR_162",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Remark is displayed correctly in the Revision History of Publication section.",
+    "preRequisite": "Revision history records should exist.",
+    "description": "Verify Remark data.",
+    "steps": "1. Open the Revision History of Publication section.2. Verify the Remark column.",
+    "expectedResult": "The appropriate Remark should be displayed for every revision record."
+  },
+  {
+    "sNo": 163,
+    "tcId": "TC_IPR_163",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the View icon is displayed against every available revision history record.",
+    "preRequisite": "Revision history records should exist.",
+    "description": "Verify View icon availability.",
+    "steps": "1. Open the Revision History of Publication section.2. Verify the View icon against each record.",
+    "expectedResult": "The View icon should be displayed for every revision history record."
+  },
+  {
+    "sNo": 164,
+    "tcId": "TC_IPR_164",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that clicking the View icon opens the Detailed Publication Revision Log pop-up.",
+    "preRequisite": "Revision history records should exist.",
+    "description": "Verify View functionality.",
+    "steps": "1. Open the Revision History of Publication section.2. Click the View icon against a revision record.",
+    "expectedResult": "The Detailed Publication Revision Log pop-up should be opened successfully."
+  },
+  {
+    "sNo": 165,
+    "tcId": "TC_IPR_165",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Detailed Publication Revision Log displays the correct Previous Details, Updated Details and Remark.",
+    "preRequisite": "Detailed revision records should exist.",
+    "description": "Verify revision details displayed in the Detailed Publication Revision Log.",
+    "steps": "1. Open the Detailed Publication Revision Log.2. Verify Previous Details, Updated Details and Remark.",
+    "expectedResult": "The Detailed Publication Revision Log should display the correct Previous Details, Updated Details and corresponding Remark for the selected revision."
+  },
+  {
+    "sNo": 166,
+    "tcId": "TC_IPR_166",
+    "subModule": "Total Active Publications:",
+    "objective": "To verify that the Publication History Details and Detailed Publication Revision Log pop-ups can be closed successfully.",
+    "preRequisite": "Publication History Details pop-up and Detailed Publication Revision Log should be opened.",
+    "description": "Verify close functionality of both pop-ups.",
+    "steps": "1. Open the Publication History Details pop-up.2. Open the Detailed Publication Revision Log.3. Click the Close (X) icon on both pop-ups.",
+    "expectedResult": "Both pop-ups should close successfully, and the user should be returned to the Active Publications List without any data loss."
+  },
+  {
+    "sNo": 167,
+    "tcId": "TC_IPR_167",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the Total Inactive Publications List is opened when the user clicks on the Inactive Publication count against a district.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. Inactive Publication records should exist for the selected district.",
+    "description": "Verify navigation to the Total Inactive Publications List.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Total Inactive Publications section.3. Click the Inactive Publication count against any district.",
+    "expectedResult": "The Total Inactive Publications List should be opened successfully for the selected district."
+  },
+  {
+    "sNo": 168,
+    "tcId": "TC_IPR_168",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that only currently inactive publications are displayed in the Total Inactive Publications List.",
+    "preRequisite": "Inactive Publication records should exist.",
+    "description": "Verify display of inactive publications.",
+    "steps": "1. Open the Total Inactive Publications List.2. Verify all displayed records.",
+    "expectedResult": "Only publications having the current status as \"Inactive\" should be displayed."
+  },
+  {
+    "sNo": 169,
+    "tcId": "TC_IPR_169",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that previous registration versions created due to Revision or Ownership Transfer are displayed in the Inactive Publications List.",
+    "preRequisite": "Revised or Ownership Transferred publications should exist.",
+    "description": "Verify display of previous registration versions.",
+    "steps": "1. Open the Total Inactive Publications List.2. Verify the displayed inactive publication records.",
+    "expectedResult": "Previous registration versions created after Revision or Ownership Transfer should be displayed in the list."
+  },
+  {
+    "sNo": 170,
+    "tcId": "TC_IPR_170",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the Title Name filter is displayed on the Total Inactive Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Title Name filter.",
+    "steps": "1. Open the Total Inactive Publications List.2. Verify the filter section.",
+    "expectedResult": "The Title Name filter should be displayed successfully."
+  },
+  {
+    "sNo": 171,
+    "tcId": "TC_IPR_171",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the Language filter is displayed on the Total Inactive Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Language filter.",
+    "steps": "1. Open the Total Inactive Publications List.2. Verify the filter section.",
+    "expectedResult": "The Language filter should be displayed successfully."
+  },
+  {
+    "sNo": 172,
+    "tcId": "TC_IPR_172",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the Periodicity filter is displayed on the Total Inactive Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Periodicity filter.",
+    "steps": "1. Open the Total Inactive Publications List.2. Verify the filter section.",
+    "expectedResult": "The Periodicity filter should be displayed successfully."
+  },
+  {
+    "sNo": 173,
+    "tcId": "TC_IPR_173",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the Registration Number filter is displayed on the Total Inactive Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Registration Number filter.",
+    "steps": "1. Open the Total Inactive Publications List.2. Verify the filter section.",
+    "expectedResult": "The Registration Number filter should be displayed successfully."
+  },
+  {
+    "sNo": 174,
+    "tcId": "TC_IPR_174",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the Search functionality displays records matching the applied filter criteria.",
+    "preRequisite": "Inactive Publication records matching the filter criteria should exist.",
+    "description": "Verify Search functionality.",
+    "steps": "1. Apply one or more filters.2. Click the Search button.",
+    "expectedResult": "Only records matching the applied filter criteria should be displayed."
+  },
+  {
+    "sNo": 175,
+    "tcId": "TC_IPR_175",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the Reset button clears all applied filters from the Total Inactive Publications List.",
+    "preRequisite": "One or more filters should be applied.",
+    "description": "Verify Reset functionality.",
+    "steps": "1. Apply one or more filters.2. Click the Reset button.",
+    "expectedResult": "All filters should be cleared and complete Inactive Publication data should be displayed."
+  },
+  {
+    "sNo": 176,
+    "tcId": "TC_IPR_176",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that all visible columns are displayed correctly on the Total Inactive Publications List page.",
+    "preRequisite": "Inactive Publication records should exist.",
+    "description": "Verify visibility of all columns.",
+    "steps": "1. Open the Total Inactive Publications List.2. Verify the displayed columns.",
+    "expectedResult": "Title Name, Registration No., Registration Date, Language, Periodicity, Publisher Name, Owner Name, Publication State, Publication District, Status and View/History columns should be displayed correctly."
+  },
+  {
+    "sNo": 177,
+    "tcId": "TC_IPR_177",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that all publication details are displayed correctly in the Total Inactive Publications List.",
+    "preRequisite": "Inactive Publication records should exist.",
+    "description": "Verify data accuracy.",
+    "steps": "1. Open the Total Inactive Publications List.2. Compare the displayed values with the publication records.",
+    "expectedResult": "All displayed publication details should match the system records."
+  },
+  {
+    "sNo": 178,
+    "tcId": "TC_IPR_178",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the Status column displays \"Inactive\" for every publication displayed in the list.",
+    "preRequisite": "Inactive Publication records should exist.",
+    "description": "Verify publication status.",
+    "steps": "1. Open the Total Inactive Publications List.2. Verify the Status column.",
+    "expectedResult": "The Status column should display \"Inactive\" for every publication record."
+  },
+  {
+    "sNo": 179,
+    "tcId": "TC_IPR_179",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that clicking the View/History icon opens the Publication History Details pop-up.",
+    "preRequisite": "Publication history should exist.",
+    "description": "Verify View/History functionality.",
+    "steps": "1. Open the Total Inactive Publications List.2. Click the View/History icon against a publication.",
+    "expectedResult": "The Publication History Details pop-up should be opened successfully displaying the publication history."
+  },
+  {
+    "sNo": 180,
+    "tcId": "TC_IPR_180",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the Publication History Details displayed from the Inactive Publications List correspond to the selected publication.",
+    "preRequisite": "Multiple inactive publications should exist.",
+    "description": "Verify publication-specific history.",
+    "steps": "1. Click the View/History icon against a publication.2. Verify the displayed history.",
+    "expectedResult": "The displayed Publication History Details should belong only to the selected publication."
+  },
+  {
+    "sNo": 181,
+    "tcId": "TC_IPR_181",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the Export to Excel functionality exports the displayed Inactive Publication records successfully.",
+    "preRequisite": "Inactive Publication records should be displayed.",
+    "description": "Verify Export to Excel functionality.",
+    "steps": "1. Apply filters if required.2. Click the Export to Excel button.",
+    "expectedResult": "An Excel file should be generated containing the displayed Inactive Publication records with correct column names and data."
+  },
+  {
+    "sNo": 182,
+    "tcId": "TC_IPR_182",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the Export to PDF functionality exports the displayed Inactive Publication records successfully.",
+    "preRequisite": "Inactive Publication records should be displayed.",
+    "description": "Verify Export to PDF functionality.",
+    "steps": "1. Apply filters if required.2. Click the Export to PDF button.",
+    "expectedResult": "A PDF file should be generated containing the displayed Inactive Publication records with correct column names and data."
+  },
+  {
+    "sNo": 183,
+    "tcId": "TC_IPR_183",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that clicking the Close Details button closes the Total Inactive Publications List.",
+    "preRequisite": "Total Inactive Publications List should be opened.",
+    "description": "Verify Close Details functionality.",
+    "steps": "1. Open the Total Inactive Publications List.2. Click the Close Details button.",
+    "expectedResult": "The Total Inactive Publications List should be closed successfully, and the user should be returned to the district-wise Inactive Publications summary page."
+  },
+  {
+    "sNo": 184,
+    "tcId": "TC_IPR_184",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that an appropriate message is displayed when no inactive publications match the applied filter criteria.",
+    "preRequisite": "No inactive publication records should exist for the selected filter criteria.",
+    "description": "Verify no-data scenario after filtering.",
+    "steps": "1. Apply filter criteria for which no records exist.2. Click the Search button.",
+    "expectedResult": "The system should display an appropriate \"No Data Available\" message and should not display any publication records."
+  },
+  {
+    "sNo": 185,
+    "tcId": "TC_IPR_185",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the exported Excel and PDF files contain only the filtered inactive publication records displayed on the screen.",
+    "preRequisite": "Filtered records should be displayed.",
+    "description": "Verify consistency between displayed data and exported data.",
+    "steps": "1. Apply one or more filters.2. Export the data in Excel and PDF formats.3. Compare the exported data with the displayed list.",
+    "expectedResult": "The exported Excel and PDF files should contain exactly the same records as displayed on the Total Inactive Publications List."
+  },
+  {
+    "sNo": 186,
+    "tcId": "TC_IPR_186",
+    "subModule": "Total Inactive Publications:",
+    "objective": "To verify that the Registration Number filter returns the exact inactive publication record.",
+    "preRequisite": "Inactive Publication records should exist.",
+    "description": "Verify exact match search using Registration Number.",
+    "steps": "1. Enter a valid Registration Number.2. Click the Search button.3. Verify the displayed record.",
+    "expectedResult": "The system should display only the inactive publication having the exact Registration Number entered by the user."
+  },
+  {
+    "sNo": 187,
+    "tcId": "TC_IPR_187",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Total Suspended Publications List is opened when the user clicks on the Suspended Publication count against a district.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. Suspended Publication records should exist for the selected district.",
+    "description": "Verify navigation to the Total Suspended Publications List.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Total Suspended Publications section.3. Click the Suspended Publication count against any district.",
+    "expectedResult": "The Total Suspended Publications List should be opened successfully for the selected district."
+  },
+  {
+    "sNo": 188,
+    "tcId": "TC_IPR_188",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that only currently suspended publications are displayed in the Total Suspended Publications List.",
+    "preRequisite": "Suspended Publication records should exist.",
+    "description": "Verify display of suspended publications.",
+    "steps": "1. Open the Total Suspended Publications List.2. Verify all displayed records.",
+    "expectedResult": "Only publications having the current status as \"Suspended\" should be displayed."
+  },
+  {
+    "sNo": 189,
+    "tcId": "TC_IPR_189",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Title Name filter is displayed on the Total Suspended Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Title Name filter.",
+    "steps": "1. Open the Total Suspended Publications List.2. Verify the filter section.",
+    "expectedResult": "The Title Name filter should be displayed successfully."
+  },
+  {
+    "sNo": 190,
+    "tcId": "TC_IPR_190",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Language filter is displayed on the Total Suspended Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Language filter.",
+    "steps": "1. Open the Total Suspended Publications List.2. Verify the filter section.",
+    "expectedResult": "The Language filter should be displayed successfully."
+  },
+  {
+    "sNo": 191,
+    "tcId": "TC_IPR_191",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Periodicity filter is displayed on the Total Suspended Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Periodicity filter.",
+    "steps": "1. Open the Total Suspended Publications List.2. Verify the filter section.",
+    "expectedResult": "The Periodicity filter should be displayed successfully."
+  },
+  {
+    "sNo": 192,
+    "tcId": "TC_IPR_192",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Registration Number filter is displayed on the Total Suspended Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Registration Number filter.",
+    "steps": "1. Open the Total Suspended Publications List.2. Verify the filter section.",
+    "expectedResult": "The Registration Number filter should be displayed successfully."
+  },
+  {
+    "sNo": 193,
+    "tcId": "TC_IPR_193",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Search functionality displays suspended publication records matching the applied filter criteria.",
+    "preRequisite": "Suspended Publication records matching the filter criteria should exist.",
+    "description": "Verify Search functionality.",
+    "steps": "1. Apply one or more filters.2. Click the Search button.",
+    "expectedResult": "Only suspended publication records matching the applied filter criteria should be displayed."
+  },
+  {
+    "sNo": 194,
+    "tcId": "TC_IPR_194",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Reset button clears all applied filters from the Total Suspended Publications List.",
+    "preRequisite": "One or more filters should be applied.",
+    "description": "Verify Reset functionality.",
+    "steps": "1. Apply one or more filters.2. Click the Reset button.",
+    "expectedResult": "All filters should be cleared and complete Suspended Publication data should be displayed."
+  },
+  {
+    "sNo": 195,
+    "tcId": "TC_IPR_195",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that all visible columns are displayed correctly on the Total Suspended Publications List page.",
+    "preRequisite": "Suspended Publication records should exist.",
+    "description": "Verify visibility of all columns.",
+    "steps": "1. Open the Total Suspended Publications List.2. Verify the displayed columns.",
+    "expectedResult": "Title Name, Registration No., Registration Date, Language, Periodicity, Publisher Name, Owner Name, Publication State, Publication District, Status and View/History columns should be displayed correctly."
+  },
+  {
+    "sNo": 196,
+    "tcId": "TC_IPR_196",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that all publication details are displayed correctly in the Total Suspended Publications List.",
+    "preRequisite": "Suspended Publication records should exist.",
+    "description": "Verify publication data accuracy.",
+    "steps": "1. Open the Total Suspended Publications List.2. Compare the displayed values with the publication records.",
+    "expectedResult": "All displayed publication details should match the system records."
+  },
+  {
+    "sNo": 197,
+    "tcId": "TC_IPR_197",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Status column displays \"Suspended\" for every publication displayed in the list.",
+    "preRequisite": "Suspended Publication records should exist.",
+    "description": "Verify publication status.",
+    "steps": "1. Open the Total Suspended Publications List.2. Verify the Status column.",
+    "expectedResult": "The Status column should display \"Suspended\" for every publication record."
+  },
+  {
+    "sNo": 198,
+    "tcId": "TC_IPR_198",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that clicking the View/History icon opens the Verification & Compliance Log side panel.",
+    "preRequisite": "Suspended Publication history should exist.",
+    "description": "Verify View/History functionality.",
+    "steps": "1. Open the Total Suspended Publications List.2. Click the View/History icon against any publication.",
+    "expectedResult": "The Verification & Compliance Log side panel should be opened successfully."
+  },
+  {
+    "sNo": 199,
+    "tcId": "TC_IPR_199",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Verification & Compliance Log displays details of the selected suspended publication.",
+    "preRequisite": "Multiple suspended publications should exist.",
+    "description": "Verify publication-specific Verification & Compliance Log.",
+    "steps": "1. Click the View/History icon against a suspended publication.2. Verify the displayed information.",
+    "expectedResult": "The Verification & Compliance Log should display information corresponding only to the selected suspended publication."
+  },
+  {
+    "sNo": 200,
+    "tcId": "TC_IPR_200",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Verification & Compliance Log displays the Registration Number, Title and Periodicity correctly.",
+    "preRequisite": "Verification & Compliance Log should be opened.",
+    "description": "Verify header information.",
+    "steps": "1. Open the Verification & Compliance Log.2. Verify the header information.",
+    "expectedResult": "Registration Number, Title and Periodicity should match the selected suspended publication."
+  },
+  {
+    "sNo": 201,
+    "tcId": "TC_IPR_201",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that all sections of the Verification & Compliance Log are displayed successfully.",
+    "preRequisite": "Verification & Compliance Log should be opened.",
+    "description": "Verify section availability.",
+    "steps": "1. Open the Verification & Compliance Log.2. Verify all available sections.",
+    "expectedResult": "View Certificate, Annual Statement Filed, Circulation Verification Data, Title Activity - History Logs and Regularity Filed by the Publication sections should be displayed successfully."
+  },
+  {
+    "sNo": 202,
+    "tcId": "TC_IPR_202",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Export to Excel functionality exports the displayed Suspended Publication records successfully.",
+    "preRequisite": "Suspended Publication records should be displayed.",
+    "description": "Verify Export to Excel functionality.",
+    "steps": "1. Apply filters if required.2. Click the Export to Excel button.",
+    "expectedResult": "An Excel file should be generated containing the displayed Suspended Publication records with correct column names and data."
+  },
+  {
+    "sNo": 203,
+    "tcId": "TC_IPR_203",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Export to PDF functionality exports the displayed Suspended Publication records successfully.",
+    "preRequisite": "Suspended Publication records should be displayed.",
+    "description": "Verify Export to PDF functionality.",
+    "steps": "1. Apply filters if required.2. Click the Export to PDF button.",
+    "expectedResult": "A PDF file should be generated containing the displayed Suspended Publication records with correct column names and data."
+  },
+  {
+    "sNo": 204,
+    "tcId": "TC_IPR_204",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that clicking the Close Details button closes the Total Suspended Publications List.",
+    "preRequisite": "Total Suspended Publications List should be opened.",
+    "description": "Verify Close Details functionality.",
+    "steps": "1. Open the Total Suspended Publications List.2. Click the Close Details button.",
+    "expectedResult": "The Total Suspended Publications List should be closed successfully, and the user should be returned to the district-wise Suspended Publications summary page."
+  },
+  {
+    "sNo": 205,
+    "tcId": "TC_IPR_205",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that an appropriate message is displayed when no suspended publications match the applied filter criteria.",
+    "preRequisite": "No suspended publication records should exist for the selected filter criteria.",
+    "description": "Verify no-data scenario after filtering.",
+    "steps": "1. Apply filter criteria for which no records exist.2. Click the Search button.",
+    "expectedResult": "The system should display an appropriate \"No Data Available\" message and should not display any publication records."
+  },
+  {
+    "sNo": 206,
+    "tcId": "TC_IPR_206",
+    "subModule": "Total Suspended Publication",
+    "objective": "To verify that the Registration Number filter returns the exact suspended publication record.",
+    "preRequisite": "Suspended Publication records should exist.",
+    "description": "Verify exact match search using Registration Number.",
+    "steps": "1. Enter a valid Registration Number.2. Click the Search button.3. Verify the displayed record.",
+    "expectedResult": "The system should display only the suspended publication having the exact Registration Number entered by the user."
+  },
+  {
+    "sNo": 207,
+    "tcId": "TC_IPR_207",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Total Ceased Publications List is opened when the user clicks on the Ceased Publication count against a district.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. Ceased Publication records should exist for the selected district.",
+    "description": "Verify navigation to the Total Ceased Publications List.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Total Ceased Publications section.3. Click the Ceased Publication count against any district.",
+    "expectedResult": "The Total Ceased Publications List should be opened successfully for the selected district."
+  },
+  {
+    "sNo": 208,
+    "tcId": "TC_IPR_208",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that only currently ceased publications are displayed in the Total Ceased Publications List.",
+    "preRequisite": "Ceased Publication records should exist.",
+    "description": "Verify display of ceased publications.",
+    "steps": "1. Open the Total Ceased Publications List.2. Verify all displayed records.",
+    "expectedResult": "Only publications having the current status as \"Ceased\" should be displayed."
+  },
+  {
+    "sNo": 209,
+    "tcId": "TC_IPR_209",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Title Name filter is displayed on the Total Ceased Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Title Name filter.",
+    "steps": "1. Open the Total Ceased Publications List.2. Verify the filter section.",
+    "expectedResult": "The Title Name filter should be displayed successfully."
+  },
+  {
+    "sNo": 210,
+    "tcId": "TC_IPR_210",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Language filter is displayed on the Total Ceased Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Language filter.",
+    "steps": "1. Open the Total Ceased Publications List.2. Verify the filter section.",
+    "expectedResult": "The Language filter should be displayed successfully."
+  },
+  {
+    "sNo": 211,
+    "tcId": "TC_IPR_211",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Periodicity filter is displayed on the Total Ceased Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Periodicity filter.",
+    "steps": "1. Open the Total Ceased Publications List.2. Verify the filter section.",
+    "expectedResult": "The Periodicity filter should be displayed successfully."
+  },
+  {
+    "sNo": 212,
+    "tcId": "TC_IPR_212",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Registration Number filter is displayed on the Total Ceased Publications List page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify availability of the Registration Number filter.",
+    "steps": "1. Open the Total Ceased Publications List.2. Verify the filter section.",
+    "expectedResult": "The Registration Number filter should be displayed successfully."
+  },
+  {
+    "sNo": 213,
+    "tcId": "TC_IPR_213",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Search functionality displays ceased publication records matching the applied filter criteria.",
+    "preRequisite": "Matching ceased publication records should exist.",
+    "description": "Verify Search functionality.",
+    "steps": "1. Apply one or more filters.2. Click the Search button.",
+    "expectedResult": "Only ceased publication records matching the applied filter criteria should be displayed."
+  },
+  {
+    "sNo": 214,
+    "tcId": "TC_IPR_214",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Reset button clears all applied filters from the Total Ceased Publications List.",
+    "preRequisite": "One or more filters should be applied.",
+    "description": "Verify Reset functionality.",
+    "steps": "1. Apply one or more filters.2. Click the Reset button.",
+    "expectedResult": "All filters should be cleared and complete ceased publication data should be displayed."
+  },
+  {
+    "sNo": 215,
+    "tcId": "TC_IPR_215",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that all visible columns are displayed correctly on the Total Ceased Publications List page.",
+    "preRequisite": "Ceased Publication records should exist.",
+    "description": "Verify visibility of all columns.",
+    "steps": "1. Open the Total Ceased Publications List.2. Verify the displayed columns.",
+    "expectedResult": "Title Name, Registration No., Registration Date, Language, Periodicity, Publisher Name, Owner Name, Publication State, Publication District, Status and View/History columns should be displayed correctly."
+  },
+  {
+    "sNo": 216,
+    "tcId": "TC_IPR_216",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that all publication details are displayed correctly in the Total Ceased Publications List.",
+    "preRequisite": "Ceased Publication records should exist.",
+    "description": "Verify publication data accuracy.",
+    "steps": "1. Open the Total Ceased Publications List.2. Compare the displayed values with the publication records.",
+    "expectedResult": "All displayed publication details should match the system records."
+  },
+  {
+    "sNo": 217,
+    "tcId": "TC_IPR_217",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Status column displays \"Ceased\" for every publication displayed in the list.",
+    "preRequisite": "Ceased Publication records should exist.",
+    "description": "Verify publication status.",
+    "steps": "1. Open the Total Ceased Publications List.2. Verify the Status column.",
+    "expectedResult": "The Status column should display \"Ceased\" for every publication record."
+  },
+  {
+    "sNo": 218,
+    "tcId": "TC_IPR_218",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that clicking the Registration Number opens the Verification & Compliance Log side panel.",
+    "preRequisite": "Ceased Publication records should exist.",
+    "description": "Verify Registration Number functionality.",
+    "steps": "1. Open the Total Ceased Publications List.2. Click the Registration Number of any publication.",
+    "expectedResult": "The Verification & Compliance Log side panel should be opened successfully."
+  },
+  {
+    "sNo": 219,
+    "tcId": "TC_IPR_219",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Verification & Compliance Log displays the correct Registration Number, Title and Periodicity.",
+    "preRequisite": "Verification & Compliance Log should be opened.",
+    "description": "Verify header details.",
+    "steps": "1. Open the Verification & Compliance Log.2. Verify the header information.",
+    "expectedResult": "Registration Number, Title and Periodicity should match the selected ceased publication."
+  },
+  {
+    "sNo": 220,
+    "tcId": "TC_IPR_220",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that all sections of the Verification & Compliance Log are displayed successfully.",
+    "preRequisite": "Verification & Compliance Log should be opened.",
+    "description": "Verify section availability.",
+    "steps": "1. Open the Verification & Compliance Log.2. Verify all available sections.",
+    "expectedResult": "View Certificate, Annual Statement Filed, Circulation Verification Data, Title Activity - History Logs and Regularity Filed by the Publication sections should be displayed successfully."
+  },
+  {
+    "sNo": 221,
+    "tcId": "TC_IPR_221",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that clicking the View/History icon opens the Publication History Details pop-up.",
+    "preRequisite": "Publication history should exist.",
+    "description": "Verify View/History functionality.",
+    "steps": "1. Open the Total Ceased Publications List.2. Click the View/History icon against any publication.",
+    "expectedResult": "The Publication History Details pop-up should be opened successfully."
+  },
+  {
+    "sNo": 222,
+    "tcId": "TC_IPR_222",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Certificate Registration Number Update History section is displayed in the Publication History Details pop-up.",
+    "preRequisite": "Publication History Details pop-up should be opened.",
+    "description": "Verify Certificate Registration Number Update History section.",
+    "steps": "1. Open the Publication History Details pop-up.2. Verify the Certificate Registration Number Update History section.",
+    "expectedResult": "The Certificate Registration Number Update History section should display the certificate history correctly."
+  },
+  {
+    "sNo": 223,
+    "tcId": "TC_IPR_223",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Revision History of Publication section is displayed in the Publication History Details pop-up.",
+    "preRequisite": "Publication History Details pop-up should be opened.",
+    "description": "Verify Revision History of Publication section.",
+    "steps": "1. Open the Publication History Details pop-up.2. Verify the Revision History of Publication section.",
+    "expectedResult": "The Revision History of Publication section should display revision history correctly."
+  },
+  {
+    "sNo": 224,
+    "tcId": "TC_IPR_224",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that clicking the View button in the Revision History section opens the Detailed Publication Revision Log.",
+    "preRequisite": "Revision history records should exist.",
+    "description": "Verify revision details functionality.",
+    "steps": "1. Open the Publication History Details pop-up.2. Click the View button against any revision record.",
+    "expectedResult": "The Detailed Publication Revision Log should be opened successfully displaying Previous Details, Updated Details and Remark."
+  },
+  {
+    "sNo": 225,
+    "tcId": "TC_IPR_225",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Export to Excel functionality exports the displayed ceased publication records successfully.",
+    "preRequisite": "Ceased Publication records should be displayed.",
+    "description": "Verify Export to Excel functionality.",
+    "steps": "1. Apply filters if required.2. Click the Export to Excel button.",
+    "expectedResult": "An Excel file should be generated containing the displayed ceased publication records with correct column names and data."
+  },
+  {
+    "sNo": 226,
+    "tcId": "TC_IPR_226",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Export to PDF functionality exports the displayed ceased publication records successfully.",
+    "preRequisite": "Ceased Publication records should be displayed.",
+    "description": "Verify Export to PDF functionality.",
+    "steps": "1. Apply filters if required.2. Click the Export to PDF button.",
+    "expectedResult": "A PDF file should be generated containing the displayed ceased publication records with correct column names and data."
+  },
+  {
+    "sNo": 227,
+    "tcId": "TC_IPR_227",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that clicking the Close Details button closes the Total Ceased Publications List.",
+    "preRequisite": "Total Ceased Publications List should be opened.",
+    "description": "Verify Close Details functionality.",
+    "steps": "1. Open the Total Ceased Publications List.2. Click the Close Details button.",
+    "expectedResult": "The Total Ceased Publications List should be closed successfully, and the user should be returned to the district-wise Ceased Publications summary page."
+  },
+  {
+    "sNo": 228,
+    "tcId": "TC_IPR_228",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that an appropriate message is displayed when no ceased publications match the applied filter criteria.",
+    "preRequisite": "No ceased publication records should exist for the selected filter criteria.",
+    "description": "Verify no-data scenario after filtering.",
+    "steps": "1. Apply filter criteria for which no records exist.2. Click the Search button.",
+    "expectedResult": "The system should display an appropriate \"No Data Available\" message and should not display any publication records."
+  },
+  {
+    "sNo": 229,
+    "tcId": "TC_IPR_229",
+    "subModule": "Total Ceased Publications",
+    "objective": "To verify that the Registration Number filter returns the exact ceased publication record.",
+    "preRequisite": "Ceased Publication records should exist.",
+    "description": "Verify exact match search using Registration Number.",
+    "steps": "1. Enter a valid Registration Number.2. Click the Search button.3. Verify the displayed record.",
+    "expectedResult": "The system should display only the ceased publication having the exact Registration Number entered by the user."
+  },
+  {
+    "sNo": 230,
+    "tcId": "TC_IPR_230",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the Specified Authority Onboarded Status page is displayed successfully for the IPR user.",
+    "preRequisite": "1. User must have valid IPR login credentials.2. User must be logged into the application.",
+    "description": "Verify successful loading of the Specified Authority Onboarded Status page.",
+    "steps": "1. Log in as an IPR user.2. Navigate to the Specified Authority Onboarded Status page.",
+    "expectedResult": "The page should be displayed successfully showing district-wise Specified Authority Onboarded Status."
+  },
+  {
+    "sNo": 231,
+    "tcId": "TC_IPR_231",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that only districts belonging to the logged-in IPR user's assigned state are displayed.",
+    "preRequisite": "IPR user must be mapped to a state.",
+    "description": "Verify state-wise district display.",
+    "steps": "1. Log in as an IPR user.2. Open the Specified Authority Onboarded Status page.3. Verify the displayed districts.",
+    "expectedResult": "Only districts belonging to the assigned state should be displayed."
+  },
+  {
+    "sNo": 232,
+    "tcId": "TC_IPR_232",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the State name is displayed correctly in the district hierarchy.",
+    "preRequisite": "State and district mapping should exist.",
+    "description": "Verify State name display.",
+    "steps": "1. Open the Specified Authority Onboarded Status page.2. Verify the displayed State name.",
+    "expectedResult": "The correct State name should be displayed."
+  },
+  {
+    "sNo": 233,
+    "tcId": "TC_IPR_233",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that all districts of the selected state are displayed correctly.",
+    "preRequisite": "District mapping should exist for the selected state.",
+    "description": "Verify district listing.",
+    "steps": "1. Expand the State node.2. Verify all displayed districts.",
+    "expectedResult": "All mapped districts of the selected state should be displayed correctly."
+  },
+  {
+    "sNo": 234,
+    "tcId": "TC_IPR_234",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the DM On-boarded Status column is displayed successfully.",
+    "preRequisite": "District records should exist.",
+    "description": "Verify DM On-boarded Status column.",
+    "steps": "1. Open the Specified Authority Onboarded Status page.2. Verify the DM On-boarded Status column.",
+    "expectedResult": "The DM On-boarded Status column should be displayed successfully."
+  },
+  {
+    "sNo": 235,
+    "tcId": "TC_IPR_235",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the status is displayed as \"Yes\" when the DM account has been created.",
+    "preRequisite": "DM account should exist for one or more districts.",
+    "description": "Verify Yes status.",
+    "steps": "1. Open the Specified Authority Onboarded Status page.2. Verify districts having created DM accounts.",
+    "expectedResult": "The DM On-boarded Status should be displayed as \"Yes\"."
+  },
+  {
+    "sNo": 236,
+    "tcId": "TC_IPR_236",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the status is displayed as \"No\" when the DM account has not been created.",
+    "preRequisite": "One or more districts should not have a DM account.",
+    "description": "Verify No status.",
+    "steps": "1. Open the Specified Authority Onboarded Status page.2. Verify districts where no DM account exists.",
+    "expectedResult": "The DM On-boarded Status should be displayed as \"No\"."
+  },
+  {
+    "sNo": 237,
+    "tcId": "TC_IPR_237",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the \"Yes\" status is displayed as a clickable link.",
+    "preRequisite": "At least one district should have DM On-boarded Status as \"Yes\".",
+    "description": "Verify clickable Yes status.",
+    "steps": "1. Open the page.2. Verify the \"Yes\" status.",
+    "expectedResult": "The \"Yes\" status should be displayed as a clickable link."
+  },
+  {
+    "sNo": 238,
+    "tcId": "TC_IPR_238",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that clicking the \"Yes\" status opens the DM Profile Details side panel.",
+    "preRequisite": "At least one district should have DM On-boarded Status as \"Yes\".",
+    "description": "Verify DM Profile Details navigation.",
+    "steps": "1. Click the \"Yes\" link against any district.",
+    "expectedResult": "The DM Profile Details side panel should be opened successfully."
+  },
+  {
+    "sNo": 239,
+    "tcId": "TC_IPR_239",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the DM Profile Details side panel displays the correct DM Name and Designation.",
+    "preRequisite": "DM Profile Details side panel should be opened.",
+    "description": "Verify profile header information.",
+    "steps": "1. Open the DM Profile Details side panel.2. Verify the displayed Name and Designation.",
+    "expectedResult": "The correct DM Name and Designation should be displayed."
+  },
+  {
+    "sNo": 240,
+    "tcId": "TC_IPR_240",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the District field is displayed correctly in the DM Profile Details side panel.",
+    "preRequisite": "DM Profile Details side panel should be opened.",
+    "description": "Verify District information.",
+    "steps": "1. Open the DM Profile Details side panel.2. Verify the District field.",
+    "expectedResult": "The correct District name should be displayed."
+  },
+  {
+    "sNo": 241,
+    "tcId": "TC_IPR_241",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the Phone Number is displayed correctly in the DM Profile Details side panel.",
+    "preRequisite": "DM Profile Details side panel should be opened.",
+    "description": "Verify Phone Number information.",
+    "steps": "1. Open the DM Profile Details side panel.2. Verify the Phone Number field.",
+    "expectedResult": "The correct Phone Number should be displayed."
+  },
+  {
+    "sNo": 242,
+    "tcId": "TC_IPR_242",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the Email ID is displayed correctly in the DM Profile Details side panel.",
+    "preRequisite": "DM Profile Details side panel should be opened.",
+    "description": "Verify Email ID information.",
+    "steps": "1. Open the DM Profile Details side panel.2. Verify the Email ID field.",
+    "expectedResult": "The correct Email ID should be displayed."
+  },
+  {
+    "sNo": 243,
+    "tcId": "TC_IPR_243",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the Last Login information is displayed correctly in the DM Profile Details side panel.",
+    "preRequisite": "DM Profile Details side panel should be opened.",
+    "description": "Verify Last Login information.",
+    "steps": "1. Open the DM Profile Details side panel.2. Verify the Last Login field.",
+    "expectedResult": "The correct Last Login date and time should be displayed."
+  },
+  {
+    "sNo": 244,
+    "tcId": "TC_IPR_244",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that clicking the Close (X) icon closes the DM Profile Details side panel successfully.",
+    "preRequisite": "DM Profile Details side panel should be opened.",
+    "description": "Verify Close functionality.",
+    "steps": "1. Open the DM Profile Details side panel.2. Click the Close (X) icon.",
+    "expectedResult": "The DM Profile Details side panel should close successfully and the user should return to the Specified Authority Onboarded Status page."
+  },
+  {
+    "sNo": 245,
+    "tcId": "TC_IPR_245",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the Export button is displayed on the Specified Authority Onboarded Status page.",
+    "preRequisite": "User must be logged into the application.",
+    "description": "Verify Export button availability.",
+    "steps": "1. Open the Specified Authority Onboarded Status page.2. Verify the Export button.",
+    "expectedResult": "The Export button should be displayed and enabled."
+  },
+  {
+    "sNo": 246,
+    "tcId": "TC_IPR_246",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that clicking the Export button downloads the district-wise Onboarded Status report in Excel format.",
+    "preRequisite": "District-wise data should be available.",
+    "description": "Verify Export functionality.",
+    "steps": "1. Open the Specified Authority Onboarded Status page.2. Click the Export button.",
+    "expectedResult": "An Excel file should be downloaded successfully containing the displayed district-wise Onboarded Status data."
+  },
+  {
+    "sNo": 247,
+    "tcId": "TC_IPR_247",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the exported Excel file contains correct district names and DM On-boarded Status values.",
+    "preRequisite": "Exported Excel file should be generated successfully.",
+    "description": "Verify exported data accuracy.",
+    "steps": "1. Export the report.2. Open the Excel file.3. Compare the exported data with the displayed records.",
+    "expectedResult": "The exported Excel file should contain the correct district names and corresponding DM On-boarded Status values."
+  },
+  {
+    "sNo": 248,
+    "tcId": "TC_IPR_248",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that clicking the \"No\" status does not open the DM Profile Details side panel.",
+    "preRequisite": "At least one district should have DM On-boarded Status as \"No\".",
+    "description": "Verify non-clickable No status.",
+    "steps": "1. Open the Specified Authority Onboarded Status page.2. Click the \"No\" status against any district.",
+    "expectedResult": "No action should be performed, and the DM Profile Details side panel should not be opened."
+  },
+  {
+    "sNo": 249,
+    "tcId": "TC_IPR_249",
+    "subModule": "SA Onboard Status",
+    "objective": "To verify that the displayed Onboarded Status data belongs only to the logged-in IPR user's assigned state.",
+    "preRequisite": "Data should exist for multiple states.",
+    "description": "Verify state-level data restriction.",
+    "steps": "1. Log in as an IPR user.2. Open the Specified Authority Onboarded Status page.3. Verify the displayed records.",
+    "expectedResult": "Only districts belonging to the logged-in IPR user's assigned state should be displayed."
+  }
+]

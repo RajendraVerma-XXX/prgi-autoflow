@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-08T09-13-23-007Z",
+  "startedAt": "2026-12-08T09:13:23.007Z",
+  "finishedAt": "2026-12-08T09:14:31.176Z",
+  "durationMs": 68169,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Complete Publisher Profile",
+      "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\publisher-profile\\specs\\publisher-profile.spec.ts",
+      "project": "publisher-profile",
+      "status": "failed",
+      "durationMs": 46344,
+      "errors": [
+        "Error: [CONSENT] Declaration checkbox was clicked but final checked state is false: \"I hereby declare that above entered information is valid and authenticated.\""
+      ]
+    }
+  ]
+}

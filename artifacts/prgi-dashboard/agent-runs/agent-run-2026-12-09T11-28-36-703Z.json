@@ -1,0 +1,26 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-09T11-28-36-703Z",
+  "startedAt": "2026-12-09T11:28:36.703Z",
+  "finishedAt": "2026-12-09T11:29:49.486Z",
+  "durationMs": 72783,
+  "status": "failed",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "title": "Periodical Ceasing - Submit Request",
+      "file": "D:\\Prgi-autoflow-updated\\Prgi-autoflow\\src\\modules\\prgi\\ceasing\\specs\\Prgi.webapplication.ceasing.request.spec.ts",
+      "project": "ceasing-request",
+      "status": "failed",
+      "durationMs": 39753,
+      "errors": [
+        "Error: [ceasing] Registration heading or exact clickable Registration entry was not uniquely identified. URL=http://35.244.3.22/rni-uat/#/auth/dashboard. Headings=[{\"tag\":\"h4\",\"text\":\"Dashboard\"},{\"tag\":\"h5\",\"text\":\"verified_user\"},{\"tag\":\"h5\",\"text\":\"home\"},{\"tag\":\"h5\",\"text\":\"home\"},{\"tag\":\"h5\",\"text\":\"live_help\"},{\"tag\":\"h5\",\"text\":\"view_headline\"},{\"tag\":\"h5\",\"text\":\"person_add\"},{\"tag\":\"h5\",\"text\":\"how_to_reg\"},{\"tag\":\"h5\",\"text\":\"assignment\"}]"
+      ]
+    }
+  ]
+}

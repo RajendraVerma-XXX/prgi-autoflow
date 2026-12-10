@@ -1,0 +1,10 @@
+{
+  "workflow": "application-title-registration",
+  "status": "failed",
+  "startedAt": "2026-12-08T12:14:50.463Z",
+  "finishedAt": "2026-12-08T12:15:28.863Z",
+  "durationMs": 38400,
+  "message": "Workflow exited with code 1",
+  "exitCode": 1,
+  "environment": "mou"
+}

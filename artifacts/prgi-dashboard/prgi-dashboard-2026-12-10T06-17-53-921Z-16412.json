@@ -1,0 +1,80 @@
+{
+  "metadata": {
+    "runId": "2026-12-10T06-17-53-921Z-16412",
+    "projectName": "PRGI Automation",
+    "application": "RNI Portal",
+    "applicationVersion": "Not supplied",
+    "environment": "uat",
+    "branch": "Not supplied",
+    "commit": "Not supplied",
+    "pipeline": "Local / unspecified",
+    "runUrl": "Not supplied",
+    "build": "Local Execution",
+    "host": "UTL-LPT-4189",
+    "platform": "win32 10.0.19045",
+    "nodeVersion": "v18.20.8",
+    "playwrightVersion": "1.61.1",
+    "workers": 1,
+    "startedAt": "2026-12-10T06:18:27.247Z",
+    "endedAt": "2026-12-10T06:18:27.297Z",
+    "runnerStatus": "failed",
+    "discoveredTests": 0,
+    "projects": []
+  },
+  "summary": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "timedOut": 0,
+    "passRate": 0,
+    "failureRate": 0,
+    "durationMs": 0,
+    "averageDurationMs": 0,
+    "medianDurationMs": 0,
+    "slowestDurationMs": 0,
+    "discovered": 0,
+    "notRun": 0
+  },
+  "qualityGate": {
+    "status": "NO DATA",
+    "failedOrTimedOut": 0,
+    "rule": "Review required when failed or timed-out tests exist"
+  },
+  "projectSummary": [],
+  "moduleSummary": [],
+  "achievements": {
+    "uniqueAutomatedTestsInThisRun": 0,
+    "workflowsRepresentedInThisRun": 0,
+    "projectsExecutedInThisRun": 0,
+    "testsWithStepData": 0,
+    "note": "Execution-derived indicators only. Total application coverage and reusable-component counts require an independently maintained inventory."
+  },
+  "failureCategories": {},
+  "failures": [],
+  "flakyTests": [],
+  "slowestTests": [],
+  "retryCount": 0,
+  "previousRun": {
+    "runId": "2026-12-10T05-28-34-411Z-1968",
+    "endedAt": "2026-12-10T05:28:46.587Z",
+    "summary": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 0,
+      "durationMs": 0,
+      "averageDurationMs": 0,
+      "medianDurationMs": 0,
+      "slowestDurationMs": 0,
+      "discovered": 0,
+      "notRun": 0
+    }
+  },
+  "tests": []
+}

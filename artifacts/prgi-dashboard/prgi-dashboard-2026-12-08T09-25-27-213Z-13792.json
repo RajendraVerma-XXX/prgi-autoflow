@@ -1,0 +1,1068 @@
+{
+  "metadata": {
+    "runId": "2026-12-08T09-25-27-213Z-13792",
+    "projectName": "PRGI Automation",
+    "application": "RNI Portal",
+    "applicationVersion": "Not supplied",
+    "environment": "uat",
+    "branch": "Not supplied",
+    "commit": "Not supplied",
+    "pipeline": "Local / unspecified",
+    "runUrl": "Not supplied",
+    "build": "Local Execution",
+    "host": "UTL-LPT-4189",
+    "platform": "win32 10.0.19045",
+    "nodeVersion": "v18.20.8",
+    "playwrightVersion": "1.61.1",
+    "workers": 1,
+    "startedAt": "2026-12-08T09:25:35.515Z",
+    "endedAt": "2026-12-08T09:25:44.274Z",
+    "runnerStatus": "failed",
+    "discoveredTests": 1,
+    "projects": [
+      "registration-part-a"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "flaky": 0,
+    "timedOut": 0,
+    "passRate": 0,
+    "failureRate": 100,
+    "durationMs": 914,
+    "averageDurationMs": 914,
+    "medianDurationMs": 914,
+    "slowestDurationMs": 914,
+    "discovered": 1,
+    "notRun": 0
+  },
+  "qualityGate": {
+    "status": "REVIEW REQUIRED",
+    "failedOrTimedOut": 1,
+    "rule": "Review required when failed or timed-out tests exist"
+  },
+  "projectSummary": [
+    {
+      "name": "registration-part-a",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 914,
+      "averageDurationMs": 914,
+      "medianDurationMs": 914,
+      "slowestDurationMs": 914
+    }
+  ],
+  "moduleSummary": [
+    {
+      "module": "Registration Part A",
+      "projects": [
+        "registration-part-a"
+      ],
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "durationMs": 914,
+      "passRate": 0,
+      "failureRate": 100
+    }
+  ],
+  "achievements": {
+    "uniqueAutomatedTestsInThisRun": 1,
+    "workflowsRepresentedInThisRun": 1,
+    "projectsExecutedInThisRun": 1,
+    "testsWithStepData": 1,
+    "note": "Execution-derived indicators only. Total application coverage and reusable-component counts require an independently maintained inventory."
+  },
+  "failureCategories": {
+    "Unclassified — review required": 1
+  },
+  "failures": [
+    {
+      "id": "c9f6e0687a5a755db8b2-4a6bd38308b258751ca9",
+      "title": "End-to-End Publication Title Verification Pipeline",
+      "titlePath": [
+        "",
+        "registration-part-a",
+        "modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+        "RNI Registration Part-A",
+        "End-to-End Publication Title Verification Pipeline"
+      ],
+      "suite": "registration-part-a / modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts / RNI Registration Part-A",
+      "project": "registration-part-a",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 914,
+      "retry": 0,
+      "location": {
+        "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+        "line": 15,
+        "column": 7
+      },
+      "error": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.",
+      "stack": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.\n    at requireOwnerProfileCompleted (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\workflows\\owner-profile-state.ts:36:11)\n    at run_Registration_PartA_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\workflows\\Registration_PartA.workflow.ts:20:57)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:56:11\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:55:9",
+      "attachments": [
+        {
+          "name": "registration-part-a-error.txt",
+          "contentType": "text/plain",
+          "path": null,
+          "bodyBytes": 3463
+        },
+        {
+          "name": "registration-part-a-failure.png",
+          "contentType": "image/png",
+          "path": null,
+          "bodyBytes": 4027
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "RNI Registration Part-A",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Publication Title Verification Pipeline",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-mode",
+          "description": "End-to-End",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-id",
+          "description": "c9f6e0687a5a755db8b2-4a6bd38308b258751ca9"
+        },
+        {
+          "type": "workflow-status",
+          "description": "Failed"
+        },
+        {
+          "type": "workflow-error",
+          "description": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A."
+        }
+      ],
+      "startedAt": "2026-12-08T09:25:37.101Z",
+      "endedAt": "2026-12-08T09:25:38.612Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 914,
+          "error": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.",
+          "stack": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.\n    at requireOwnerProfileCompleted (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\workflows\\owner-profile-state.ts:36:11)\n    at run_Registration_PartA_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\workflows\\Registration_PartA.workflow.ts:20:57)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:56:11\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:55:9",
+          "attachments": [
+            {
+              "name": "registration-part-a-error.txt",
+              "contentType": "text/plain",
+              "path": null,
+              "bodyBytes": 3463
+            },
+            {
+              "name": "registration-part-a-failure.png",
+              "contentType": "image/png",
+              "path": null,
+              "bodyBytes": 4027
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T09:25:37.101Z",
+          "endedAt": "2026-12-08T09:25:38.612Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 765,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 287,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 282,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 80,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 62,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 366,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 362,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Execute Publication Title Verification Pipeline",
+          "category": "test.step",
+          "durationMs": 12,
+          "error": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 55,
+            "column": 9
+          }
+        },
+        {
+          "title": "Attach \"registration-part-a-error.txt\"",
+          "category": "test.attach",
+          "durationMs": 6,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 87,
+            "column": 24
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 132,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 98,
+            "column": 12
+          }
+        },
+        {
+          "title": "Attach \"registration-part-a-failure.png\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 105,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 292,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 214,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 162,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 186,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 179,
+          "error": "",
+          "location": null
+        }
+      ],
+      "category": "Unclassified — review required"
+    }
+  ],
+  "flakyTests": [],
+  "slowestTests": [
+    {
+      "id": "c9f6e0687a5a755db8b2-4a6bd38308b258751ca9",
+      "title": "End-to-End Publication Title Verification Pipeline",
+      "titlePath": [
+        "",
+        "registration-part-a",
+        "modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+        "RNI Registration Part-A",
+        "End-to-End Publication Title Verification Pipeline"
+      ],
+      "suite": "registration-part-a / modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts / RNI Registration Part-A",
+      "project": "registration-part-a",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 914,
+      "retry": 0,
+      "location": {
+        "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+        "line": 15,
+        "column": 7
+      },
+      "error": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.",
+      "stack": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.\n    at requireOwnerProfileCompleted (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\workflows\\owner-profile-state.ts:36:11)\n    at run_Registration_PartA_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\workflows\\Registration_PartA.workflow.ts:20:57)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:56:11\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:55:9",
+      "attachments": [
+        {
+          "name": "registration-part-a-error.txt",
+          "contentType": "text/plain",
+          "path": null,
+          "bodyBytes": 3463
+        },
+        {
+          "name": "registration-part-a-failure.png",
+          "contentType": "image/png",
+          "path": null,
+          "bodyBytes": 4027
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "RNI Registration Part-A",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Publication Title Verification Pipeline",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-mode",
+          "description": "End-to-End",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-id",
+          "description": "c9f6e0687a5a755db8b2-4a6bd38308b258751ca9"
+        },
+        {
+          "type": "workflow-status",
+          "description": "Failed"
+        },
+        {
+          "type": "workflow-error",
+          "description": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A."
+        }
+      ],
+      "startedAt": "2026-12-08T09:25:37.101Z",
+      "endedAt": "2026-12-08T09:25:38.612Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 914,
+          "error": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.",
+          "stack": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.\n    at requireOwnerProfileCompleted (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\workflows\\owner-profile-state.ts:36:11)\n    at run_Registration_PartA_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\workflows\\Registration_PartA.workflow.ts:20:57)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:56:11\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:55:9",
+          "attachments": [
+            {
+              "name": "registration-part-a-error.txt",
+              "contentType": "text/plain",
+              "path": null,
+              "bodyBytes": 3463
+            },
+            {
+              "name": "registration-part-a-failure.png",
+              "contentType": "image/png",
+              "path": null,
+              "bodyBytes": 4027
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T09:25:37.101Z",
+          "endedAt": "2026-12-08T09:25:38.612Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 765,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 287,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 282,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 80,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 62,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 366,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 362,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Execute Publication Title Verification Pipeline",
+          "category": "test.step",
+          "durationMs": 12,
+          "error": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 55,
+            "column": 9
+          }
+        },
+        {
+          "title": "Attach \"registration-part-a-error.txt\"",
+          "category": "test.attach",
+          "durationMs": 6,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 87,
+            "column": 24
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 132,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 98,
+            "column": 12
+          }
+        },
+        {
+          "title": "Attach \"registration-part-a-failure.png\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 105,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 292,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 214,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 162,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 186,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 179,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ],
+  "retryCount": 0,
+  "previousRun": {
+    "runId": "2026-12-08T09-19-22-753Z-6964",
+    "endedAt": "2026-12-08T09:20:28.152Z",
+    "summary": {
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "timedOut": 0,
+      "passRate": 0,
+      "failureRate": 100,
+      "durationMs": 43688,
+      "averageDurationMs": 43688,
+      "medianDurationMs": 43688,
+      "slowestDurationMs": 43688,
+      "discovered": 1,
+      "notRun": 0
+    }
+  },
+  "tests": [
+    {
+      "id": "c9f6e0687a5a755db8b2-4a6bd38308b258751ca9",
+      "title": "End-to-End Publication Title Verification Pipeline",
+      "titlePath": [
+        "",
+        "registration-part-a",
+        "modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+        "RNI Registration Part-A",
+        "End-to-End Publication Title Verification Pipeline"
+      ],
+      "suite": "registration-part-a / modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts / RNI Registration Part-A",
+      "project": "registration-part-a",
+      "status": "failed",
+      "rawStatus": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 914,
+      "retry": 0,
+      "location": {
+        "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+        "line": 15,
+        "column": 7
+      },
+      "error": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.",
+      "stack": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.\n    at requireOwnerProfileCompleted (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\workflows\\owner-profile-state.ts:36:11)\n    at run_Registration_PartA_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\workflows\\Registration_PartA.workflow.ts:20:57)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:56:11\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:55:9",
+      "attachments": [
+        {
+          "name": "registration-part-a-error.txt",
+          "contentType": "text/plain",
+          "path": null,
+          "bodyBytes": 3463
+        },
+        {
+          "name": "registration-part-a-failure.png",
+          "contentType": "image/png",
+          "path": null,
+          "bodyBytes": 4027
+        },
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\test-failed-1.png",
+          "bodyBytes": null
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\video.webm",
+          "bodyBytes": null
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\error-context.md",
+          "bodyBytes": null
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\trace.zip",
+          "bodyBytes": null
+        }
+      ],
+      "tags": [],
+      "annotations": [
+        {
+          "type": "module",
+          "description": "RNI Registration Part-A",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "workflow",
+          "description": "Publication Title Verification Pipeline",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-mode",
+          "description": "End-to-End",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 15,
+            "column": 7
+          }
+        },
+        {
+          "type": "execution-id",
+          "description": "c9f6e0687a5a755db8b2-4a6bd38308b258751ca9"
+        },
+        {
+          "type": "workflow-status",
+          "description": "Failed"
+        },
+        {
+          "type": "workflow-error",
+          "description": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A."
+        }
+      ],
+      "startedAt": "2026-12-08T09:25:37.101Z",
+      "endedAt": "2026-12-08T09:25:38.612Z",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "rawStatus": "failed",
+          "durationMs": 914,
+          "error": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.",
+          "stack": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.\n    at requireOwnerProfileCompleted (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\workflows\\owner-profile-state.ts:36:11)\n    at run_Registration_PartA_1 (C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\workflows\\Registration_PartA.workflow.ts:20:57)\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:56:11\n    at C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts:55:9",
+          "attachments": [
+            {
+              "name": "registration-part-a-error.txt",
+              "contentType": "text/plain",
+              "path": null,
+              "bodyBytes": 3463
+            },
+            {
+              "name": "registration-part-a-failure.png",
+              "contentType": "image/png",
+              "path": null,
+              "bodyBytes": 4027
+            },
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\test-failed-1.png",
+              "bodyBytes": null
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\video.webm",
+              "bodyBytes": null
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\error-context.md",
+              "bodyBytes": null
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "path": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\artifacts\\uat\\test-results\\modules-prgi-registration--69668-Title-Verification-Pipeline-registration-part-a\\trace.zip",
+              "bodyBytes": null
+            }
+          ],
+          "startedAt": "2026-12-08T09:25:37.101Z",
+          "endedAt": "2026-12-08T09:25:38.612Z"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "durationMs": 765,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 287,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"browser\" / Launch browser",
+          "category": "pw:api",
+          "durationMs": 282,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 80,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"context\" / Create context",
+          "category": "pw:api",
+          "durationMs": 62,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 366,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"page\" / Create page",
+          "category": "pw:api",
+          "durationMs": 362,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Before Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 2,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "Execute Publication Title Verification Pipeline",
+          "category": "test.step",
+          "durationMs": 12,
+          "error": "Error: [REGISTRATION PART-A] Owner/Applicant profile has not been completed. Run 'publisher-profile' after Signup and before Registration Part-A.",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 55,
+            "column": 9
+          }
+        },
+        {
+          "title": "Attach \"registration-part-a-error.txt\"",
+          "category": "test.attach",
+          "durationMs": 6,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 87,
+            "column": 24
+          }
+        },
+        {
+          "title": "Screenshot",
+          "category": "pw:api",
+          "durationMs": 132,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 98,
+            "column": 12
+          }
+        },
+        {
+          "title": "Attach \"registration-part-a-failure.png\"",
+          "category": "test.attach",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\modules\\prgi\\registration\\part-a\\specs\\Registration-PartA.spec.ts",
+            "line": 105,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "durationMs": 292,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"prgiPage\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": {
+            "file": "C:\\Users\\rajendra.verma\\Downloads\\prgi-client-stabilization-build\\PRGI-Automation-Registration-Chain\\src\\playwright\\fixtures\\prgi-test.ts",
+            "line": 16,
+            "column": 26
+          }
+        },
+        {
+          "title": "After Hooks / Fixture \"page\"",
+          "category": "fixture",
+          "durationMs": 0,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\"",
+          "category": "fixture",
+          "durationMs": 214,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "After Hooks / Fixture \"context\" / Close context",
+          "category": "pw:api",
+          "durationMs": 162,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "durationMs": 186,
+          "error": "",
+          "location": null
+        },
+        {
+          "title": "Worker Cleanup / Fixture \"browser\"",
+          "category": "fixture",
+          "durationMs": 179,
+          "error": "",
+          "location": null
+        }
+      ]
+    }
+  ]
+}

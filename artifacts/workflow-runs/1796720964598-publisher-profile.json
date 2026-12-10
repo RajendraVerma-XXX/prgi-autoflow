@@ -1,0 +1,10 @@
+{
+  "workflow": "publisher-profile",
+  "status": "failed",
+  "startedAt": "2026-12-08T09:08:14.272Z",
+  "finishedAt": "2026-12-08T09:09:24.598Z",
+  "durationMs": 70326,
+  "message": "Workflow exited with code 1",
+  "exitCode": 1,
+  "environment": "uat"
+}

@@ -1,0 +1,10 @@
+{
+  "workflow": "ceasing-request",
+  "status": "failed",
+  "startedAt": "2026-12-09T12:37:34.389Z",
+  "finishedAt": "2026-12-09T12:37:49.939Z",
+  "durationMs": 15550,
+  "message": "Workflow exited with code 1",
+  "exitCode": 1,
+  "environment": "uat"
+}

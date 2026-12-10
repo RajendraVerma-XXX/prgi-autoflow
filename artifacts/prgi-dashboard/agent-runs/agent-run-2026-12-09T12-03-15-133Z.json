@@ -1,0 +1,15 @@
+{
+  "name": "PRGI Playwright Agent Run",
+  "runId": "2026-12-09T12-03-15-133Z",
+  "startedAt": "2026-12-09T12:03:15.133Z",
+  "finishedAt": "2026-12-09T12:03:29.115Z",
+  "durationMs": 13982,
+  "status": "failed",
+  "summary": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0
+  },
+  "tests": []
+}
